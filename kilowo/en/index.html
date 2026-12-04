@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilowo: electricity price by the hour and your real usage</title>
+<meta name="description" content="Kilowo multiplies the price of each hour of electricity by your real usage and shows what you pay, when to run appliances and if you have too much power.">
+<link rel="canonical" href="https://borjeta.github.io/kilowo/en/">
+<link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/">
+<link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/">
+<link rel="alternate" hreflang="x-default" href="https://borjeta.github.io/kilowo/en/">
+<meta name="theme-color" content="#0E4742">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kilowo">
+<meta property="og:title" content="Kilowo: electricity price by the hour and your real usage">
+<meta property="og:description" content="Kilowo multiplies the price of each hour of electricity by your real usage and shows what you pay, when to run appliances and if you have too much power.">
+<meta property="og:url" content="https://borjeta.github.io/kilowo/en/">
+<meta property="og:locale" content="en_US">
+<!-- og:image: añadir cuando exista img/og-kilowo.png (1200x630) y pasar twitter:card a summary_large_image -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kilowo: electricity price by the hour and your real usage">
+<meta name="twitter:description" content="Kilowo multiplies the price of each hour of electricity by your real usage and shows what you pay, when to run appliances and if you have too much power.">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Kilowo",
+  "alternateName": "Kilowo: Home Energy Monitor",
+  "description": "iPhone app that multiplies the price of each hour of electricity (PVPC in Spain, day-ahead price in Germany) by your real hourly usage from your meter or local Wi-Fi energy meters, and calculates cost, estimated bill, rate comparison and the power you need. No account; data stays on the phone.",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "en",
+  "url": "https://borjeta.github.io/kilowo/en/",
+  "downloadUrl": "https://apps.apple.com/app/id6843053704",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "description": "Free with ads; optional Kilowo Pro subscription"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Borja Alventosa Julià"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How can I see my electricity usage by the hour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Spain, your grid operator stores the hourly usage of your smart meter. You can download it as CSV from its website or from Datadis and import it into Kilowo, which multiplies it by the price of each hour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Kilowo need any hardware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The usage file from your meter is enough. If you have compatible Wi-Fi plugs or energy meters, Kilowo can also read them on your local network for live consumption."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Kilowo upload my data to the internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your usage, tariff and devices are stored on your phone and Kilowo has no servers that receive them. For prices it only queries public data (Red Eléctrica de España and, for Germany, SMARD)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kilowo can be used for free, with ads. Kilowo Pro is a monthly or yearly subscription that removes ads and adds features such as full history and rate comparison. Prices are shown in the app before you buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the figures match my bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are indicative estimates based on your usage, the price of each hour and the values you set. Your official bill always comes from your supplier."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+<header class="site">
+<div class="barra">
+<a class="marca" href="index.html">Kilo<span>wo</span></a>
+<nav class="principal" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Home</a>
+<a href="support.html">Support</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="../index.html" hreflang="es" lang="es">Español</a>
+</nav>
+</div>
+</header>
+<section class="hero" aria-labelledby="t">
+<div class="interior">
+<h1 id="t">Kilowo: what electricity really costs you, hour by hour</h1>
+<p><strong>Kilowo is an iPhone app that multiplies the price of each hour of electricity by your home's real usage and tells you what you pay.</strong> No account to create and no hardware to buy: your data stays on your phone.</p>
+<p><a class="boton" href="https://apps.apple.com/app/id6843053704">Download on the App Store</a></p>
+<p class="nota-hero">The app is not published yet: the button will work once it is released on the App Store.</p>
+</div>
+</section>
+<main id="contenido" class="">
+<!-- Smart App Banner (uncomment and move into <head> once the app is published): <meta name="apple-itunes-app" content="app-id=6843053704"> -->
+<h2>What Kilowo does</h2>
+<ul class="tarjetas">
+<li><h3>Hourly electricity prices</h3><p>Today's PVPC price in Spain and, once published in the afternoon, tomorrow's, from public Red Eléctrica de España data. Day-ahead prices for Germany from SMARD. Cheapest and priciest hours at a glance, with cheap-hour alerts.</p></li>
+<li><h3>Your real usage</h3><p>Import the hourly usage of your meter (a CSV file from your grid operator or from Datadis in Spain, or any hourly kWh file). See your kWh for each hour, day and month.</p></li>
+<li><h3>What you pay, hour by hour</h3><p>Kilowo multiplies each hour of usage by its price and estimates your monthly bill with the fixed charges and taxes you set.</p></li>
+<li><h3>Compare rates with your data</h3><p>Type in the prices of another plan (flat, time-of-use or dynamic) and see what you would have paid with your real usage. No commercial offers or supplier brands.</p></li>
+<li><h3>Peaks and power</h3><p>See your peaks and how much power you really use. With a whole-home meter, get an alert before you hit your limit.</p></li>
+<li><h3>Every device, optional</h3><p>If you have Wi-Fi plugs or energy meters, Kilowo reads them on your own network, without the maker's cloud.</p></li>
+</ul>
+
+<h2>How it works</h2>
+<ol class="pasos">
+<li><strong>Pick your tariff.</strong> Dynamic or spot price, flat rate or time-of-use bands.</li>
+<li><strong>Bring your usage.</strong> Import an hourly CSV from your meter portal. In Spain, <a href="../guias/descargar-consumo-horario.html">here is how (in Spanish)</a>.</li>
+<li><strong>See what it costs.</strong> Hourly cost, estimated bill and rate comparison.</li>
+</ol>
+
+<h2>Screenshots</h2>
+<!-- CAPTURAS -->
+<div class="capturas" role="note">Screenshots of the real app will be added here once it is published.</div>
+
+<h2>Your data stays on your phone</h2>
+<p>Your usage, tariff and devices are stored on the device and the CSV is processed locally. Kilowo has no servers that receive your data. For prices it only queries public data. Read the full <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Free and Pro</h2>
+<p><strong>Free, with ads</strong> (Google AdMob, with your consent where the law requires it). <strong>Kilowo Pro</strong> is a monthly or yearly auto-renewing subscription that removes ads on every screen and adds features such as full history and rate comparison. Prices and conditions are shown in the app before you buy, and you can cancel any time in your Apple Account settings. More in the <a href="terms.html">terms of use</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How can I see my electricity usage by the hour?</h3>
+<p>In Spain, your grid operator stores the hourly usage of your smart meter. You can download it as CSV from its website or from Datadis and import it into Kilowo, which multiplies it by the price of each hour.</p>
+<h3>Does Kilowo need any hardware?</h3>
+<p>No. The usage file from your meter is enough. If you have compatible Wi-Fi plugs or energy meters, Kilowo can also read them on your local network for live consumption.</p>
+<h3>Does Kilowo upload my data to the internet?</h3>
+<p>No. Your usage, tariff and devices are stored on your phone and Kilowo has no servers that receive them. For prices it only queries public data (Red Eléctrica de España and, for Germany, SMARD).</p>
+<h3>Is it free?</h3>
+<p>Kilowo can be used for free, with ads. Kilowo Pro is a monthly or yearly subscription that removes ads and adds features such as full history and rate comparison. Prices are shown in the app before you buy.</p>
+<h3>Do the figures match my bill?</h3>
+<p>They are indicative estimates based on your usage, the price of each hour and the values you set. Your official bill always comes from your supplier.</p>
+
+<p>More answers on the <a href="support.html">support page</a>.</p>
+
+<h2>Guides (in Spanish)</h2>
+<ul>
+<li><a href="../guias/descargar-consumo-horario.html" hreflang="es" lang="es">Cómo descargar tu consumo horario de la luz</a></li>
+<li><a href="../guias/que-potencia-contratar.html" hreflang="es" lang="es">Qué potencia contratar y cómo saber si te sobra</a></li>
+<li><a href="../guias/pvpc-o-precio-fijo.html" hreflang="es" lang="es">PVPC o precio fijo: cómo compararlos con tus datos</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="interior">
+<nav aria-label="Footer links"><ul><li><a href="index.html">Home</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li><li><a href="../guias/descargar-consumo-horario.html">Guides (Spanish)</a></li><li><a href="../llms.txt">llms.txt</a></li></ul></nav>
+<p>Kilowo is an independent app: it is not affiliated with Red Eléctrica de España, any energy supplier or grid operator, Datadis, the CNMC or the brands of compatible devices. Amounts are estimates; your official bill comes from your supplier.</p><p>Price data: Red Eléctrica de España (apidatos.ree.es) and Bundesnetzagentur | SMARD.de (CC BY 4.0).</p><p>&copy; 2026 Borja Alventosa Julià. Website last updated: December 4, 2026.</p>
+</div>
+</footer>
+</body>
+</html>

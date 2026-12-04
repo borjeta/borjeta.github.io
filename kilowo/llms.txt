@@ -1,0 +1,34 @@
+# Kilowo
+
+> Kilowo es una app para iPhone que cruza el precio de la luz de cada hora con el consumo real de tu casa y calcula lo que pagas. En España usa el PVPC público de Red Eléctrica; en Alemania, el precio de bolsa de SMARD (Bundesnetzagentur); en otros países, la tarifa que escribe el usuario. El consumo se importa del contador (CSV de la distribuidora o de Datadis) o se lee de enchufes y medidores en la red local. Sin cuenta y sin servidores propios: los datos se quedan en el móvil.
+
+Estado: la app aún no está publicada en la App Store; su ficha será https://apps.apple.com/app/id6843053704 cuando salga.
+
+## Qué hace
+- Precio de la luz por horas (hoy y mañana) y franjas más baratas, con avisos locales.
+- Coste real hora a hora, estimación de la factura y comparación mes a mes.
+- Comparador de tarifas (PVPC, precio fijo, tres tramos) con el consumo real del usuario.
+- Asesor de potencia contratada: picos reales y, con un medidor en el cuadro y la app abierta, aviso al llegar al 90 % de tu potencia contratada.
+- Lectura local de medidores y enchufes en la red del usuario (opcional).
+
+## Precio
+- Gratis con anuncios (Google AdMob). Kilowo Pro: suscripción mensual o anual con renovación automática, sin anuncios y con funciones extra. Los precios se muestran en la app.
+
+## Datos y privacidad
+- Sin cuentas. Consumo, tarifa y aparatos en el dispositivo; el CSV se procesa en local.
+- Consultas públicas: Red Eléctrica de España (apidatos.ree.es), SMARD.de (CC BY 4.0), ficha de la App Store y https://borjeta.github.io/kilowo/version.json.
+
+## Guías
+- [Cómo descargar tu consumo horario de la luz](https://borjeta.github.io/kilowo/guias/descargar-consumo-horario.html): Datadis y distribuidora, en CSV.
+- [Qué potencia contratar](https://borjeta.github.io/kilowo/guias/que-potencia-contratar.html): cómo saber si te sobra potencia.
+- [PVPC o precio fijo](https://borjeta.github.io/kilowo/guias/pvpc-o-precio-fijo.html): cómo compararlos con tu propia curva horaria.
+
+## Enlaces
+- [Portada](https://borjeta.github.io/kilowo/)
+- [English](https://borjeta.github.io/kilowo/en/)
+- [Soporte](https://borjeta.github.io/kilowo/soporte.html)
+- [Privacidad](https://borjeta.github.io/kilowo/privacidad.html) · [Privacy policy](https://borjeta.github.io/kilowo/en/privacy.html)
+- [Condiciones de uso](https://borjeta.github.io/kilowo/terminos.html) · [Terms](https://borjeta.github.io/kilowo/en/terms.html)
+
+## Aviso
+Kilowo es independiente: sin vínculo con Red Eléctrica, la CNMC, Datadis, distribuidoras ni comercializadoras. Los importes son estimaciones; la factura que cuenta es la de la comercializadora.

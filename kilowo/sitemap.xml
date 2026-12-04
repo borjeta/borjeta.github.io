@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://borjeta.github.io/kilowo/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/soporte.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/support.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/en/support.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/support.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/privacidad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/en/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/terminos.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/terms.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/en/terms.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/terms.html"/>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/guias/descargar-consumo-horario.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/guias/que-potencia-contratar.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://borjeta.github.io/kilowo/guias/pvpc-o-precio-fijo.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+</urlset>

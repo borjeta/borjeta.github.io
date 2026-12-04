@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Kilowo</title>
+<meta name="description" content="Qué datos usa Kilowo: sin cuentas, consumo y tarifa en tu móvil, precios públicos de REE y SMARD, anuncios con consentimiento y suscripción con RevenueCat.">
+<link rel="canonical" href="https://borjeta.github.io/kilowo/privacidad.html">
+<link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://borjeta.github.io/kilowo/en/privacy.html">
+<meta name="theme-color" content="#0E4742">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kilowo">
+<meta property="og:title" content="Política de privacidad de Kilowo">
+<meta property="og:description" content="Qué datos usa Kilowo: sin cuentas, consumo y tarifa en tu móvil, precios públicos de REE y SMARD, anuncios con consentimiento y suscripción con RevenueCat.">
+<meta property="og:url" content="https://borjeta.github.io/kilowo/privacidad.html">
+<meta property="og:locale" content="es_ES">
+<!-- og:image: añadir cuando exista img/og-kilowo.png (1200x630) y pasar twitter:card a summary_large_image -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Política de privacidad de Kilowo">
+<meta name="twitter:description" content="Qué datos usa Kilowo: sin cuentas, consumo y tarifa en tu móvil, precios públicos de REE y SMARD, anuncios con consentimiento y suscripción con RevenueCat.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site">
+<div class="barra">
+<a class="marca" href="index.html">Kilo<span>wo</span></a>
+<nav class="principal" aria-label="Navegación principal">
+<a href="index.html">Inicio</a>
+<a href="guias/descargar-consumo-horario.html">Guías</a>
+<a href="soporte.html">Soporte</a>
+<a href="privacidad.html" aria-current="page">Privacidad</a>
+<a href="terminos.html">Términos</a>
+<a href="en/privacy.html" hreflang="en" lang="en">English</a>
+</nav>
+</div>
+</header>
+
+<main id="contenido" class="texto">
+<h1>Política de privacidad de Kilowo</h1>
+<p class="fecha">Última actualización: 4 de diciembre de 2026</p>
+
+<div class="resumen">
+<p><strong>En resumen.</strong> Kilowo no tiene cuentas ni registro. Tu consumo, tu tarifa y tus aparatos se quedan en tu dispositivo y el archivo CSV de consumo se procesa en local. La app consulta precios públicos (Red Eléctrica de España y SMARD), la ficha de la App Store y un archivo de versión, y para eso solo recibe tu dirección IP. Los anuncios los sirve Google AdMob, con pujas de otras empresas de publicidad a través de Google, y con tu consentimiento donde la ley lo exige. La suscripción la gestiona Apple y RevenueCat. No vendemos tus datos.</p>
+</div>
+
+<h2>1. Quién es el responsable</h2>
+<p>El responsable del tratamiento es Borja Alventosa Julià, persona física (en adelante, «el titular»), desarrollador de la app Kilowo para iPhone y vendedor que figura en su ficha de la App Store. Contacto para cualquier asunto de privacidad: <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+
+<h2>2. Qué datos se quedan en tu dispositivo</h2>
+<ul>
+<li><strong>Datos de consumo</strong> (kWh por hora o por día) que importas de un archivo CSV o que leen tus medidores.</li>
+<li><strong>Tu tarifa</strong> (tipo de tarifa, precios, potencia contratada, impuestos y otros valores que escribes) y tus ajustes.</li>
+<li><strong>Tus aparatos</strong> (enchufes y medidores que añades, con su nombre y dirección en tu red local); las claves o contraseñas de tus aparatos, si las introduces, van al llavero cifrado del iPhone.</li>
+</ul>
+<p>Estos datos se guardan en el almacenamiento de la app en tu dispositivo. <strong>No los enviamos a ningún servidor nuestro</strong>, porque no tenemos servidores que los reciban, y el archivo CSV se lee y se procesa en el propio dispositivo. Si haces copias de seguridad de tu iPhone con iCloud o con un ordenador, los datos de la app pueden formar parte de esa copia, que gestiona Apple o tú, no nosotros.</p>
+<p>Kilowo no requiere crear una cuenta, ni iniciar sesión, ni facilitar tu nombre, correo, teléfono o dirección para funcionar.</p>
+
+<h2>3. Conexiones a internet de la app y qué reciben</h2>
+<p>Para funcionar, la app hace estas consultas. En todas, el servidor que responde recibe inevitablemente tu <strong>dirección IP</strong> y los datos técnicos normales de una petición web; <strong>no enviamos datos personales, ni tu consumo, ni tu tarifa, ni tus aparatos</strong>:</p>
+<ul>
+<li><strong>Red Eléctrica de España</strong> (<code>apidatos.ree.es</code>): precios de la electricidad por horas (PVPC). La petición lleva solo las fechas pedidas.</li>
+<li><strong>SMARD, de la Bundesnetzagentur</strong> (<code>smard.de</code>): precios de mercado mayorista de Alemania. Datos con licencia CC BY 4.0: «Bundesnetzagentur | SMARD.de».</li>
+<li><strong>Apple</strong> (<code>itunes.apple.com/lookup</code>): para saber si hay una versión nueva de la app en la App Store, la app consulta la ficha pública con el identificador de la app (bundle ID) y el país. Sirve para la actualización obligatoria cuando hay una versión nueva.</li>
+<li><strong>Archivo de versión</strong> (<code>https://borjeta.github.io/kilowo/version.json</code>): archivo público alojado en GitHub Pages que indica la versión mínima admitida y si la actualización obligatoria está activa. GitHub, como proveedor del alojamiento, puede registrar la IP según su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.</li>
+</ul>
+<p>Si alguna de estas consultas falla (sin conexión, servicio caído), la app sigue funcionando con los datos que ya tiene o con tu tarifa manual.</p>
+
+<h2>4. Anuncios: Google AdMob, consentimiento y seguimiento</h2>
+<p>La versión gratuita muestra anuncios de <strong>Google AdMob</strong>. Para servirlos y medirlos, Google puede tratar datos como tu dirección IP, identificadores del dispositivo y, si lo autorizas en iOS, el identificador de publicidad (IDFA), información del dispositivo y del sistema, datos de interacción con los anuncios, ubicación aproximada deducida de la IP y datos de diagnóstico. Google actúa con arreglo a sus propias condiciones; más información en <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos de las aplicaciones asociadas</a> y en la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+<ul>
+<li><strong>Espacio Económico Europeo, Reino Unido y Suiza:</strong> antes de mostrar anuncios, la app te presenta el mensaje de consentimiento de Google (UMP, Plataforma de mensajes de usuario). Los anuncios personalizados y el acceso a información del dispositivo se basan en tu consentimiento, que puedes aceptar, rechazar o configurar.</li>
+<li><strong>iOS (seguimiento, ATT):</strong> en el Espacio Económico Europeo, el Reino Unido y Suiza, el formulario de consentimiento de Google sustituye al aviso de iOS y la app no muestra además el aviso de «seguimiento» de iOS (puedes controlarlo siempre en <em>Ajustes del iPhone → Privacidad y seguridad → Seguimiento</em>). Fuera de esas regiones, iOS puede preguntarte si permites que Kilowo te siga entre apps y sitios web de otras empresas. Si dices que no, no se usa el IDFA y los anuncios serán menos relevantes, pero la app funciona igual.</li>
+<li><strong>Estados de EE. UU.:</strong> donde la normativa estatal de privacidad lo exige, la app muestra el mensaje de opciones de privacidad de Google para que puedas limitar el uso de tus datos en publicidad personalizada.</li>
+<li><strong>Cómo cambiar tu decisión:</strong> en la app, <em>Ajustes → Privacidad de los anuncios</em> (aparece donde el formulario de consentimiento lo exige). En iOS, también en <em>Ajustes del iPhone → Privacidad y seguridad → Seguimiento</em>, donde puedes permitir o negar el seguimiento a Kilowo en cualquier momento.</li>
+</ul>
+<p>La app no está dirigida a menores de 14 años (edad de consentimiento digital en España, art. 7 de la Ley Orgánica 3/2018) y sus anuncios se configuran para un público general (calificación de contenido G).</p>
+
+<h3>Mediación y pujas de anuncios</h3>
+<p>Para obtener mejores anuncios, Google AdMob subasta cada espacio publicitario entre varias empresas de publicidad («mediación con pujas», gestionada en AdMob). Las empresas que pueden participar hoy en las pujas de Kilowo son: AdMob Network, Adagio, Bidease, Index Exchange, Media.net, Nexxen, OneTag Exchange, OpenX, PubMatic, Smaato y Verve Group. La lista puede ampliarse y, cuando cambie, la actualizaremos en esta página.</p>
+<p>Estas empresas pujan a través de Google, de servidor a servidor: <strong>Kilowo no incluye en la app ningún SDK de ellas</strong>, así que ningún código suyo se ejecuta en tu iPhone. Para pujar reciben, cada vez que se pide un anuncio, el tipo de dispositivo y de sistema, tu dirección IP (de la que se deduce una ubicación aproximada; la app no usa tu GPS ni tu ubicación exacta), el identificador de publicidad (IDFA) solo si has permitido el seguimiento en iOS, y datos de cómo interactúas con el anuncio (visto, pulsado). No reciben tu nombre, correo ni teléfono, ni tu consumo, tu tarifa o tus aparatos.</p>
+<p>Cada empresa trata esos datos según su propia política de privacidad, y algunas pueden hacerlo fuera del Espacio Económico Europeo (por ejemplo, en Estados Unidos). Esas transferencias se amparan en las cláusulas contractuales tipo de la Comisión Europea u otras garantías del art. 46 RGPD (o en el marco de privacidad UE-EE. UU. cuando la empresa está adherida) y, cuando ninguna de ellas sea aplicable, en tu consentimiento expreso (art. 49.1.a RGPD), que das al aceptar la publicidad en el formulario de Google. El formulario de Google te permite aceptar o rechazar esa publicidad.</p>
+<p><strong>Base legal y retirada.</strong> La publicidad y el acceso a información de tu dispositivo para mostrarla se basan en tu consentimiento (art. 6.1.a RGPD y art. 22.2 LSSI) donde la ley lo exige; la medición, la prevención del fraude y la seguridad de los anuncios se apoyan en el interés legítimo (art. 6.1.f). Puedes retirar tu consentimiento en cualquier momento en <em>Ajustes → Privacidad de los anuncios</em> (aparece donde el formulario lo exige) y, para el seguimiento de iOS, en los ajustes del iPhone. Para ejercer tus derechos ante una empresa de publicidad concreta, usa su política de privacidad o escríbenos y te ayudamos.</p>
+
+<h3>Residentes en EE. UU.</h3>
+<p>Si vives en un estado de EE. UU. con ley de privacidad (California y otros), tienes derecho a rechazar la «venta» y la «compartición» de tus datos para publicidad dirigida, sin que por ello te tratemos de forma distinta. No vendemos tus datos a cambio de dinero, pero la publicidad de terceros puede considerarse «venta» o «compartición» según algunas de esas leyes. Google te muestra un mensaje para ejercer esa opción y puedes cambiarla en <em>Ajustes → Privacidad de los anuncios</em> (aparece donde el formulario lo exige).</p>
+
+<h2>5. Suscripción Kilowo Pro: Apple y RevenueCat</h2>
+<p>Kilowo Pro es una suscripción dentro de la app. <strong>El pago lo gestiona Apple</strong> con tu cuenta de Apple; nosotros no recibimos ni vemos tu tarjeta ni tus datos de pago. Para saber si tienes Pro activo y restaurar tus compras usamos <strong>RevenueCat</strong>, un servicio que recibe un identificador anónimo de la instalación, tu historial de compras de la app y datos técnicos básicos (IP, versión de la app y del sistema, país de la tienda). No usamos tu nombre ni tu correo para ello. Puedes restaurar tus compras desde la app en cualquier momento. Más información en la <a href="https://www.revenuecat.com/privacy">política de privacidad de RevenueCat</a>.</p>
+
+<h2>6. Analítica: Firebase Analytics</h2>
+<p>Usamos <strong>Firebase Analytics</strong> (Google) para saber de forma agregada qué funciones se usan y detectar fallos: eventos de uso de la app (por ejemplo, «importó un archivo» o «vio el comparador»), un identificador de instancia de la app, tipo de dispositivo, versión del sistema, país aproximado y datos de diagnóstico. <strong>No usamos el IDFA para la analítica</strong> y la recogida queda ligada a tu consentimiento: si no lo das donde se requiere, no se activa. Los eventos no incluyen tus datos de consumo, importes, precios ni aparatos; solo cosas como el tipo de tarifa elegido (por ejemplo, PVPC o precio fijo). Esta analítica solo funciona en las versiones de la app que la tienen activada: si la tuya no la lleva, no se envía nada a Firebase.</p>
+
+<h2>7. Notificaciones</h2>
+<p>Los avisos de horas baratas y de potencia son <strong>notificaciones locales</strong>: las programa la propia app en tu dispositivo con los precios que ya ha descargado. No hay servidor de notificaciones ni identificador de envío. Pedimos permiso la primera vez que activas un aviso y puedes retirarlo en cualquier momento en <em>Ajustes del iPhone → Notificaciones → Kilowo</em>.</p>
+
+<h2>8. Bluetooth y red local</h2>
+<p>Si añades enchufes o medidores, la app usa la <strong>red local</strong> y, en algunos casos, <strong>Bluetooth</strong> únicamente para encontrar y hablar con tus propios aparatos. iOS te pide permiso para ello y puedes revocarlo en Ajustes. Esas comunicaciones se producen entre tu móvil y tus aparatos dentro de tu red; no pasan por servidores nuestros. Si introduces claves o tokens de tus aparatos, se guardan en el llavero del dispositivo, sin copia en iCloud.</p>
+
+<h2>9. Qué no hacemos</h2>
+<ul>
+<li>No vendemos tus datos personales ni los cedemos para fines ajenos a los descritos aquí.</li>
+<li>No creamos perfiles tuyos en servidores propios ni tomamos decisiones automatizadas que te afecten.</li>
+<li>No accedemos a tu contador, a tu distribuidora ni a tu comercializadora: solo trabajas con los archivos que tú importas.</li>
+</ul>
+
+<h2>10. Base jurídica</h2>
+<ul>
+<li><strong>Consentimiento</strong> (art. 6.1.a RGPD y art. 22.2 LSSI): los anuncios y el acceso a información de tu dispositivo para mostrarlos, el IDFA y la analítica, donde se requiera. Puedes retirarlo en cualquier momento sin afectar a lo anterior.</li>
+<li><strong>Ejecución del servicio</strong> (art. 6.1.b): las consultas de precios y de versión, y la gestión de tu suscripción.</li>
+<li><strong>Interés legítimo</strong> (art. 6.1.f): seguridad, prevención de fraude y medición agregada y mínima del servicio.</li>
+</ul>
+
+<h2>11. Conservación y cómo borrar tus datos</h2>
+<p>Tus datos locales permanecen en el dispositivo hasta que los borras. Para eliminarlos puedes usar <em>Ajustes → Borrar mis datos</em> en la app (borra tu consumo, tarifa, aparatos y avisos) o <strong>desinstalar la app</strong>, que borra todo lo guardado en ella. Los datos que tratan terceros (Google, RevenueCat, Apple) se conservan según sus propias políticas; para pedir su supresión, escríbenos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> y te ayudaremos a gestionarlo con ellos.</p>
+
+<h2>12. Transferencias internacionales</h2>
+<p>Google, RevenueCat y las empresas de pujas de anuncios del apartado 4 pueden tratar datos en países fuera del Espacio Económico Europeo, como Estados Unidos, con las garantías previstas por la normativa (por ejemplo, el Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo del art. 46 RGPD) y, cuando ninguna sea aplicable, con tu consentimiento expreso (art. 49.1.a RGPD).</p>
+
+<h2>13. Menores</h2>
+<p>Kilowo no está dirigida a menores de 14 años y no recoge a sabiendas datos de menores de esa edad. En otros países de la Unión Europea la edad de consentimiento digital es mayor (hasta 16 años): si no la has alcanzado, gestiona las opciones de privacidad y de anuncios con tu padre, madre o tutor. Si crees que un menor nos ha facilitado datos, escríbenos y los eliminaremos en lo que dependa de nosotros.</p>
+
+<h2>14. Tus derechos</h2>
+<p>Conforme al RGPD y a la normativa española puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. Como Kilowo no tiene cuentas y guarda tus datos en tu dispositivo, normalmente no podemos identificarte ni tenemos datos tuyos que entregar; los datos de anuncios, analítica o compras que tratan Google, las empresas de pujas de anuncios, RevenueCat o Apple tienen sus propios canales. Si crees que no hemos tratado tus datos correctamente, puedes presentar una reclamación ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos (AEPD)</a> o tu autoridad de control local. Si resides en un estado de EE. UU. con ley de privacidad, tienes además los derechos que esa ley reconozca, incluido el de limitar la publicidad personalizada desde el mensaje de la app.</p>
+
+<h2>15. Cambios en esta política</h2>
+<p>Si cambiamos la forma de tratar los datos, actualizaremos esta página y su fecha. Los cambios importantes se avisarán también en la app.</p>
+
+<h2>16. Fuentes de datos y atribución</h2>
+<ul>
+<li>Precios eléctricos de España: Red Eléctrica de España (<a href="https://www.ree.es/es/apidatos">apidatos.ree.es</a>).</li>
+<li>Precios de mercado de Alemania: «Bundesnetzagentur | SMARD.de», licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+</ul>
+<p>Kilowo es una app independiente, sin vínculo con Red Eléctrica, la Bundesnetzagentur, distribuidoras ni comercializadoras.</p>
+
+<h2>17. Contacto</h2>
+<p>Borja Alventosa Julià · <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a></p>
+
+</main>
+<footer class="site">
+<div class="interior">
+<nav aria-label="Enlaces del pie"><ul><li><a href="index.html">Inicio</a></li><li><a href="soporte.html">Soporte</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="terminos.html">Condiciones de uso</a></li><li><a href="guias/descargar-consumo-horario.html">Cómo descargar tu consumo</a></li><li><a href="guias/que-potencia-contratar.html">Qué potencia contratar</a></li><li><a href="guias/pvpc-o-precio-fijo.html">PVPC o precio fijo</a></li><li><a href="llms.txt">llms.txt</a></li></ul></nav>
+<p>Kilowo es una app independiente: no está vinculada a Red Eléctrica, a ninguna comercializadora ni distribuidora, a Datadis, a la CNMC ni a las marcas de los aparatos compatibles. Los importes son estimaciones; la factura que cuenta es la de tu comercializadora.</p><p>Datos de precios: Red Eléctrica de España (apidatos.ree.es) y Bundesnetzagentur | SMARD.de (CC BY 4.0).</p><p>&copy; 2026 Borja Alventosa Julià. Última actualización de la web: 4 de diciembre de 2026.</p>
+</div>
+</footer>
+</body>
+</html>

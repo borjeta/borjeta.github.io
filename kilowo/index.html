@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilowo: precio de la luz por horas y tu consumo real</title>
+<meta name="description" content="Kilowo cruza el precio de la luz de cada hora con el consumo de tu contador y te dice cuánto pagas, cuándo poner los aparatos y si te sobra potencia.">
+<link rel="canonical" href="https://borjeta.github.io/kilowo/">
+<link rel="alternate" hreflang="es" href="https://borjeta.github.io/kilowo/">
+<link rel="alternate" hreflang="en" href="https://borjeta.github.io/kilowo/en/">
+<link rel="alternate" hreflang="x-default" href="https://borjeta.github.io/kilowo/en/">
+<meta name="theme-color" content="#0E4742">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kilowo">
+<meta property="og:title" content="Kilowo: precio de la luz por horas y tu consumo real">
+<meta property="og:description" content="Kilowo cruza el precio de la luz de cada hora con el consumo de tu contador y te dice cuánto pagas, cuándo poner los aparatos y si te sobra potencia.">
+<meta property="og:url" content="https://borjeta.github.io/kilowo/">
+<meta property="og:locale" content="es_ES">
+<!-- og:image: añadir cuando exista img/og-kilowo.png (1200x630) y pasar twitter:card a summary_large_image -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kilowo: precio de la luz por horas y tu consumo real">
+<meta name="twitter:description" content="Kilowo cruza el precio de la luz de cada hora con el consumo de tu contador y te dice cuánto pagas, cuándo poner los aparatos y si te sobra potencia.">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Kilowo",
+  "alternateName": "Kilowo: Precio Luz y Consumo",
+  "description": "App para iPhone que cruza el precio de la luz de cada hora (PVPC en España, precio de bolsa en Alemania) con el consumo horario real del contador o de medidores WiFi locales, y calcula el coste, la factura estimada, la comparación de tarifas y la potencia necesaria. Sin cuenta y con los datos en el móvil.",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "es",
+  "url": "https://borjeta.github.io/kilowo/",
+  "downloadUrl": "https://apps.apple.com/app/id6843053704",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "description": "Gratis con anuncios; suscripción opcional Kilowo Pro"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Borja Alventosa Julià"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo veo mi consumo de luz por horas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tu distribuidora guarda el consumo de cada hora de tu contador inteligente. Puedes descargarlo en CSV desde su web o desde Datadis e importarlo en Kilowo, que lo cruza con el precio de cada hora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Kilowo necesita algún aparato?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Basta con el archivo de consumo de tu contador. Si tienes enchufes o medidores WiFi compatibles, Kilowo también puede leerlos en tu red local para ver el consumo en directo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Kilowo sube mis datos a internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tu consumo, tu tarifa y tus aparatos se guardan en el móvil y Kilowo no tiene servidores que los reciban. Para el precio de la luz solo consulta datos públicos (Red Eléctrica de España y, para Alemania, SMARD)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es gratis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kilowo se puede usar gratis, con anuncios. Kilowo Pro es una suscripción mensual o anual que quita los anuncios y añade funciones como el histórico completo y el comparador de tarifas. Los precios se muestran en la app antes de comprar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Las cifras coinciden con mi factura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Son estimaciones orientativas calculadas con tu consumo, el precio de cada hora y los valores que tú ajustas. La factura que cuenta es siempre la de tu comercializadora."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site">
+<div class="barra">
+<a class="marca" href="index.html">Kilo<span>wo</span></a>
+<nav class="principal" aria-label="Navegación principal">
+<a href="index.html" aria-current="page">Inicio</a>
+<a href="guias/descargar-consumo-horario.html">Guías</a>
+<a href="soporte.html">Soporte</a>
+<a href="privacidad.html">Privacidad</a>
+<a href="terminos.html">Términos</a>
+<a href="en/index.html" hreflang="en" lang="en">English</a>
+</nav>
+</div>
+</header>
+<section class="hero" aria-labelledby="t">
+<div class="interior">
+<h1 id="t">Kilowo: cuánto te cuesta de verdad la luz, hora a hora</h1>
+<p><strong>Kilowo es una app para iPhone que cruza el precio de la luz de cada hora con el consumo real de tu casa y te dice cuánto pagas.</strong> Sin crear cuenta y sin comprar ningún aparato: tus datos se quedan en el móvil.</p>
+<p><a class="boton" href="https://apps.apple.com/app/id6843053704">Descargar en la App Store</a></p>
+<p class="nota-hero">La app aún no está publicada: el botón funcionará cuando salga en la App Store.</p>
+</div>
+</section>
+<main id="contenido" class="">
+<!-- Smart App Banner (descomentar y mover al <head> cuando la app esté publicada): <meta name="apple-itunes-app" content="app-id=6843053704"> -->
+<h2>Lo que hace Kilowo</h2>
+<ul class="tarjetas">
+<li><h3>Precio de la luz por horas</h3><p>El precio PVPC de hoy y, cuando se publica por la tarde, el de mañana, con datos públicos de Red Eléctrica. Las horas más baratas y más caras de un vistazo y avisos de la franja barata.</p></li>
+<li><h3>Tu consumo real</h3><p>Importa el consumo horario de tu contador (archivo CSV de tu distribuidora o de Datadis). Ves tus kWh de cada hora, día y mes.</p></li>
+<li><h3>Lo que pagas, hora a hora</h3><p>Kilowo multiplica cada hora de consumo por su precio y estima tu factura del mes con tu potencia, impuestos y alquiler del contador, que ajustas tú.</p></li>
+<li><h3>PVPC, precio fijo o tres tramos</h3><p>Escribe los precios de una oferta y calcula cuánto habrías pagado con tu consumo real. Sin ofertas comerciales ni marcas de comercializadoras.</p></li>
+<li><h3>¿Te sobra potencia?</h3><p>Mira tus picos y cuánta potencia usas de verdad. Con un medidor en el cuadro y la app abierta, un aviso al llegar al 90 % de tu potencia contratada.</p></li>
+<li><h3>Cada aparato, opcional</h3><p>Si tienes enchufes o medidores con WiFi, Kilowo los lee en tu red local, sin la nube del fabricante.</p></li>
+</ul>
+<p>En España usa el PVPC público; en Alemania, el precio de bolsa de SMARD; en el resto de países, la tarifa que escribes tú.</p>
+
+<h2>Cómo funciona</h2>
+<ol class="pasos">
+<li><strong>Elige tu tarifa.</strong> PVPC, precio fijo o tres tramos.</li>
+<li><strong>Trae tu consumo.</strong> Descarga el archivo de consumo horario de tu distribuidora o de Datadis e impórtalo. <a href="guias/descargar-consumo-horario.html">Te explicamos cómo</a>.</li>
+<li><strong>Mira cuánto te cuesta.</strong> Coste por horas, factura estimada y comparación de tarifas.</li>
+</ol>
+
+<h2>Capturas</h2>
+<!-- CAPTURAS -->
+<div class="capturas" role="note">Las capturas de pantalla de la app real se añadirán aquí cuando esté publicada.</div>
+
+<h2>Tus datos se quedan en tu móvil</h2>
+<p>Tu consumo, tu tarifa y tus aparatos se guardan en el dispositivo y el CSV se procesa en local. Kilowo no tiene servidores que reciban tus datos. Para los precios solo consulta datos públicos. Lee la <a href="privacidad.html">política de privacidad</a> completa.</p>
+
+<h2>Gratis y Pro</h2>
+<p><strong>Gratis, con anuncios</strong> (Google AdMob, con tu consentimiento donde la ley lo exige). <strong>Kilowo Pro</strong> es una suscripción mensual o anual, con renovación automática, que quita los anuncios en todas las pantallas y añade funciones como el histórico completo y el comparador de tarifas. Los precios y las condiciones se muestran en la app antes de comprar y puedes cancelar cuando quieras en los Ajustes de tu cuenta de Apple. Más en las <a href="terminos.html">condiciones de uso</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cómo veo mi consumo de luz por horas?</h3>
+<p>Tu distribuidora guarda el consumo de cada hora de tu contador inteligente. Puedes descargarlo en CSV desde su web o desde Datadis e importarlo en Kilowo, que lo cruza con el precio de cada hora.</p>
+<h3>¿Kilowo necesita algún aparato?</h3>
+<p>No. Basta con el archivo de consumo de tu contador. Si tienes enchufes o medidores WiFi compatibles, Kilowo también puede leerlos en tu red local para ver el consumo en directo.</p>
+<h3>¿Kilowo sube mis datos a internet?</h3>
+<p>No. Tu consumo, tu tarifa y tus aparatos se guardan en el móvil y Kilowo no tiene servidores que los reciban. Para el precio de la luz solo consulta datos públicos (Red Eléctrica de España y, para Alemania, SMARD).</p>
+<h3>¿Es gratis?</h3>
+<p>Kilowo se puede usar gratis, con anuncios. Kilowo Pro es una suscripción mensual o anual que quita los anuncios y añade funciones como el histórico completo y el comparador de tarifas. Los precios se muestran en la app antes de comprar.</p>
+<h3>¿Las cifras coinciden con mi factura?</h3>
+<p>Son estimaciones orientativas calculadas con tu consumo, el precio de cada hora y los valores que tú ajustas. La factura que cuenta es siempre la de tu comercializadora.</p>
+
+<p>Más respuestas en <a href="soporte.html">Soporte</a>.</p>
+
+<h2>Guías</h2>
+<ul>
+<li><a href="guias/descargar-consumo-horario.html">Cómo descargar tu consumo horario de la luz</a></li>
+<li><a href="guias/que-potencia-contratar.html">Qué potencia contratar y cómo saber si te sobra</a></li>
+<li><a href="guias/pvpc-o-precio-fijo.html">PVPC o precio fijo: cómo compararlos con tus datos</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="interior">
+<nav aria-label="Enlaces del pie"><ul><li><a href="index.html">Inicio</a></li><li><a href="soporte.html">Soporte</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="terminos.html">Condiciones de uso</a></li><li><a href="guias/descargar-consumo-horario.html">Cómo descargar tu consumo</a></li><li><a href="guias/que-potencia-contratar.html">Qué potencia contratar</a></li><li><a href="guias/pvpc-o-precio-fijo.html">PVPC o precio fijo</a></li><li><a href="llms.txt">llms.txt</a></li></ul></nav>
+<p>Kilowo es una app independiente: no está vinculada a Red Eléctrica, a ninguna comercializadora ni distribuidora, a Datadis, a la CNMC ni a las marcas de los aparatos compatibles. Los importes son estimaciones; la factura que cuenta es la de tu comercializadora.</p><p>Datos de precios: Red Eléctrica de España (apidatos.ree.es) y Bundesnetzagentur | SMARD.de (CC BY 4.0).</p><p>&copy; 2026 Borja Alventosa Julià. Última actualización de la web: 4 de diciembre de 2026.</p>
+</div>
+</footer>
+</body>
+</html>
