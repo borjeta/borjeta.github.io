@@ -8,7 +8,7 @@ Estado: la app aún no está publicada en la App Store; su ficha será https://a
 - Precio de la luz por horas (hoy y mañana) y franjas más baratas, con avisos locales.
 - Coste real hora a hora, estimación de la factura y comparación mes a mes.
 - Comparador de tarifas (PVPC, precio fijo, tres tramos) con el consumo real del usuario.
-- Asesor de potencia contratada: picos reales y, con un medidor en el cuadro y la app abierta, aviso al llegar al 90 % de tu potencia contratada.
+- Asesor de potencia contratada: picos reales y, con un medidor en el cuadro y la app abierta, aviso al llegar al 90 % de tu potencia contratada (con Kilowo Pro).
 - Lectura local de medidores y enchufes en la red del usuario (opcional).
 
 ## Precio
