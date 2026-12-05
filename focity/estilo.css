@@ -1,0 +1,54 @@
+/* Focity · páginas públicas (política de privacidad). Colores de docs/design/brand.md.
+   Sin fuentes externas: fuentes del sistema. Claro/oscuro según el sistema. */
+:root {
+  color-scheme: light dark;
+  --bg: #F4F2FF;        /* lavender */
+  --surface: #FFFFFF;
+  --fg: #141A33;        /* inkLight */
+  --muted: #566086;     /* onSurfaceVariant claro */
+  --accent: #6B46F0;    /* violetText claro (AA) */
+  --line: #D9D4F5;      /* outlineVariant claro */
+  --mark-bg: #FBBF24;   /* gold */
+  --mark-fg: #141A33;
+  --warn-bg: #FFE4EA;   /* errorContainer claro */
+  --warn-fg: #5C0A20;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0B1020;      /* night */
+    --surface: #131A2E; /* nightSurface */
+    --fg: #EEF1FF;      /* snow */
+    --muted: #A9B3D1;
+    --accent: #9B85FF;  /* violetText oscuro */
+    --line: #263153;
+    --warn-bg: #5C1830;
+    --warn-fg: #FFD9E0;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin-top: 1.5rem; }
+h2 { margin-top: 2.2rem; font-size: 1.3rem; line-height: 1.3; }
+h3 { font-size: 1.08rem; margin: 1.6rem 0 .3rem; }
+h1, h2, h3 { scroll-margin-top: 16px; }
+h2:target, h3:target { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 4px; }
+a { color: var(--accent); text-underline-offset: 2px; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .92em;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0 .3em; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: .25rem 0; }
+hr { margin: 3rem 0; border: 0; border-top: 1px solid var(--line); }
+.hero { display: flex; align-items: center; gap: 16px; }
+.hero img { width: 64px; height: 64px; border-radius: 16px; flex: none; }
+.marca { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: .01em; }
+.nav { margin: 0; color: var(--muted); }
+.tabla { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 700; }
+mark.pendiente { background: var(--mark-bg); color: var(--mark-fg); padding: 0 .25em; border-radius: 4px; font-weight: 700; }
+.borrador { background: var(--warn-bg); color: var(--warn-fg); border-radius: 12px; padding: .8rem 1rem; margin: 1.2rem 0; }
+.otro-idioma { margin: -.2rem 0 .9rem; font-size: .9rem; color: var(--muted); }

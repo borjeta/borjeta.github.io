@@ -1,0 +1,586 @@
+<!doctype html>
+<!-- Generada con tools/web/build_privacy_page.py desde docs/privacy/. No editar a mano: editar los .md y regenerar. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Política de privacidad · Focity</title>
+<meta name="description" content="Política de privacidad de Focity, temporizador de concentración con ciudad. Privacy policy of Focity.">
+<link rel="icon" href="icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<header class="hero">
+<img src="icono.png" alt="" width="64" height="64">
+<div><p class="marca">Focity</p>
+<p class="nav"><a href="#es">Español</a> · <a href="#en" hreflang="en" lang="en">English</a> · <a href="#borrar-cuenta">Borrar tu cuenta</a> · <a href="#delete-account" lang="en">Delete your account</a></p></div>
+</header>
+<article id="es">
+<h1>Política de privacidad de Focity</h1>
+<p>Última actualización: 5 de diciembre de 2026</p>
+<p>Focity (la «app») es un temporizador de concentración gamificado: eliges cuánto tiempo quieres concentrarte, construyes un edificio en tu ciudad personal y llevas un historial de tus sesiones. Opcionalmente puedes comparar tus puntos con amigos y en un ranking. Esta política explica qué datos trata la app, quién los trata y qué opciones tienes.</p>
+<p><strong>Responsable del tratamiento:</strong> Borja Alventosa Julià, desarrollador de Focity (persona física). Contacto de privacidad, moderación y borrado de cuenta: <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<h2 id="apartado-1">1. Resumen</h2>
+<ul>
+<li><strong>Para concentrarte no necesitas cuenta.</strong> No pedimos tu nombre, correo, teléfono ni contactos. El temporizador, la ciudad, las monedas, el historial y las estadísticas funcionan sin conexión y se guardan <strong>solo en tu dispositivo</strong>.</li>
+<li><strong>Solo si activas la función opcional de amigos y ranking</strong> (<a href="#apartado-3">apartado 3</a>) se crea un perfil <strong>anónimo</strong> (sin correo ni contraseña) en un servidor de nuestro proveedor Supabase en la Unión Europea (región Central EU, en Fráncfort, Alemania). Ahí se guardan tu apodo (que ven otros usuarios), tu código de amigo y tus sesiones completadas. Puedes <strong>borrarlo cuando quieras</strong>, dentro de la app o desde la web (<a href="#borrar-cuenta">apartado 8</a>).</li>
+<li>La cámara solo se usa si abres el escáner de QR para añadir un amigo: la imagen se procesa en tu dispositivo y no se guarda ni se envía (<a href="#apartado-3">apartado 3</a>).</li>
+<li>La app es gratuita y se financia con <strong>anuncios de Google AdMob</strong>. El SDK de Google trata algunos datos técnicos del dispositivo para mostrar anuncios, y AdMob puede subastar cada espacio publicitario entre varias empresas de publicidad que reciben parte de esos datos (<a href="#apartado-4">apartado 4</a>). Durante una sesión de concentración solo se muestra un banner cuadrado, lejos de los controles (sin anuncios a pantalla completa), y no hay anuncios en las pantallas de ranking y amigos. Puedes limitar la personalización de los anuncios (<a href="#apartado-6">apartado 6</a>).</li>
+<li>La app consulta la tienda de aplicaciones para saber si hay una versión nueva y, si la tuya se ha quedado antigua, te pide que actualices (<a href="#apartado-5">apartado 5</a>).</li>
+<li>La app, incluida la función de amigos y ranking, está dirigida a personas de 16 años o más (<a href="#apartado-12">apartado 12</a>).</li>
+</ul>
+<h2 id="apartado-2">2. Datos que se quedan en tu dispositivo</h2>
+<p>La app guarda localmente, dentro del almacenamiento privado de la app (casi todo en una base de datos SQLite):</p>
+<ul>
+<li>el historial de sesiones (fecha, duración, estado completada o fallida, edificio elegido);</li>
+<li>tu saldo de monedas, los edificios que has comprado y el estado de tu ciudad;</li>
+<li>los datos necesarios para las estadísticas y para limitar la frecuencia de los anuncios (contadores locales);</li>
+<li>si usas la función social, la sesión anónima de tu perfil (guardada en las preferencias privadas de la app) y qué sesiones completadas ya se han enviado al ranking.</li>
+</ul>
+<p>Estos datos no salen del dispositivo, salvo lo que se explica en el <a href="#apartado-3">apartado 3</a>. Se eliminan al desinstalar la app. En Android, la app no participa en las copias de seguridad automáticas. En iOS, los datos locales de la app pueden incluirse en las copias de tu dispositivo (iCloud u ordenador) que gestiona el propio sistema bajo tu control; el desarrollador no tiene acceso a ellas.</p>
+<p>La app no usa tu ubicación precisa, micrófono, fotos, contactos, calendario ni datos de salud. La <strong>cámara</strong> solo se usa para leer el QR de un amigo (<a href="#apartado-3">apartado 3</a>). El mezclador de sonido ambiente reproduce archivos de audio incluidos en la app.</p>
+<h2 id="apartado-3">3. Función opcional de amigos y ranking</h2>
+<p><strong>Qué es.</strong> Si decides entrar en la sección de ranking y pulsas «Unirme», Focity crea un perfil anónimo, te pide un <strong>apodo</strong> y te da un <strong>código de amigo</strong> (también en forma de QR). Otras personas pueden escanear tu código (o escribirlo) para añadirte, y así comparar vuestros <strong>puntos de concentración</strong> (1 punto por cada minuto de una sesión completada) en un ranking de amigos y en un ranking global, semanal o de todos los tiempos. No hay chat, mensajes, fotos ni comentarios. Si nunca la usas, no se envía ningún dato a nuestro servidor, y sin conexión la app sigue funcionando.</p>
+<p><strong>Datos que se tratan.</strong></p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Detalle</th>
+<th>Quién lo ve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identificador anónimo de usuario</td>
+<td>Identificador aleatorio de la sesión anónima; sin correo, teléfono ni nombre real</td>
+<td>Nosotros y el proveedor. La app de otros usuarios también lo recibe (como identificador técnico opaco, nunca se muestra en pantalla) para poder bloquear o denunciar un perfil</td>
+</tr>
+<tr>
+<td>Apodo</td>
+<td>De 3 a 16 caracteres que eliges tú; pasa un filtro automático</td>
+<td><strong>Otros usuarios</strong>: tus amigos y quien mire el ranking global. Elige uno que no revele quién eres</td>
+</tr>
+<tr>
+<td>Código de amigo</td>
+<td>8 caracteres aleatorios; es el que va en el QR</td>
+<td>Quien se lo des o quien vea tu QR. <strong>No es una contraseña: no prueba que seas tú</strong></td>
+</tr>
+<tr>
+<td>Puntos y sesiones completadas</td>
+<td>Fecha de inicio y de fin, duración en minutos y puntos. No subimos las sesiones fallidas, ni tu ciudad, monedas o edificios</td>
+<td>Otros usuarios ven tu total de puntos (semana o siempre), no tus sesiones una a una</td>
+</tr>
+<tr>
+<td>Lista de amigos</td>
+<td>Con quién has conectado</td>
+<td>Tú y esa persona</td>
+</tr>
+<tr>
+<td>Bloqueos y denuncias</td>
+<td>A quién bloqueas o denuncias, el motivo y una nota opcional de hasta 280 caracteres</td>
+<td>Solo nosotros. La persona denunciada no ve quién la denunció ni la nota</td>
+</tr>
+<tr>
+<td>Intentos de añadir amigo</td>
+<td>Marcas de tiempo para limitar el abuso; se descartan pasadas 24 horas (en tu siguiente intento) o al borrar la cuenta</td>
+<td>Solo nosotros</td>
+</tr>
+<tr>
+<td>Dirección IP y registros técnicos</td>
+<td>El proveedor registra tu dirección IP y datos técnicos de cada petición (también en el registro de autenticación al crear tu sesión anónima). Además, tu sesión guarda la dirección IP y el agente de usuario (tipo de app y sistema) de la conexión mientras exista tu cuenta</td>
+<td>El proveedor; nosotros no los consultamos de forma rutinaria</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cámara.</strong> Si abres el escáner, la app pide permiso de cámara para leer el QR de un amigo. La imagen se procesa <strong>en tu dispositivo</strong>: no se guarda, no se envía a nuestro servidor y no se comparte con nadie. Solo se acepta un código de Focity; no se abre ningún otro enlace. Si no das permiso, puedes escribir el código a mano. En <strong>Android</strong>, la lectura del QR usa la biblioteca <strong>ML Kit de Google</strong>, que puede enviar a Google datos de diagnóstico y analítica de uso (datos del dispositivo y de la app, como fabricante, modelo y versión del sistema, el nombre y la versión de la app, un identificador por instalación, métricas de rendimiento y códigos de error). Según la documentación de Google, ML Kit no cede esos datos a terceros y los cifra en tránsito; no incluyen la imagen de la cámara ni el contenido del QR. En iOS se usa la función de lectura del propio sistema. Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener noreferrer">https://developers.google.com/ml-kit/android-data-disclosure</a>.</p>
+<p><strong>Compartir tu invitación</strong> usa la hoja de compartir del sistema; la app no accede a tu agenda de contactos.</p>
+<p><strong>Para qué y base jurídica (RGPD).</strong></p>
+<ul>
+<li>Crear tu perfil, conectar amigos y mostrar los rankings: la prestación del servicio que solicitas al activar la función (art. 6.1.b) y tu acción afirmativa de crear el perfil.</li>
+<li>Calcular los puntos y evitar trampas (validación de sesiones en el servidor, límites de uso): nuestro interés legítimo en un ranking íntegro (art. 6.1.f).</li>
+<li>Moderar contenido (filtro de apodos, bloqueos, denuncias, ocultar perfiles) y limitar el abuso: nuestro interés legítimo en un servicio seguro y las obligaciones de las tiendas sobre contenido generado por usuarios (art. 6.1.f).</li>
+</ul>
+<p>No usamos estos datos para publicidad ni para perfilarte. <strong>No se comparten con Google AdMob</strong> ni con otras empresas salvo nuestro proveedor, y no se combinan con datos de terceros: no son «seguimiento» (ATT).</p>
+<p><strong>Quién los trata.</strong> <strong>Supabase</strong> actúa como <strong>encargado del tratamiento</strong>: aloja la base de datos y la autenticación y solo sigue nuestras instrucciones. Su acuerdo de encargado del tratamiento (DPA) forma parte de las condiciones de servicio de Supabase que hemos aceptado e incluye las cláusulas contractuales tipo de la Comisión Europea. La base de datos está en la región <strong>Central EU (Fráncfort, Alemania, Unión Europea)</strong>, y los registros técnicos se guardan en centros de datos de la Unión Europea. Para operar y proteger la plataforma, Supabase trata algunos datos fuera de esa región: su encargado principal es Supabase Pte. Ltd. (Singapur), su filial Supabase, Inc. (EE. UU.) presta soporte técnico y operativo, y usa subencargados, la mayoría en EE. UU. Por eso puede haber transferencias fuera del EEE, que se amparan en las cláusulas contractuales tipo de su DPA. La app solo envía datos a nuestro proyecto Supabase mediante HTTPS.</p>
+<p><strong>Retención y borrado.</strong> Ver los apartados <a href="#borrar-cuenta">8</a> y <a href="#apartado-11">11</a>.</p>
+<h2 id="apartado-4">4. Anuncios: Google AdMob, UMP y ATT</h2>
+<p>La app muestra anuncios mediante <strong>Google AdMob</strong> (Google LLC y, para usuarios del Espacio Económico Europeo, Reino Unido y Suiza, Google Ireland Limited). Los tipos de anuncio son: un banner cuadrado durante la sesión de concentración, lejos de los controles, banners en las pantallas de ciudad y perfil, anuncios intersticiales ocasionales en transiciones naturales fuera de una sesión, y un anuncio bonificado opcional que duplica las monedas de una sesión. <strong>No se muestran anuncios en las pantallas de ranking y amigos</strong>, donde aparecen apodos de otros usuarios.</p>
+<p>Para mostrar y medir anuncios, el SDK de Google Mobile Ads puede recoger y compartir con Google y sus socios publicitarios, de forma automática:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Para qué</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dirección IP (permite estimar una ubicación aproximada)</td>
+<td>Publicidad, análisis, prevención del fraude</td>
+</tr>
+<tr>
+<td>Identificador de publicidad del dispositivo (IDFA en iOS, ID de publicidad de Android) e identificadores del dispositivo o de la app</td>
+<td>Publicidad (personalizada si lo permites), análisis, prevención del fraude</td>
+</tr>
+<tr>
+<td>Interacciones con los anuncios (visualizaciones, toques, vídeo visto) y datos de publicidad</td>
+<td>Publicidad, medición, análisis</td>
+</tr>
+<tr>
+<td>Información de diagnóstico y rendimiento (fallos, tiempo de arranque, bloqueos, consumo de energía)</td>
+<td>Publicidad, análisis, mejora del SDK</td>
+</tr>
+</tbody>
+</table></div>
+<p>No enviamos a Google ningún dato de tus sesiones, ciudad, monedas, estadísticas ni de tu perfil social. Google trata estos datos como responsable según su propia política: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a> y <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>. Los datos pueden transferirse fuera del EEE con las garantías que Google indica (cláusulas contractuales tipo y/o Marco de Privacidad de Datos UE-EE. UU.).</p>
+<p><strong>Consentimiento (UMP).</strong> Usamos la plataforma de mensajes de usuario de Google (UMP), un sistema de gestión del consentimiento certificado. En el EEE, Reino Unido y Suiza se te pedirá tu consentimiento antes de que se soliciten anuncios. Si vives en un estado de EE. UU. con ley de privacidad, puedes excluirte de la «venta» o el «uso compartido» de datos para publicidad en <strong>Ajustes &gt; Privacidad de los anuncios</strong>, que abre el formulario de Google (ese mensaje no aparece solo al abrir la app). La app solo solicita anuncios cuando el sistema de consentimiento de Google indica que puede hacerlo según tu elección; mientras el formulario no se haya resuelto, o si falla, no pide anuncios. Si no aceptas la personalización, puede que veas menos anuncios o ninguno, y los que veas no estarán personalizados.</p>
+<p><strong>Seguimiento en iOS (ATT).</strong> En iPhone, tras el mensaje de consentimiento, iOS puede preguntarte si permites que Focity te rastree entre apps y sitios web de otras empresas. Si aceptas, el SDK de Google puede usar el IDFA para anuncios personalizados. Si rechazas, seguirás viendo anuncios (menos relevantes) y la app funciona exactamente igual. Puedes cambiar la decisión en <strong>Ajustes de iOS &gt; Privacidad y seguridad &gt; Seguimiento</strong>.</p>
+<p><strong>Android.</strong> El ID de publicidad es opcional y puedes restablecerlo o eliminarlo en los ajustes del sistema Android (<strong>Ajustes &gt; Google &gt; Anuncios</strong>, o <strong>Ajustes &gt; Privacidad &gt; Anuncios</strong>, según la versión). La app declara el permiso de ID de publicidad que requieren los servicios de anuncios de Google.</p>
+<h3 id="mediacion">Mediación y pujas de anuncios</h3>
+<p class="otro-idioma"><a href="#mediation" hreflang="en" lang="en">English version</a></p>
+<p><strong>Qué es.</strong> Para conseguir mejores anuncios, AdMob puede subastar cada espacio publicitario entre varias empresas de publicidad («mediación con pujas»). La subasta la organiza Google en sus servidores: para la puja, la app solo se comunica con el SDK de Google Mobile Ads y es Google quien envía la solicitud de puja a las empresas que participan. El anuncio que gana se muestra en los mismos espacios descritos arriba; la mediación no añade anuncios ni cambia dónde aparecen.</p>
+<p><strong>Quién puede pujar.</strong> Focity no incluye el SDK de ninguna otra empresa de publicidad, solo el de Google Mobile Ads. Participan la <strong>Red de AdMob de Google</strong>, incluidos los compradores externos con los que Google trabaja (Authorized Buyers y otras plataformas de compra de anuncios), y las <strong>fuentes de puja sin SDK</strong> de nuestra cuenta de AdMob, entre ellas: Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi (InMobi Exchange), Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group y Yieldmo. Algunas pueden no estar activas todavía o no pujar en todos los anuncios ni en todos los países. La lista completa y actualizada de empresas está en el formulario de consentimiento (<strong>Ajustes &gt; Privacidad de los anuncios</strong>), que enlaza a la lista de proveedores de tecnología publicitaria de Google.</p>
+<p><strong>Redes que no están integradas.</strong> Otras redes (Unity Ads, AppLovin, Meta Audience Network, Mintegral y Pangle) solo pueden participar como redes de mediación si la app incluye su propio SDK, y Focity <strong>no</strong> lo incluye: no participan en la mediación de Focity ni ejecutan código o recogen datos en tu dispositivo. Si alguna de esas empresas compra anuncios como comprador externo dentro de la Red de AdMob, solo recibe los datos descritos abajo, como cualquier otro comprador, y figura en la lista del formulario de consentimiento. Si en una versión futura integramos alguna de ellas o cualquier otra empresa, actualizaremos esta lista y la fecha de esta política antes de publicar esa versión, y explicaremos qué datos podría recoger su SDK en tu dispositivo.</p>
+<p><strong>Qué datos reciben.</strong> Para pujar, al cargarse un anuncio las empresas que participan pueden recibir, a través de Google:</p>
+<ul>
+<li>datos técnicos del dispositivo y de la app (modelo, sistema operativo, idioma, tamaño de pantalla, la app y el espacio publicitario);</li>
+<li>tu dirección IP y una ubicación aproximada derivada de ella (país, región o ciudad); la app no usa tu ubicación precisa;</li>
+<li>el identificador de publicidad: en iPhone, el IDFA <strong>solo si has permitido el seguimiento</strong> (ATT); en Android, el ID de publicidad, salvo que lo hayas eliminado, y siempre según las opciones que elijas en el formulario de consentimiento;</li>
+<li>datos de cómo interactúas con el anuncio que ganó (si se mostró, si lo pulsaste).</li>
+</ul>
+<p><strong>Al mostrarse el anuncio.</strong> El anuncio ganador se muestra dentro de la app en un navegador integrado. Para descargarlo y medir si se ha visto o pulsado, tu dispositivo puede conectarse directamente con los servidores de la empresa que lo sirve, del anunciante o de sus proveedores de medición y verificación, sin pasar por Google. Esas empresas reciben tu dirección IP y datos técnicos del navegador integrado (por ejemplo, el agente de usuario).</p>
+<p>No reciben tu nombre, correo ni teléfono (la app no los pide), ni tus sesiones, ciudad, monedas, estadísticas ni nada de tu perfil social.</p>
+<p><strong>Quién responde de esos datos y transferencias internacionales.</strong> Cada empresa trata esos datos como responsable según su propia política de privacidad (el formulario de consentimiento enlaza a cada una). Algunas tienen su sede o tratan datos fuera del Espacio Económico Europeo (por ejemplo, en EE. UU.). Cada empresa es responsable de sus propias transferencias internacionales y las ampara en las garantías que indica en su política (decisión de adecuación, Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo del art. 46 RGPD). Google se compromete, en las condiciones de protección de datos de AdMob que hemos aceptado, a tratar estos datos conforme a la normativa de protección de datos, y las opciones que elijas en el formulario de consentimiento se envían con cada solicitud de puja a las empresas que participan.</p>
+<p><strong>Base jurídica.</strong> El acceso a información de tu dispositivo y su almacenamiento para mostrar publicidad, personalizada o no, y la participación de estas empresas en la subasta se basan en tu consentimiento (art. 6.1.a RGPD y art. 22.2 de la Ley 34/2002, LSSI), que puedes retirar cuando quieras. Google y sus socios pueden apoyar en su interés legítimo (art. 6.1.f RGPD) la medición de los anuncios, la prevención del fraude y la seguridad de la publicidad, solo en la parte que no requiere acceder a tu dispositivo ni guardar información en él (eso sigue necesitando tu consentimiento). <strong>Puedes oponerte en cualquier momento a ese interés legítimo</strong> en el formulario de consentimiento («Gestionar opciones», apartado de interés legítimo, para cada finalidad y cada socio), desde <strong>Ajustes &gt; Privacidad de los anuncios</strong>, o escribiéndonos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<p><strong>Tu control.</strong> En el EEE, Reino Unido y Suiza, el formulario de consentimiento de Google muestra la lista completa y actualizada de las empresas que pueden recibir tus datos («socios publicitarios»), con el enlace a la política de cada una, y te permite aceptarlas o rechazarlas. La app solo solicita anuncios cuando el sistema de consentimiento de Google indica que puede hacerlo según tu elección; si no aceptas la personalización, puede que veas menos anuncios o ninguno, y los que veas no estarán personalizados. Puedes volver a ver la lista y cambiar o retirar tu decisión en cualquier momento en <strong>Ajustes &gt; Privacidad de los anuncios</strong>, y el seguimiento en iOS en <strong>Ajustes de iOS &gt; Privacidad y seguridad &gt; Seguimiento</strong>. Retirar el consentimiento no afecta al tratamiento anterior. Para ejercer tus derechos ante una empresa concreta, usa los datos de contacto de su política o escríbenos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> y te ayudamos (<a href="#apartado-10">apartado 10</a>).</p>
+<p><strong>Residentes en EE. UU.</strong> Si vives en un estado con ley de privacidad (California y otros), que Google y estas empresas usen identificadores para publicidad personalizada puede considerarse «venta» o «uso compartido» de datos personales. Puedes excluirte en cualquier momento en <strong>Ajustes &gt; Privacidad de los anuncios</strong>, que abre el formulario de Google, sin que por ello te tratemos de forma distinta (<a href="#apartado-10">apartado 10</a>).</p>
+<h2 id="apartado-5">5. Consulta de versión y actualizaciones</h2>
+<p>Para comprobar si hay una versión nueva y, cuando la tuya se haya quedado antigua, pedirte que actualices desde la tienda, la app hace consultas de red mínimas:</p>
+<ul>
+<li><strong>iOS:</strong> una solicitud HTTPS a la API pública de búsqueda de la App Store (<code>itunes.apple.com/lookup</code>) con el identificador de la app y el código de país de la región de tu dispositivo, para leer el número de versión publicado. Apple recibe, como en cualquier conexión, tu dirección IP.</li>
+<li><strong>Android:</strong> el servicio de actualizaciones dentro de la app de Google Play (Play In-App Updates), gestionado por Google Play, que indica si hay una versión nueva instalable.</li>
+<li><strong>Archivo de versión:</strong> la app descarga un pequeño archivo público <code>version.json</code> (versión mínima y un interruptor de emergencia) alojado en <a href="https://borjeta.github.io/focity/version.json" rel="noopener noreferrer">https://borjeta.github.io/focity/version.json</a>, en GitHub Pages. GitHub, el proveedor del alojamiento, ve tu dirección IP. No se envía ningún identificador tuyo.</li>
+</ul>
+<p>No usamos estas consultas para identificarte ni conservamos ningún dato de ellas. Si una consulta falla, la app sigue funcionando.</p>
+<h2 id="apartado-6">6. Tus opciones y cómo revocar el consentimiento</h2>
+<ul>
+<li><strong>Ajustes &gt; Privacidad de los anuncios</strong> (Ajustes se abre desde la pestaña Perfil; la opción está activa cuando tu región lo exige, y no durante una sesión de enfoque): vuelve a abrir el formulario de consentimiento de Google para cambiar o retirar tu decisión en cualquier momento.</li>
+<li><strong>iOS:</strong> Ajustes &gt; Privacidad y seguridad &gt; Seguimiento (permitir o no el seguimiento) y Ajustes &gt; Privacidad y seguridad &gt; Publicidad de Apple.</li>
+<li><strong>Android:</strong> en los ajustes del sistema Android, Ajustes &gt; Google &gt; Anuncios (o Ajustes &gt; Privacidad &gt; Anuncios, según la versión): restablecer o eliminar el ID de publicidad y limitar la personalización.</li>
+<li><strong>Cámara:</strong> puedes retirar el permiso en los ajustes del sistema cuando quieras; el escáner dejará de funcionar y podrás añadir amigos escribiendo su código.</li>
+<li><strong>Cuenta social:</strong> en <strong>Ajustes &gt; Cuenta social</strong> puedes cambiar tu apodo, ver y desbloquear a quienes has bloqueado y <strong>borrar tu cuenta social</strong> (<a href="#borrar-cuenta">apartado 8</a>).</li>
+<li><strong>Desinstalar la app</strong> elimina todos los datos locales, pero <strong>no</strong> borra tu perfil social del servidor: bórralo antes (<a href="#borrar-cuenta">apartado 8</a>).</li>
+<li>Puedes <strong>reportar un anuncio inapropiado</strong> desde el propio anuncio (icono de información o «Por qué este anuncio») o escribiéndonos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</li>
+</ul>
+<h2 id="apartado-7">7. Encargados y terceros</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Quién</th>
+<th>Para qué</th>
+<th>Papel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase</td>
+<td>Base de datos y autenticación de la función social</td>
+<td>Encargado del tratamiento (<a href="#apartado-3">apartado 3</a>)</td>
+</tr>
+<tr>
+<td>Google AdMob (Google LLC / Google Ireland Limited)</td>
+<td>Anuncios y su medición</td>
+<td>Responsable independiente (<a href="#apartado-4">apartado 4</a>)</td>
+</tr>
+<tr>
+<td>Socios de mediación y pujas de AdMob (Red de AdMob, incluidos los compradores externos de Google, y fuentes de puja sin SDK, entre ellas Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi, Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group y Yieldmo; lista completa en el formulario de consentimiento)</td>
+<td>Pujar por los espacios publicitarios y mostrar el anuncio ganador</td>
+<td>Responsables independientes, cada uno con su política (<a href="#apartado-4">apartado 4</a>, «Mediación y pujas de anuncios»)</td>
+</tr>
+<tr>
+<td>Empresa que sirve el anuncio ganador, anunciante y sus proveedores de medición</td>
+<td>Descargar el anuncio y medir si se ha visto o pulsado</td>
+<td>Reciben tu IP al mostrarse el anuncio (<a href="#apartado-4">apartado 4</a>)</td>
+</tr>
+<tr>
+<td>Google ML Kit (solo Android)</td>
+<td>Lectura del QR en el dispositivo</td>
+<td>Diagnóstico de la biblioteca (<a href="#apartado-3">apartado 3</a>)</td>
+</tr>
+<tr>
+<td>Apple (App Store) y Google (Google Play)</td>
+<td>Consulta de versión y distribución de la app</td>
+<td>Responsables independientes (<a href="#apartado-5">apartado 5</a>)</td>
+</tr>
+<tr>
+<td>GitHub (GitHub Pages), alojamiento de <code>version.json</code></td>
+<td>Servir un archivo público</td>
+<td>Ve tu IP (<a href="#apartado-5">apartado 5</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>No vendemos tus datos a cambio de dinero ni cedemos a otras empresas tus sesiones, tu ciudad, tus monedas ni tu perfil social. Los datos técnicos para anuncios los recogen Google y sus socios de puja como se explica en el <a href="#apartado-4">apartado 4</a>. Supabase está obligado por su DPA a tratar los datos solo siguiendo nuestras instrucciones y con las garantías que exige el RGPD (art. 28), y Google se compromete en las condiciones de AdMob a tratar los datos de anuncios conforme a la normativa de protección de datos; cada socio de puja responde de su tratamiento según su política (apartados <a href="#apartado-3">3</a> y <a href="#apartado-4">4</a>).</p>
+<h2 id="borrar-cuenta">8. Borrar tu cuenta</h2>
+<p class="otro-idioma"><a href="#delete-account" hreflang="en" lang="en">English version</a></p>
+<p>Esta sección explica cómo borrar la cuenta social de <strong>Focity</strong>, la app de <strong>Borja Alventosa Julià</strong> (su desarrollador, tal como figura en la ficha de la tienda), y se puede enlazar directamente con <code>#borrar-cuenta</code> (la versión inglesa está en <code>#delete-account</code>). Sin cuenta social no hay nada que borrar en nuestro servidor: la ciudad, las monedas y el historial solo están en tu dispositivo.</p>
+<h3>8.1. Si todavía tienes la app</h3>
+<ol>
+<li>Abre Focity y entra en <strong>Ajustes &gt; Cuenta social</strong> (también desde la pestaña Ranking, con el icono de la cuenta).</li>
+<li>Pulsa <strong>Borrar cuenta social</strong> y confirma.</li>
+</ol>
+<p>El borrado es <strong>inmediato</strong> y definitivo, no hace falta escribirnos ni crear una contraseña. Se eliminan de nuestro servidor tu usuario anónimo, tu apodo y código de amigo, tus sesiones y puntos, tus amistades, tus bloqueos y las denuncias que se hicieron contra tu cuenta, y desapareces de los rankings. Las denuncias que enviaste sobre otras personas <strong>se conservan sin tu identidad</strong> (se borran el vínculo con tu cuenta y tu nota opcional) para proteger a otros jugadores; ver <a href="#borrar-cuenta">apartado 8.3</a>. Tu ciudad, monedas, historial y estadísticas siguen en tu dispositivo hasta que desinstales la app.</p>
+<h3>8.2. Si ya no tienes la app (la desinstalaste, perdiste el móvil o no puedes entrar)</h3>
+<p>Puedes pedir el borrado <strong>sin reinstalar ni volver a abrir la app</strong>: escribe a <strong><a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a></strong> con el asunto «Borrar cuenta de Focity» e indica:</p>
+<ul>
+<li>tu <strong>apodo</strong> y, si lo recuerdas, tu <strong>código de amigo</strong> (8 caracteres, por ejemplo el de una invitación que enviaste);</li>
+<li>opcionalmente, cuántos puntos tenías más o menos y la semana de tu última sesión.</li>
+</ul>
+<p><strong>Cómo comprobamos que la cuenta es tuya.</strong> Las cuentas son anónimas y el código de amigo es público (lo ven tus amigos), así que no basta para demostrar que eres su titular. Hacemos esto:</p>
+<ol>
+<li>Si todavía conservas la app y la sesión en el dispositivo, te enviaremos por correo una palabra al azar; cambia tu apodo a esa palabra en <strong>Ajustes &gt; Cuenta social</strong> en un plazo de 7 días. Cuando comprobemos que tu perfil la muestra, <strong>borramos la cuenta</strong> y te lo confirmamos.</li>
+<li>Si ya no tienes la sesión (por ejemplo, desinstalaste la app), <strong>no existe forma técnica de demostrar la titularidad</strong> de una cuenta anónima. En ese caso comprobamos que lo que nos cuentas coincide con el perfil (apodo, código, puntos aproximados, semana de la última sesión). Si coincide, <strong>retiramos tu perfil de rankings y listas de forma inmediata</strong> y lo <strong>eliminamos</strong> igualmente; si no podemos comprobarlo, te lo diremos y, aun así, <strong>ocultaremos el perfil</strong> de los rankings mientras lo aclaramos.</li>
+</ol>
+<p>Respondemos en un máximo de <strong>7 días</strong>. Si falta información, te la pediremos; también puedes ejercer tus derechos del <a href="#apartado-10">apartado 10</a> por la misma vía. Una cuenta social huérfana (sin que nadie la use) no vuelve a ser accesible para nadie y puede eliminarse por limpieza (<a href="#apartado-11">apartado 11</a>).</p>
+<h3>8.3. Qué se elimina y qué se conserva</h3>
+<ul>
+<li><strong>Se elimina</strong> (inmediatamente en 8.1, en el plazo indicado en 8.2): usuario anónimo y su sesión (con la dirección IP guardada en ella), perfil, apodo, código de amigo, sesiones y puntos, amistades, bloqueos, denuncias recibidas contra tu cuenta e intentos de añadir amigo.</li>
+<li><strong>Se conserva sin tu identidad:</strong> las denuncias que enviaste sobre otras personas permanecen con fines de moderación, sin ningún vínculo con tu cuenta y sin tu nota opcional (solo quedan el motivo, la fecha y el apodo de la persona denunciada en ese momento), durante un máximo de 12 meses.</li>
+<li><strong>Se puede conservar un tiempo limitado, por seguridad y por cómo funciona el proveedor:</strong><ul>
+<li>los registros técnicos del proveedor y su registro de autenticación, con tu dirección IP y la fecha de cada petición (por ejemplo, la de creación de tu sesión anónima): el proveedor los conserva según el plan que tenemos contratado (hoy, 1 día) y, según su acuerdo de tratamiento, puede guardar copias y registros de sus sistemas durante un tiempo limitado después del borrado. Nosotros no guardamos otra copia;</li>
+<li>un registro mínimo de las medidas de moderación que hayamos tomado (fecha, identificador anónimo y motivo), si las ha habido, para defendernos de reclamaciones y prevenir el fraude, durante un máximo de 12 meses.</li>
+</ul>
+</li>
+<li><strong>No se borra</strong> lo que está solo en tu dispositivo: desinstala la app para eliminarlo.</li>
+</ul>
+<h2 id="normas">9. Normas de la comunidad y moderación</h2>
+<p class="otro-idioma"><a href="#rules" hreflang="en" lang="en">English version</a></p>
+<p>Al crear tu perfil aceptas estas normas. Se aplican al apodo, que es el único contenido tuyo que ven otras personas, y al uso del ranking.</p>
+<p><strong>Está prohibido:</strong></p>
+<ul>
+<li>un apodo ofensivo, que odie o discrimine, sexual, violento, que suplante a otra persona, que revele datos personales (tu nombre completo, correo, teléfono, redes sociales) o que sea publicidad o spam;</li>
+<li>hacer trampas: enviar sesiones que no has completado, manipular el reloj o el servidor para sumar puntos;</li>
+<li>acosar a otras personas con denuncias falsas o con intentos masivos de añadirlas, o crear cuentas para saltarte un bloqueo o una expulsión.</li>
+</ul>
+<p><strong>Cómo funciona la moderación:</strong></p>
+<ul>
+<li>Los apodos pasan un <strong>filtro automático</strong> al crearlos y al cambiarlos. No es perfecto: por eso existe la denuncia.</li>
+<li>Puedes <strong>denunciar</strong> a cualquier usuario desde el ranking o la lista de amigos (motivos: apodo ofensivo, trampas, acoso u otro; con una nota opcional) y <strong>bloquearlo</strong>. Un bloqueo es inmediato y hace que no os veáis en rankings ni listas, y borra la amistad.</li>
+<li>Revisamos las denuncias en un plazo objetivo de <strong>72 horas</strong> desde que las recibimos. Podemos <strong>ocultar el perfil</strong> de los rankings, <strong>cambiar un apodo</strong> inaceptable, <strong>eliminar sesiones</strong> fraudulentas o <strong>eliminar la cuenta</strong> si el incumplimiento es grave o repetido, sin aviso previo cuando sea necesario para proteger a otras personas.</li>
+<li>Si crees que nos hemos equivocado, escríbenos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> y lo revisamos. Las cuentas son anónimas, así que no podemos impedir que alguien expulsado cree otra, pero vigilamos los nuevos apodos y las denuncias.</li>
+<li>Hay límites de uso (por ejemplo, de intentos de añadir amigos y de denuncias por día) para evitar abusos.</li>
+</ul>
+<p><strong>Contacto de moderación:</strong> <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. Está también accesible desde la app.</p>
+<h2 id="apartado-10">10. Tus derechos</h2>
+<p><strong>RGPD (EEE, Reino Unido y Suiza).</strong> Tienes derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, a retirar el consentimiento en cualquier momento (sin que afecte al tratamiento anterior) y a reclamar ante tu autoridad de protección de datos (en España, la Agencia Española de Protección de Datos, <a href="https://www.aepd.es" rel="noopener noreferrer">https://www.aepd.es</a>). Bases jurídicas: tu consentimiento para los datos de publicidad (art. 6.1.a) y el interés legítimo de Google y sus socios para la medición de los anuncios y la prevención del fraude (art. 6.1.f), al que puedes oponerte (<a href="#apartado-4">apartado 4</a>); la prestación del servicio que solicitas para la función de ranking (art. 6.1.b); y, para evitar trampas, moderar y mantener el servicio seguro, el interés legítimo (art. 6.1.f). Para tu cuenta social, el acceso, la rectificación (cambiar tu apodo) y la supresión los ejerces en la app (<a href="#apartado-6">apartado 6</a>) y, si no puedes, escribiéndonos como se explica en el <a href="#borrar-cuenta">apartado 8</a>; como no hay correo ni nombre asociados a la cuenta anónima, para atender estos derechos podemos pedirte datos que confirmen que el perfil es tuyo. Para los datos que tratan Google o sus socios de puja, dirígete a ellos (o escríbenos y te ayudamos). Para cualquier otra solicitud, escribe a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<p><strong>Derecho de oposición.</strong> Puedes oponerte en cualquier momento, por motivos relacionados con tu situación particular, a los tratamientos basados en el interés legítimo (art. 6.1.f RGPD): los de la función social, escribiéndonos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>, y los de publicidad, en el formulario de consentimiento (<a href="#apartado-4">apartado 4</a>).</p>
+<p><strong>California y otros estados de EE. UU. (CCPA/CPRA y leyes estatales similares).</strong> La app permite que Google y sus socios publicitarios, incluidos los de mediación y pujas (<a href="#apartado-4">apartado 4</a>), recojan identificadores (ID de publicidad, IP), actividad en la app (interacciones con anuncios) y datos de diagnóstico con fines publicitarios y de medición. Si usas la función social, además tratamos un identificador anónimo, tu apodo y código de amigo, tu actividad en la app (sesiones completadas y puntos) y el contenido que generas (amigos, bloqueos y denuncias) para prestar el servicio, a través de un proveedor de servicios (Supabase); esos datos <strong>no se venden ni se comparten</strong> para publicidad conductual entre contextos. No vendemos datos personales a cambio de dinero; el uso de identificadores por Google y sus socios de puja para publicidad personalizada puede considerarse «venta» o «uso compartido» según estas leyes. Puedes <strong>excluirte</strong> en cualquier momento en <strong>Ajustes &gt; Privacidad de los anuncios</strong> (<a href="#apartado-6">apartado 6</a>) y con la configuración del dispositivo. Tienes derecho a conocer, acceder, corregir y eliminar tus datos personales y a no ser discriminado por ejercer tus derechos; escribe a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. Si denegamos tu solicitud, puedes recurrir escribiendo a la misma dirección con el asunto «Recurso»; también puedes actuar mediante un agente autorizado. Respetamos las señales de exclusión que gestiona el mensaje de consentimiento de Google.</p>
+<p><strong>Latinoamérica (por ejemplo LGPD en Brasil y leyes de protección de datos de México, Argentina, Chile, Colombia y otros países).</strong> Puedes solicitar acceso, corrección, eliminación, información sobre con quién se comparten tus datos y revocar tu consentimiento, escribiendo a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> o mediante las opciones de los apartados <a href="#apartado-6">6</a> y <a href="#borrar-cuenta">8</a>.</p>
+<h2 id="apartado-11">11. Conservación</h2>
+<ul>
+<li><strong>En tu dispositivo:</strong> hasta que los borres o desinstales la app.</li>
+<li><strong>Cuenta social:</strong> mientras exista tu cuenta. Se borra al instante cuando usas <strong>Borrar cuenta social</strong> (<a href="#borrar-cuenta">apartado 8</a>). Una cuenta anónima se pierde al desinstalar la app o borrar sus datos (la sesión vive en el dispositivo): queda inaccesible para todos en el servidor hasta que se elimine por solicitud (<a href="#borrar-cuenta">apartado 8</a>) o por limpieza. Si al unirte no llega a crearse el perfil (por ejemplo, porque el apodo no pasa el filtro y no lo intentas de nuevo), queda en el servidor un usuario anónimo sin perfil, con su sesión, que se elimina del mismo modo. Podemos eliminar las cuentas que lleven mucho tiempo sin actividad.</li>
+<li><strong>Registros del proveedor:</strong> según el plan contratado (hoy, 1 día), con las copias y registros de sistema que el proveedor puede guardar un tiempo limitado (<a href="#borrar-cuenta">apartado 8.3</a>).</li>
+<li><strong>Registro de moderación:</strong> un máximo de 12 meses (<a href="#borrar-cuenta">apartado 8.3</a>).</li>
+<li><strong>Denuncias que enviaste, tras borrar tu cuenta:</strong> se conservan sin tu identidad durante un máximo de 12 meses (<a href="#borrar-cuenta">apartado 8.3</a>).</li>
+<li><strong>Intentos de añadir amigo:</strong> se descartan pasadas 24 horas o al borrar la cuenta.</li>
+<li><strong>Datos que tratan Google</strong> (anuncios, ML Kit) <strong>y los socios de puja</strong> (<a href="#apartado-4">apartado 4</a>): según la política de cada uno.</li>
+<li>No conservamos datos personales en otros servidores propios.</li>
+</ul>
+<h2 id="apartado-12">12. Menores y edad mínima</h2>
+<p>Focity, incluida su función de amigos y ranking, está dirigida a personas de <strong>16 años o más</strong>. La app no pregunta la edad para usar el temporizador ni antes de mostrar anuncios, así que el SDK de anuncios de Google puede tratar los datos técnicos del <a href="#apartado-4">apartado 4</a> de cualquier persona que use el dispositivo. A los 16 años se alcanza la edad de consentimiento digital en todo el Espacio Económico Europeo, así que a partir de esa edad puedes decidir por ti mismo sobre los anuncios personalizados en el formulario de consentimiento. Si tienes menos de 16 años, necesitas el permiso de tu madre, padre o tutor para usar la app, te pedimos que rechaces la personalización de los anuncios en el formulario de consentimiento y no debes usar la función social: al unirte al ranking confirmas que tienes 16 años o más (no guardamos tu fecha de nacimiento). Si crees que un menor de 16 años ha creado un perfil social o nos ha facilitado datos, escríbenos a <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> y lo eliminaremos. La clasificación por edades de las tiendas (por ejemplo, 4+ en la App Store) indica que el contenido de la app es apto para todos los públicos, no a quién va dirigida. El único contenido generado por usuarios es el apodo de la función social, que se modera (<a href="#normas">apartado 9</a>). La app no tiene chat ni enlaces a web sin restricciones.</p>
+<h2 id="apartado-13">13. Seguridad</h2>
+<p>Las comunicaciones de la app con el servidor social, con las consultas de versión y con el SDK de anuncios usan cifrado en tránsito (HTTPS/TLS). En el servidor, el acceso a los datos sociales está restringido por políticas de seguridad a nivel de fila: cada persona solo puede leer sus propios datos, y toda escritura pasa por funciones del servidor que validan las reglas (por ejemplo, los puntos se calculan en el servidor). Los datos locales están en el almacenamiento privado de la app, protegido por el sistema operativo. Ningún sistema es infalible: si hubiera una brecha que te afecte, te lo comunicaremos como exige la ley.</p>
+<h2 id="apartado-14">14. Cambios en esta política</h2>
+<p>Si cambiamos esta política (por ejemplo, al añadir una función que recoja datos), publicaremos la nueva versión aquí y actualizaremos la fecha. Si el cambio es relevante, lo avisaremos en la app.</p>
+<h2 id="apartado-15">15. Contacto</h2>
+<p>Borja Alventosa Julià, desarrollador de Focity (persona física) · <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a></p>
+</article>
+<hr>
+<article id="en" lang="en">
+<h1>Focity Privacy Policy</h1>
+<p>Last updated: December 5, 2026</p>
+<p>Focity (the "app") is a gamified focus timer: you choose how long to concentrate, build a building in your personal city and keep a history of your sessions. Optionally, you can compare your points with friends and on a leaderboard. This policy explains what data the app handles, who handles it and what choices you have.</p>
+<p><strong>Controller:</strong> Borja Alventosa Julià, developer of Focity (an individual). Contact for privacy, moderation and account deletion: <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<h2 id="section-1">1. Summary</h2>
+<ul>
+<li><strong>You do not need an account to focus.</strong> We do not ask for your name, email, phone number or contacts. The timer, city, coins, history and statistics work offline and are stored <strong>only on your device</strong>.</li>
+<li><strong>Only if you turn on the optional friends and leaderboard feature</strong> (<a href="#section-3">section 3</a>) an <strong>anonymous</strong> profile (no email, no password) is created on a server run by our provider Supabase in the European Union (Central EU region, in Frankfurt, Germany). It holds your nickname (which other users can see), your friend code and your completed sessions. You can <strong>delete it whenever you want</strong>, inside the app or from the web (<a href="#delete-account">section 8</a>).</li>
+<li>The camera is used only if you open the QR scanner to add a friend: the image is processed on your device and is neither stored nor sent (<a href="#section-3">section 3</a>).</li>
+<li>The app is free and supported by <strong>Google AdMob ads</strong>. Google's SDK handles some technical device data to show ads, and AdMob may auction each ad slot among several advertising companies that receive part of that data (<a href="#section-4">section 4</a>). During a focus session only one square banner is shown, away from the controls (no full-screen ads), and there are no ads on the leaderboard and friends screens. You can limit ad personalization (<a href="#section-6">section 6</a>).</li>
+<li>The app checks the app store to find out whether a new version is available and, if yours is out of date, asks you to update (<a href="#section-5">section 5</a>).</li>
+<li>The app, including the friends and leaderboard feature, is intended for people aged 16 or older (<a href="#section-12">section 12</a>).</li>
+</ul>
+<h2 id="section-2">2. Data that stays on your device</h2>
+<p>The app stores locally, in the app's private storage (mostly in a SQLite database):</p>
+<ul>
+<li>your session history (date, duration, completed or failed status, chosen building);</li>
+<li>your coin balance, the buildings you bought and the state of your city;</li>
+<li>data needed for statistics and to limit ad frequency (local counters);</li>
+<li>if you use the social feature, the anonymous session of your profile (stored in the app's private preferences) and which completed sessions have already been sent to the leaderboard.</li>
+</ul>
+<p>This data does not leave your device, except as explained in <a href="#section-3">section 3</a>. It is deleted when you uninstall the app. On Android, the app does not take part in automatic backups. On iOS, the app's local data may be included in your device backups (iCloud or computer) that the operating system manages under your control; the developer has no access to those backups.</p>
+<p>The app does not use your precise location, microphone, photos, contacts, calendar or health data. The <strong>camera</strong> is used only to read a friend's QR code (<a href="#section-3">section 3</a>). The ambient sound mixer plays audio files bundled in the app.</p>
+<h2 id="section-3">3. Optional friends and leaderboard feature</h2>
+<p><strong>What it is.</strong> If you open the Ranking section and tap "Join", Focity creates an anonymous profile, asks for a <strong>nickname</strong> and gives you a <strong>friend code</strong> (also as a QR code). Other people can scan your code (or type it) to add you, so you can compare <strong>focus points</strong> (1 point per minute of a completed session) on a friends leaderboard and a global leaderboard, weekly or all-time. There is no chat, no messaging, no photos and no comments. If you never use it, no data is sent to our server, and without a connection the app keeps working.</p>
+<p><strong>Data processed.</strong></p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Detail</th>
+<th>Who sees it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anonymous user ID</td>
+<td>Random identifier of the anonymous session; no email, phone or real name</td>
+<td>Us and our provider. The app also receives it (as an opaque technical identifier, never shown on screen) to let other users block or report a profile</td>
+</tr>
+<tr>
+<td>Nickname</td>
+<td>3 to 16 characters you choose; goes through an automatic filter</td>
+<td><strong>Other users</strong>: your friends and anyone viewing the global leaderboard. Pick one that does not identify you</td>
+</tr>
+<tr>
+<td>Friend code</td>
+<td>8 random characters; the one in the QR</td>
+<td>Whoever you give it to or sees your QR. <strong>It is not a password: it does not prove you are you</strong></td>
+</tr>
+<tr>
+<td>Points and completed sessions</td>
+<td>Start and end time, duration in minutes and points. We do not upload failed sessions, your city, coins or buildings</td>
+<td>Other users see your points total (week or all-time), not your individual sessions</td>
+</tr>
+<tr>
+<td>Friend list</td>
+<td>Who you connected with</td>
+<td>You and that person</td>
+</tr>
+<tr>
+<td>Blocks and reports</td>
+<td>Who you block or report, the reason and an optional note of up to 280 characters</td>
+<td>Only us. The reported person does not see who reported them or the note</td>
+</tr>
+<tr>
+<td>Add-friend attempts</td>
+<td>Timestamps to limit abuse; discarded after 24 hours (on your next attempt) or when you delete the account</td>
+<td>Only us</td>
+</tr>
+<tr>
+<td>IP address and technical logs</td>
+<td>The provider records your IP address and technical data for each request (also in the authentication log when your anonymous session is created). In addition, your session stores the IP address and user agent (type of app and system) of the connection while your account exists</td>
+<td>The provider; we do not routinely look at them</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Camera.</strong> If you open the scanner, the app asks for camera permission to read a friend's QR code. The image is processed <strong>on your device</strong>: it is not stored, not sent to our server and not shared with anyone. Only a Focity code is accepted; no other link is opened. If you do not grant permission, you can type the code by hand. On <strong>Android</strong>, QR reading uses Google's <strong>ML Kit</strong> library, which may send Google diagnostic and usage analytics data (device and app data such as manufacturer, model and OS version, the app name and version, a per-installation identifier, performance metrics and error codes). According to Google's documentation, ML Kit does not transfer this data to third parties and encrypts it in transit; it does not include the camera image or the content of the QR code. On iOS the system's own reading feature is used. More information: <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener noreferrer">https://developers.google.com/ml-kit/android-data-disclosure</a>.</p>
+<p><strong>Sharing your invitation</strong> uses the system share sheet; the app does not access your contacts.</p>
+<p><strong>Why and legal basis (GDPR).</strong></p>
+<ul>
+<li>Creating your profile, connecting friends and showing leaderboards: providing the service you request by turning the feature on (Art. 6(1)(b)) and your affirmative action of creating the profile.</li>
+<li>Computing points and preventing cheating (server-side session validation, usage limits): our legitimate interest in a fair leaderboard (Art. 6(1)(f)).</li>
+<li>Moderating content (nickname filter, blocks, reports, hiding profiles) and limiting abuse: our legitimate interest in a safe service and the app stores' obligations about user-generated content (Art. 6(1)(f)).</li>
+</ul>
+<p>We do not use this data for advertising or profiling. It is <strong>not shared with Google AdMob</strong> or with other companies except our provider, and it is not combined with third-party data: it is not "tracking" (ATT).</p>
+<p><strong>Who processes it.</strong> <strong>Supabase</strong> acts as <strong>processor</strong>: it hosts the database and authentication and follows only our instructions. Its data processing agreement (DPA) is part of the Supabase terms of service we have accepted and includes the European Commission's standard contractual clauses. The database is in the <strong>Central EU (Frankfurt, Germany, European Union)</strong> region, and technical logs are stored in data centers in the European Union. To operate and secure the platform, Supabase processes some data outside that region: its main processor is Supabase Pte. Ltd. (Singapore), its affiliate Supabase, Inc. (US) provides technical and operational support, and it uses sub-processors, most of them in the US. Transfers outside the EEA may therefore occur, and they rely on the standard contractual clauses of its DPA. The app only sends data to our Supabase project over HTTPS.</p>
+<p><strong>Retention and deletion.</strong> See sections <a href="#delete-account">8</a> and <a href="#section-11">11</a>.</p>
+<h2 id="section-4">4. Ads: Google AdMob, UMP and ATT</h2>
+<p>The app shows ads through <strong>Google AdMob</strong> (Google LLC and, for users in the European Economic Area, the United Kingdom and Switzerland, Google Ireland Limited). Ad formats are: one square banner during a focus session, away from the controls, banners on the city and profile screens, occasional interstitial ads at natural transitions outside a session, and an optional rewarded ad that doubles the coins of a session. <strong>No ads are shown on the leaderboard and friends screens</strong>, where other users' nicknames appear.</p>
+<p>To serve and measure ads, the Google Mobile Ads SDK may automatically collect and share with Google and its advertising partners:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IP address (can be used to estimate approximate location)</td>
+<td>Advertising, analytics, fraud prevention</td>
+</tr>
+<tr>
+<td>Device advertising identifier (IDFA on iOS, Android advertising ID) and other device or app identifiers</td>
+<td>Advertising (personalized if you allow it), analytics, fraud prevention</td>
+</tr>
+<tr>
+<td>Ad interactions (impressions, taps, video views) and advertising data</td>
+<td>Advertising, measurement, analytics</td>
+</tr>
+<tr>
+<td>Diagnostic and performance information (crashes, launch time, hangs, energy use)</td>
+<td>Advertising, analytics, SDK improvement</td>
+</tr>
+</tbody>
+</table></div>
+<p>We do not send Google any data about your sessions, city, coins, statistics or social profile. Google acts as an independent controller under its own policies: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>. Data may be transferred outside the EEA with the safeguards Google describes (standard contractual clauses and/or the EU-US Data Privacy Framework).</p>
+<p><strong>Consent (UMP).</strong> We use Google's User Messaging Platform (UMP), a certified consent management platform. In the EEA, the UK and Switzerland you will be asked for consent before ads are requested. If you live in a US state with a privacy law, you can opt out of the "sale" or "sharing" of data for advertising in <strong>Settings &gt; Ad privacy options</strong>, which opens Google's form (that message does not appear on its own when you open the app). The app only requests ads when Google's consent system indicates it may do so based on your choices; until the form has been resolved, or if it fails, it does not request ads. If you do not accept personalization, you may see fewer ads or none, and the ads you see will not be personalized.</p>
+<p><strong>Tracking on iOS (ATT).</strong> On iPhone, after the consent message, iOS may ask whether you allow Focity to track you across other companies' apps and websites. If you allow it, Google's SDK may use the IDFA for personalized ads. If you decline, you will still see ads (less relevant) and the app works exactly the same. You can change your choice in <strong>iOS Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</p>
+<p><strong>Android.</strong> The advertising ID is optional; you can reset or delete it in the Android system settings (<strong>Settings &gt; Google &gt; Ads</strong>, or <strong>Settings &gt; Privacy &gt; Ads</strong>, depending on the version). The app declares the advertising ID permission that Google's ad services require.</p>
+<h3 id="mediation">Ad mediation and bidding</h3>
+<p class="otro-idioma"><a href="#mediacion" hreflang="es" lang="es">Versión en español</a></p>
+<p><strong>What it is.</strong> To get better ads, AdMob may auction each ad slot among several advertising companies ("mediation with bidding"). Google runs the auction on its servers: for bidding, the app only talks to the Google Mobile Ads SDK, and Google sends the bid request to the participating companies. The winning ad is shown in the same slots described above; mediation does not add ads or change where they appear.</p>
+<p><strong>Who can bid.</strong> Focity does not include the SDK of any other advertising company, only the Google Mobile Ads SDK. Participants are the <strong>Google AdMob Network</strong>, including the third-party buyers Google works with (Authorized Buyers and other ad buying platforms), and the <strong>SDK-less bidding sources</strong> in our AdMob account, among them: Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi (InMobi Exchange), Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group and Yieldmo. Some may not be active yet, or may not bid on every ad or in every country. The full, up-to-date list of companies is in the consent form (<strong>Settings &gt; Ad privacy options</strong>), which links to Google's list of ad technology providers.</p>
+<p><strong>Networks that are not integrated.</strong> Other networks (Unity Ads, AppLovin, Meta Audience Network, Mintegral and Pangle) can only take part as mediation networks if the app includes their own SDK, and Focity does <strong>not</strong> include it: they do not take part in Focity's mediation and do not run code or collect data on your device. If any of those companies buys ads as a third-party buyer within the AdMob Network, it only receives the data described below, like any other buyer, and appears in the consent form's list. If a future version integrates any of them or any other company, we will update this list and the date of this policy before releasing that version, and explain what data their SDK could collect on your device.</p>
+<p><strong>What data they receive.</strong> To bid, when an ad loads the participating companies may receive, through Google:</p>
+<ul>
+<li>technical device and app data (model, operating system, language, screen size, the app and the ad slot);</li>
+<li>your IP address and an approximate location derived from it (country, region or city); the app does not use your precise location;</li>
+<li>the advertising identifier: on iPhone, the IDFA <strong>only if you allowed tracking</strong> (ATT); on Android, the advertising ID unless you deleted it, always subject to the choices you make in the consent form;</li>
+<li>data on how you interact with the winning ad (whether it was shown, whether you tapped it).</li>
+</ul>
+<p><strong>When the ad is shown.</strong> The winning ad is displayed inside the app in an embedded browser. To download it and measure whether it was seen or tapped, your device may connect directly to the servers of the company serving it, the advertiser or their measurement and verification providers, without going through Google. Those companies receive your IP address and technical data from the embedded browser (for example, the user agent).</p>
+<p>They do not receive your name, email or phone number (the app does not ask for them), or your sessions, city, coins, statistics or anything from your social profile.</p>
+<p><strong>Who is responsible for this data and international transfers.</strong> Each company processes this data as a controller under its own privacy policy (the consent form links to each one). Some are based or process data outside the European Economic Area (for example, in the US). Each company is responsible for its own international transfers and relies on the safeguards stated in its policy (an adequacy decision, the EU-US Data Privacy Framework or the standard contractual clauses of Art. 46 GDPR). Google commits, in the AdMob data protection terms we have accepted, to process this data in line with data protection law, and the choices you make in the consent form are sent with every bid request to the participating companies.</p>
+<p><strong>Legal basis.</strong> Accessing and storing information on your device to show advertising, personalized or not, and the participation of these companies in the auction rely on your consent (Art. 6(1)(a) GDPR and Art. 22(2) of the Spanish Information Society Services Act, LSSI), which you can withdraw at any time. Google and its partners may rely on their legitimate interest (Art. 6(1)(f) GDPR) for ad measurement, fraud prevention and ad security, only for the part that does not require accessing or storing information on your device (that still needs your consent). <strong>You can object to that legitimate interest at any time</strong> in the consent form ("Manage options", legitimate interest section, for each purpose and each partner), from <strong>Settings &gt; Ad privacy options</strong>, or by writing to us at <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<p><strong>Your control.</strong> In the EEA, the UK and Switzerland, Google's consent form shows the full, up-to-date list of the companies that may receive your data ("advertising partners"), with a link to each one's policy, and lets you accept or refuse them. The app only requests ads when Google's consent system indicates it may do so based on your choices; if you do not accept personalization, you may see fewer ads or none, and the ads you see will not be personalized. You can see the list again and change or withdraw your choice at any time in <strong>Settings &gt; Ad privacy options</strong>, and tracking on iOS in <strong>iOS Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. Withdrawing consent does not affect earlier processing. To exercise your rights with a specific company, use the contact details in its policy, or write to us at <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> and we will help (<a href="#section-10">section 10</a>).</p>
+<p><strong>US residents.</strong> If you live in a state with a privacy law (California and others), the use of identifiers by Google and these companies for personalized advertising may count as a "sale" or "sharing" of personal information. You can opt out at any time in <strong>Settings &gt; Ad privacy options</strong>, which opens Google's form, and we will not treat you differently for it (<a href="#section-10">section 10</a>).</p>
+<h2 id="section-5">5. Version check and updates</h2>
+<p>To check whether a new version is available and, when yours is out of date, ask you to update from the store, the app makes minimal network requests:</p>
+<ul>
+<li><strong>iOS:</strong> an HTTPS request to the public App Store lookup API (<code>itunes.apple.com/lookup</code>) with the app identifier and the country code of your device's region, to read the published version number. Apple receives your IP address, as in any connection.</li>
+<li><strong>Android:</strong> Google Play's in-app update service (Play In-App Updates), run by Google Play, which reports whether an installable new version exists.</li>
+<li><strong>Version file:</strong> the app downloads a small public file <code>version.json</code> (minimum version and an emergency switch) hosted at <a href="https://borjeta.github.io/focity/version.json" rel="noopener noreferrer">https://borjeta.github.io/focity/version.json</a>, on GitHub Pages. GitHub, the hosting provider, sees your IP address. No identifier of yours is sent.</li>
+</ul>
+<p>We do not use these requests to identify you and we keep no data from them. If a request fails, the app keeps working.</p>
+<h2 id="section-6">6. Your choices and how to withdraw consent</h2>
+<ul>
+<li><strong>Settings &gt; Ad privacy options</strong> (Settings opens from the Profile tab; the option is enabled when your region requires it, and not during a focus session): reopens Google's consent form so you can change or withdraw your choice at any time.</li>
+<li><strong>iOS:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking (allow or deny tracking) and Settings &gt; Privacy &amp; Security &gt; Apple Advertising.</li>
+<li><strong>Android:</strong> in the Android system settings, Settings &gt; Google &gt; Ads (or Settings &gt; Privacy &gt; Ads, depending on the version): reset or delete the advertising ID and limit personalization.</li>
+<li><strong>Camera:</strong> you can withdraw the permission in the system settings at any time; the scanner will stop working and you can add friends by typing their code.</li>
+<li><strong>Social account:</strong> in <strong>Settings &gt; Social account</strong> you can change your nickname, see and unblock people you blocked and <strong>delete your social account</strong> (<a href="#delete-account">section 8</a>).</li>
+<li><strong>Uninstalling the app</strong> deletes all local data, but does <strong>not</strong> delete your social profile on the server: delete it first (<a href="#delete-account">section 8</a>).</li>
+<li>You can <strong>report an inappropriate ad</strong> from the ad itself (information icon or "Why this ad") or by writing to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</li>
+</ul>
+<h2 id="section-7">7. Processors and third parties</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>What for</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase</td>
+<td>Database and authentication of the social feature</td>
+<td>Processor (<a href="#section-3">section 3</a>)</td>
+</tr>
+<tr>
+<td>Google AdMob (Google LLC / Google Ireland Limited)</td>
+<td>Ads and ad measurement</td>
+<td>Independent controller (<a href="#section-4">section 4</a>)</td>
+</tr>
+<tr>
+<td>AdMob mediation and bidding partners (AdMob Network, including Google's third-party buyers, and SDK-less bidding sources, among them Adagio, Bidease, Chocolate Platform, Equativ, Index Exchange, InMobi, Magnite, Media.net, Nexxen, OneTag, OpenX, PubMatic, Smaato, Verve Group and Yieldmo; full list in the consent form)</td>
+<td>Bidding for ad slots and showing the winning ad</td>
+<td>Independent controllers, each under its own policy (<a href="#section-4">section 4</a>, "Ad mediation and bidding")</td>
+</tr>
+<tr>
+<td>Company serving the winning ad, advertiser and their measurement providers</td>
+<td>Downloading the ad and measuring whether it was seen or tapped</td>
+<td>Receive your IP when the ad is shown (<a href="#section-4">section 4</a>)</td>
+</tr>
+<tr>
+<td>Google ML Kit (Android only)</td>
+<td>Reading the QR code on the device</td>
+<td>Library diagnostics (<a href="#section-3">section 3</a>)</td>
+</tr>
+<tr>
+<td>Apple (App Store) and Google (Google Play)</td>
+<td>Version check and app distribution</td>
+<td>Independent controllers (<a href="#section-5">section 5</a>)</td>
+</tr>
+<tr>
+<td>GitHub (GitHub Pages), host of <code>version.json</code></td>
+<td>Serving a public file</td>
+<td>Sees your IP (<a href="#section-5">section 5</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>We do not sell your data for money, and we do not hand your sessions, city, coins or social profile to other companies. Technical data for ads is collected by Google and its bidding partners as explained in <a href="#section-4">section 4</a>. Supabase is bound by its DPA to process the data only on our instructions and with the safeguards required by the GDPR (Art. 28), and Google commits in the AdMob terms to process ad data in line with data protection law; each bidding partner is responsible for its own processing under its policy (sections <a href="#section-3">3</a> and <a href="#section-4">4</a>).</p>
+<h2 id="delete-account">8. Delete your account</h2>
+<p class="otro-idioma"><a href="#borrar-cuenta" hreflang="es" lang="es">Versión en español</a></p>
+<p>This section explains how to delete the social account of <strong>Focity</strong>, the app by <strong>Borja Alventosa Julià</strong> (its developer, as shown on the store listing), and can be linked directly with <code>#delete-account</code> (the Spanish version of this section is at <code>#borrar-cuenta</code>). Without a social account there is nothing to delete on our server: your city, coins and history are only on your device.</p>
+<h3>8.1. If you still have the app</h3>
+<ol>
+<li>Open Focity and go to <strong>Settings &gt; Social account</strong> (also from the Ranking tab, with the account icon).</li>
+<li>Tap <strong>Delete social account</strong> and confirm.</li>
+</ol>
+<p>Deletion is <strong>immediate</strong> and permanent; you do not need to write to us or create a password. Your anonymous user, nickname and friend code, sessions and points, friendships, blocks, and the reports made about your account are removed from our server, and you disappear from the leaderboards. The reports you sent about other people are <strong>kept without your identity</strong> (the link to your account and your optional note are erased) to protect other players; see <a href="#delete-account">section 8.3</a>. Your city, coins, history and statistics stay on your device until you uninstall the app.</p>
+<h3>8.2. If you no longer have the app (uninstalled, lost your phone or cannot sign in)</h3>
+<p>You can request deletion <strong>without reinstalling or reopening the app</strong>: write to <strong><a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a></strong> with the subject "Delete my Focity account" and include:</p>
+<ul>
+<li>your <strong>nickname</strong> and, if you remember it, your <strong>friend code</strong> (8 characters, for example from an invitation you sent);</li>
+<li>optionally, roughly how many points you had and the week of your last session.</li>
+</ul>
+<p><strong>How we check the account is yours.</strong> Accounts are anonymous and the friend code is public (your friends see it), so it is not enough to prove you own the account. We do this:</p>
+<ol>
+<li>If you still have the app and the session on the device, we will email you a random word; change your nickname to that word in <strong>Settings &gt; Social account</strong> within 7 days. Once we see your profile showing it, we <strong>delete the account</strong> and confirm it to you.</li>
+<li>If you no longer have the session (for example, you uninstalled the app), there is <strong>no technical way to prove ownership</strong> of an anonymous account. In that case we check that what you tell us matches the profile (nickname, code, approximate points, week of the last session). If it matches, we <strong>remove your profile from leaderboards and lists immediately</strong> and <strong>delete</strong> it as well; if we cannot check it, we will tell you and, even so, we will <strong>hide the profile</strong> from the leaderboards while we sort it out.</li>
+</ol>
+<p>We reply within <strong>7 days</strong>. If information is missing, we will ask you for it; you can also exercise your rights from <a href="#section-10">section 10</a> the same way. An orphaned social account (one nobody uses any more) is never accessible to anyone again and may be removed by cleanup (<a href="#section-11">section 11</a>).</p>
+<h3>8.3. What is deleted and what is kept</h3>
+<ul>
+<li><strong>Deleted</strong> (immediately in 8.1, within the period given in 8.2): anonymous user and its session (with the IP address stored in it), profile, nickname, friend code, sessions and points, friendships, blocks, reports received about your account, and add-friend attempts.</li>
+<li><strong>Kept without your identity:</strong> the reports you sent about other people stay for moderation purposes, without any link to your account and without your optional note (only the reason, the date and the nickname of the reported person at that moment remain), for up to 12 months.</li>
+<li><strong>May be kept for a limited time, for security and because of how the provider works:</strong><ul>
+<li>the provider's technical logs and its authentication log, with your IP address and the date of each request (for example, when your anonymous session was created): the provider keeps them according to the plan we use (currently 1 day) and, under its data processing agreement, may keep copies and logs of its systems for a limited time after deletion. We keep no other copy;</li>
+<li>a minimal log of any moderation measures we took (date, anonymous identifier and reason), to defend against claims and prevent fraud, for up to 12 months.</li>
+</ul>
+</li>
+<li><strong>Not deleted:</strong> what is only on your device: uninstall the app to remove it.</li>
+</ul>
+<h2 id="rules">9. Community rules and moderation</h2>
+<p class="otro-idioma"><a href="#normas" hreflang="es" lang="es">Versión en español</a></p>
+<p>By creating your profile you accept these rules. They apply to your nickname, which is the only content of yours that other people see, and to the use of the leaderboard.</p>
+<p><strong>Not allowed:</strong></p>
+<ul>
+<li>an offensive, hateful or discriminatory, sexual or violent nickname, one that impersonates someone else, reveals personal data (your full name, email, phone, social media) or is advertising or spam;</li>
+<li>cheating: submitting sessions you did not complete, or tampering with the clock or the server to earn points;</li>
+<li>harassing other people with false reports or mass add-friend attempts, or creating accounts to get around a block or a ban.</li>
+</ul>
+<p><strong>How moderation works:</strong></p>
+<ul>
+<li>Nicknames go through an <strong>automatic filter</strong> when created and when changed. It is not perfect, which is why reporting exists.</li>
+<li>You can <strong>report</strong> any user from the leaderboard or the friends list (reasons: offensive nickname, cheating, harassment or other; with an optional note) and <strong>block</strong> them. A block is immediate: you stop seeing each other in leaderboards and lists, and any friendship ends.</li>
+<li>We review reports within a target of <strong>72 hours</strong> of receiving them. We may <strong>hide a profile</strong> from leaderboards, <strong>change an unacceptable nickname</strong>, <strong>delete fraudulent sessions</strong> or <strong>delete the account</strong> if the breach is serious or repeated, without prior notice when needed to protect other people.</li>
+<li>If you think we got it wrong, write to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> and we will review it. Accounts are anonymous, so we cannot stop someone who was removed from creating another one, but we watch new nicknames and reports.</li>
+<li>There are usage limits (for example, on add-friend attempts and on reports per day) to prevent abuse.</li>
+</ul>
+<p><strong>Moderation contact:</strong> <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. It is also reachable from the app.</p>
+<h2 id="section-10">10. Your rights</h2>
+<p><strong>GDPR (EEA, UK and Switzerland).</strong> You have the right of access, rectification, erasure, restriction, objection and portability, to withdraw consent at any time (without affecting earlier processing) and to lodge a complaint with your data protection authority (in Spain, the Spanish Data Protection Agency, AEPD, <a href="https://www.aepd.es" rel="noopener noreferrer">https://www.aepd.es</a>). Legal bases: your consent for advertising data (Art. 6(1)(a)) and the legitimate interest of Google and its partners in ad measurement and fraud prevention (Art. 6(1)(f)), which you can object to (<a href="#section-4">section 4</a>); providing the service you request for the leaderboard feature (Art. 6(1)(b)); and, to prevent cheating, moderate and keep the service safe, legitimate interest (Art. 6(1)(f)). For your social account, access, rectification (changing your nickname) and erasure are exercised in the app (<a href="#section-6">section 6</a>) and, if you cannot, by writing to us as explained in <a href="#delete-account">section 8</a>; since an anonymous account has no email or name attached, to handle these rights we may ask you for details that confirm the profile is yours. For data handled by Google or its bidding partners, contact them (or write to us and we will help). For any other request write to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>.</p>
+<p><strong>Right to object.</strong> You can object at any time, on grounds relating to your particular situation, to processing based on legitimate interest (Art. 6(1)(f) GDPR): for the social feature by writing to us at <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>, and for advertising in the consent form (<a href="#section-4">section 4</a>).</p>
+<p><strong>California and other US states (CCPA/CPRA and similar state laws).</strong> The app allows Google and its advertising partners, including the mediation and bidding partners (<a href="#section-4">section 4</a>), to collect identifiers (advertising ID, IP address), app activity (ad interactions) and diagnostic data for advertising and measurement purposes. If you use the social feature, we also handle an anonymous identifier, your nickname and friend code, your app activity (completed sessions and points) and the content you generate (friends, blocks and reports) to provide the service, through a service provider (Supabase); this data is <strong>not sold or shared</strong> for cross-context behavioral advertising. We do not sell personal data for money; the use of identifiers by Google and its bidding partners for personalized advertising may count as a "sale" or "sharing" under these laws. You can <strong>opt out</strong> at any time in <strong>Settings &gt; Ad privacy options</strong> (<a href="#section-6">section 6</a>) and through your device settings. You have the right to know, access, correct and delete your personal information and not to be discriminated against for exercising your rights; write to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a>. If we deny your request, you can appeal by writing to the same address with the subject "Appeal"; you can also act through an authorized agent. We honor the opt-out signals handled by Google's consent message.</p>
+<p><strong>Latin America (for example Brazil's LGPD and data protection laws of Mexico, Argentina, Chile, Colombia and other countries).</strong> You can request access, correction, deletion, information about who your data is shared with, and revoke your consent by writing to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> or using the options in sections <a href="#section-6">6</a> and <a href="#delete-account">8</a>.</p>
+<h2 id="section-11">11. Retention</h2>
+<ul>
+<li><strong>On your device:</strong> until you delete it or uninstall the app.</li>
+<li><strong>Social account:</strong> while your account exists. It is deleted instantly when you use <strong>Delete social account</strong> (<a href="#delete-account">section 8</a>). An anonymous account is lost when you uninstall the app or clear its data (the session lives on the device): it stays inaccessible to everyone on the server until it is deleted on request (<a href="#delete-account">section 8</a>) or by cleanup. If your profile is not created when you join (for example, because the nickname does not pass the filter and you do not try again), an anonymous user without a profile, with its session, remains on the server and is removed the same way. We may delete accounts that have been inactive for a long time.</li>
+<li><strong>Provider logs:</strong> according to the plan we use (currently 1 day), plus the copies and system logs the provider may keep for a limited time (<a href="#delete-account">section 8.3</a>).</li>
+<li><strong>Moderation log:</strong> up to 12 months (<a href="#delete-account">section 8.3</a>).</li>
+<li><strong>Reports you sent, after you delete your account:</strong> kept without your identity for up to 12 months (<a href="#delete-account">section 8.3</a>).</li>
+<li><strong>Add-friend attempts:</strong> discarded after 24 hours or when the account is deleted.</li>
+<li><strong>Data handled by Google</strong> (ads, ML Kit) <strong>and the bidding partners</strong> (<a href="#section-4">section 4</a>): according to each one's policies.</li>
+<li>We keep no personal data on other servers of our own.</li>
+</ul>
+<h2 id="section-12">12. Children and minimum age</h2>
+<p>Focity, including its friends and leaderboard feature, is intended for people aged <strong>16 or older</strong>. The app does not ask your age to use the timer or before showing ads, so Google's ad SDK may process the technical data described in <a href="#section-4">section 4</a> of anyone who uses the device. At 16 you reach the digital age of consent throughout the European Economic Area, so from that age you can decide for yourself about personalized ads in the consent form. If you are under 16, you need permission from a parent or guardian to use the app, we ask you to refuse ad personalization in the consent form, and you must not use the social feature: by joining the leaderboard you confirm that you are 16 or older (we do not store your date of birth). If you believe someone under 16 has created a social profile or provided data to us, write to <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a> and we will delete it. The stores' age ratings (for example, 4+ on the App Store) mean that the app's content is suitable for all audiences, not who the app is intended for. The only user-generated content is the nickname of the social feature, which is moderated (<a href="#rules">section 9</a>). The app has no chat and no unrestricted web links.</p>
+<h2 id="section-13">13. Security</h2>
+<p>The app's communications with the social server, the version checks and the ad SDK use encryption in transit (HTTPS/TLS). On the server, access to social data is restricted by row-level security policies: each person can only read their own data, and every write goes through server functions that validate the rules (for example, points are computed on the server). Local data is stored in the app's private storage, protected by the operating system. No system is infallible: if a breach affects you, we will tell you as the law requires.</p>
+<h2 id="section-14">14. Changes to this policy</h2>
+<p>If we change this policy (for example, by adding a feature that collects data), we will publish the new version here and update the date. For material changes we will notify you in the app.</p>
+<h2 id="section-15">15. Contact</h2>
+<p>Borja Alventosa Julià, developer of Focity (an individual) · <a href="mailto:borjawebspubli@gmail.com">borjawebspubli@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
