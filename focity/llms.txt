@@ -1,0 +1,33 @@
+# Focity
+
+> Focity is a focus timer for iPhone with a gamified city. You set a session from 15 to 120 minutes and, if you finish it, you earn coins to build and upgrade an isometric 6×6 city and focus points to level up. You don't need an account to focus. Free, with ads (Google AdMob). Optional friends (QR code or friend code) and a global or friends ranking of focus points. Available in English, Spanish, Portuguese, French, German and Italian (follows the device language).
+
+Key facts (same as the App Store listing and the privacy policy):
+
+- Name: Focity. Store subtitle: "Focus Timer & City Builder" (English), "Temporizador de concentración" (Spanish).
+- Platform: iPhone (iOS). App Store: https://apps.apple.com/app/id6843533837 (app ID 6843533837). Bundle ID: com.borjeta.focity. There is no Google Play listing yet.
+- How it works: set a timer from 15 to 120 minutes; finish the session to earn coins and focus points (1 point per focused minute); leave the app during focus for more than 10 seconds and the session fails (no coins, and a ruin appears in your city).
+- Features: 10 kinds of buildings you can upgrade, levels, daily streaks, 15 achievements, a four-sound ambient mixer (rain, fireplace, coffee shop, white noise), statistics for the last 7 days, light and dark themes.
+- No account needed to focus. The timer, history, coins, city and sounds work offline and stay on the device. Only the optional ranking needs an internet connection and creates an anonymous profile (nickname, no name, email, contacts or location).
+- Social safety: nicknames go through an automatic filter; players can be reported and blocked; the social account can be deleted from the app (Settings > Social account > Delete social account).
+- Business model: free with ads from Google AdMob. During a focus session only one rectangular banner is shown, never a full-screen ad.
+- Developer: Borja Alventosa Julià. Contact: borjawebspubli@gmail.com
+
+## Pages
+
+- [Focity home page (Spanish and English)](https://borjeta.github.io/focity/): what Focity is, how it works, optional social features, ads and FAQ.
+- [FAQ in English](https://borjeta.github.io/focity/#faq): what Focity is, whether it is free, accounts, offline use, leaving the app, deleting the social account, contact.
+- [Preguntas frecuentes en español](https://borjeta.github.io/focity/#preguntas-frecuentes)
+
+## Legal and support
+
+- [Privacy policy (English)](https://borjeta.github.io/focity/privacidad.html#en)
+- [Política de privacidad (español)](https://borjeta.github.io/focity/privacidad.html)
+- [Community rules (English)](https://borjeta.github.io/focity/privacidad.html#rules)
+- [Normas de la comunidad (español)](https://borjeta.github.io/focity/privacidad.html#normas)
+- [Delete your account (English)](https://borjeta.github.io/focity/privacidad.html#delete-account)
+- [Borrar tu cuenta (español)](https://borjeta.github.io/focity/privacidad.html#borrar-cuenta)
+
+## Optional
+
+- [App Store listing](https://apps.apple.com/app/id6843533837)

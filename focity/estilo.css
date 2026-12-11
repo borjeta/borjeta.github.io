@@ -52,3 +52,28 @@ th { font-weight: 700; }
 mark.pendiente { background: var(--mark-bg); color: var(--mark-fg); padding: 0 .25em; border-radius: 4px; font-weight: 700; }
 .borrador { background: var(--warn-bg); color: var(--warn-fg); border-radius: 12px; padding: .8rem 1rem; margin: 1.2rem 0; }
 .otro-idioma { margin: -.2rem 0 .9rem; font-size: .9rem; color: var(--muted); }
+
+/* ---- Página de inicio (index.html). Clases nuevas que la política no usa; lo único global es el desplazamiento suave de las anclas (solo sin «reducir movimiento»). ---- */
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.subtitulo { margin: -.5rem 0 .9rem; font-size: 1.15rem; font-weight: 600; color: var(--muted); }
+.lead { font-size: 1.08rem; }
+.acciones { margin: 1.4rem 0 .9rem; }
+.boton { display: inline-block; min-height: 48px; padding: .72rem 1.4rem; border: 1px solid transparent;
+  border-radius: 14px; background: #5B3FE8; color: #FFFFFF; font-weight: 700; text-decoration: none; }
+.boton:hover { background: #4E33D1; }
+.boton:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (prefers-color-scheme: dark) { .boton { border-color: #9B85FF; } }
+.etiquetas { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.etiquetas li { margin: 0; padding: .15rem .75rem; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); color: var(--muted); font-size: .9rem; }
+.byline { margin: .4rem 0 0; color: var(--muted); font-size: .95rem; }
+.tarjetas { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.tarjeta { margin: 0; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.tarjeta h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+.tarjeta p { margin: 0; color: var(--muted); }
+.pie { margin-top: 2.5rem; padding-top: 1.1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+.pie p { margin: .3rem 0; }
+
+.actualizado{font-size:.85rem;opacity:.75;margin-top:.25rem}
+.titulo-idioma{font-size:2rem;margin-top:2.5rem}
