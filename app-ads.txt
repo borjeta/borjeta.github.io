@@ -69,3 +69,9 @@ smartadserver.com, 4926, RESELLER, 060d053dcf45cbf3
 voisetech.com, 1127, RESELLER, 9009ef0379162448
 # OpenX (Open Bidding)
 openx.com, 676708080, DIRECT, 6a698e2ec38604c6
+
+# Equativ (Open Bidding, correo del 2026-12-07)
+smartadserver.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4194, RESELLER, 060d053dcf45cbf3
+# Magnite DV+ (Open Bidding)
+rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
