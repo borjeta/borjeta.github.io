@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "regions": [
+    {
+      "id": "iberia",
+      "name": {
+        "es": "Península Ibérica",
+        "en": "Iberian Peninsula"
+      },
+      "bbox": [
+        -9.6,
+        35.9,
+        3.4,
+        43.9
+      ],
+      "coverage": "species",
+      "data_quality": {
+        "level": 1,
+        "note": {
+          "es": "Hospedadores de calidad (MFE25 en España, ForestPaths); la densidad de ocurrencias con licencia comercial limita: de la tierra de la región, 18 % con calidad de datos buena, 43 % limitada y 40 % muy limitada (medido en el mapa global del 2026-11-22). La confianza de cada mapa va en la ficha de punto.",
+          "en": "Good host layers (MFE25 in Spain, ForestPaths); the density of commercially licensed occurrences is the limit: of the region's land, 18% has good data quality, 43% limited and 40% very limited (measured in the global map of 2026-11-22). Each map's confidence is shown in the point sheet."
+        },
+        "label": {
+          "es": "Limitada",
+          "en": "Limited"
+        }
+      },
+      "pack_ids": [
+        "soria-urbion",
+        "serrania-cuenca",
+        "pirineo-navarro",
+        "montes-de-leon"
+      ]
+    }
+  ]
+}

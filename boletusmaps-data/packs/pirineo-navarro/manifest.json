@@ -1,0 +1,1644 @@
+{
+  "schema_version": 1,
+  "kind": "mycomap-pack",
+  "id": "pirineo-navarro",
+  "name": {
+    "es": "Pirineo navarro",
+    "en": "Navarre Pyrenees"
+  },
+  "description": {
+    "es": "Irati, Quinto Real, Roncal y Belagua: hayedos y abetales del Pirineo occidental.",
+    "en": "Irati, Quinto Real, Roncal and Belagua: beech and fir forests of the western Pyrenees."
+  },
+  "region": "iberia",
+  "bbox": [
+    -1.85,
+    42.65,
+    -0.85,
+    43.25
+  ],
+  "created": "2026-11-23T20:43:54Z",
+  "data_version": "2026-11-23.6728d11d",
+  "app_data_version": "2026-11-23.72746b4d",
+  "fingerprint": "0e619eeedd9b9012dcdc0a097d357c4989d11ced506c8a391f4256f7e62488d5",
+  "size_bytes": 48343725,
+  "files": [
+    {
+      "path": "basemap.pmtiles",
+      "bytes": 42784533,
+      "sha256": "55de7e292a7cfe8793981bc4110bbdfe517d12463203ac2ab0cad7fd8e650922",
+      "kind": "basemap"
+    },
+    {
+      "path": "style.json",
+      "bytes": 173972,
+      "sha256": "ccd1684c340b35c3b934b1694896698fbb651fa9dc920de4260b436fe3869fc3",
+      "kind": "style"
+    },
+    {
+      "path": "glyphs.tar",
+      "bytes": 819200,
+      "sha256": "5403084349cb2ba85c02ea7e25c78b1fd911047caeb39e52c2522ca0b84a12ce",
+      "kind": "glyphs"
+    },
+    {
+      "path": "sprites.tar",
+      "bytes": 61440,
+      "sha256": "90c7a66e55aa3e64d243518957d260a815595a659ea7802f12997492a8f83c69",
+      "kind": "sprites"
+    },
+    {
+      "path": "point_info.tif",
+      "bytes": 231850,
+      "sha256": "ea7af9a4a3d899432890f3610622609d9d9c3bd9fb21ac979f115b5e9a5e3b75",
+      "kind": "point_info"
+    },
+    {
+      "path": "hab-amanita-caesarea.pmtiles",
+      "bytes": 253568,
+      "sha256": "3bc4e0c98a9aa226cf3f04954ffb7183a720f41548afa094ef6d686be48ec8d4",
+      "kind": "hab",
+      "species": "amanita-caesarea"
+    },
+    {
+      "path": "hab-boletus-edulis.pmtiles",
+      "bytes": 306779,
+      "sha256": "0de344b9f9484176c41ed7017de4048b805bf60beab8fc9c8605cba6bf2e9c06",
+      "kind": "hab",
+      "species": "boletus-edulis"
+    },
+    {
+      "path": "hab-cantharellus-cibarius.pmtiles",
+      "bytes": 356390,
+      "sha256": "4c655b314cff84125962eb4cd2fc0f1aff6f50f67d4466e79adfc9f082d134c5",
+      "kind": "hab",
+      "species": "cantharellus-cibarius"
+    },
+    {
+      "path": "hab-craterellus-cornucopioides.pmtiles",
+      "bytes": 286445,
+      "sha256": "2d634c0266eecdcd744bbb5de05c708f002d89e0d9d8ed51a5f41c2321c92fb4",
+      "kind": "hab",
+      "species": "craterellus-cornucopioides"
+    },
+    {
+      "path": "hab-craterellus-tubaeformis.pmtiles",
+      "bytes": 309578,
+      "sha256": "d697d20ed289eda0b9094f0c7fffe80827858dafadbe89f5252e4d820f1b8aef",
+      "kind": "hab",
+      "species": "craterellus-tubaeformis"
+    },
+    {
+      "path": "hab-hydnum-repandum.pmtiles",
+      "bytes": 343914,
+      "sha256": "2baf63f2f7853b6dac1d489a19c33f3418692fa42b9f86b0b68ef39a7483640e",
+      "kind": "hab",
+      "species": "hydnum-repandum"
+    },
+    {
+      "path": "hab-lactarius-deliciosus.pmtiles",
+      "bytes": 301990,
+      "sha256": "599610699d809891fd9f113a870617929190330e28ec89bc1213905493350a86",
+      "kind": "hab",
+      "species": "lactarius-deliciosus"
+    },
+    {
+      "path": "hab-macrolepiota-procera.pmtiles",
+      "bytes": 345411,
+      "sha256": "51ed7f4d8f6ad447d1bfafc2d29b97d8c6e85c8368468f8aafbd5f63a43b5ff0",
+      "kind": "hab",
+      "species": "macrolepiota-procera"
+    },
+    {
+      "path": "hab-morchella.pmtiles",
+      "bytes": 277668,
+      "sha256": "72d5d3a5c6101e6230ba8ffbb0132ac39cbe866b6248f0d1d561995dc2007570",
+      "kind": "hab",
+      "species": "morchella"
+    },
+    {
+      "path": "hab-tuber-aestivum.pmtiles",
+      "bytes": 57467,
+      "sha256": "76630cc9ef55e1179de316bff809a13bc0ac29710161dd1e4ac787bd54ba2c3f",
+      "kind": "hab",
+      "species": "tuber-aestivum"
+    },
+    {
+      "path": "hab-tuber-melanosporum.pmtiles",
+      "bytes": 43450,
+      "sha256": "542f01f0f0baaab9cde70c72fd9f5cf538403524eb919f444f87781118444f81",
+      "kind": "hab",
+      "species": "tuber-melanosporum"
+    },
+    {
+      "path": "conf-amanita-caesarea.pmtiles",
+      "bytes": 4413,
+      "sha256": "0f688acdd8bb034ce3a33c9b252e479746ee6043f906fde8ceaf20efa397cf55",
+      "kind": "confidence",
+      "species": "amanita-caesarea"
+    },
+    {
+      "path": "conf-boletus-edulis.pmtiles",
+      "bytes": 9188,
+      "sha256": "4adf4285d03d4d978ff358f757a196a0a0d6ff05a7a33a53987a360a2ba20c5c",
+      "kind": "confidence",
+      "species": "boletus-edulis"
+    },
+    {
+      "path": "conf-cantharellus-cibarius.pmtiles",
+      "bytes": 9502,
+      "sha256": "eb14678291a8d3e5537d492d3cc07a35ad4d71925b53dec4c193e9193c97b140",
+      "kind": "confidence",
+      "species": "cantharellus-cibarius"
+    },
+    {
+      "path": "conf-craterellus-cornucopioides.pmtiles",
+      "bytes": 4427,
+      "sha256": "a41c7e5bda5da5134e8504251ae6400f72e227049c86ce3619bfff9d39f17be5",
+      "kind": "confidence",
+      "species": "craterellus-cornucopioides"
+    },
+    {
+      "path": "conf-craterellus-tubaeformis.pmtiles",
+      "bytes": 8892,
+      "sha256": "29de6f861e904a34a627ce1010b2385a966251a75a16461306141082d87906d7",
+      "kind": "confidence",
+      "species": "craterellus-tubaeformis"
+    },
+    {
+      "path": "conf-hydnum-repandum.pmtiles",
+      "bytes": 8801,
+      "sha256": "187edb928d0dea1d30857b5a1a0718cc703e3a5dc8894e9863f26d2991c49ef4",
+      "kind": "confidence",
+      "species": "hydnum-repandum"
+    },
+    {
+      "path": "conf-lactarius-deliciosus.pmtiles",
+      "bytes": 9829,
+      "sha256": "a9d8ff0aa21657b0230ae336e6835a097a3ffb414d53f076b84b9bae5516f87e",
+      "kind": "confidence",
+      "species": "lactarius-deliciosus"
+    },
+    {
+      "path": "conf-macrolepiota-procera.pmtiles",
+      "bytes": 9908,
+      "sha256": "9892ad8bc5793a167e93d284512726063cec5e21e5089d68bdd65b820e366a5b",
+      "kind": "confidence",
+      "species": "macrolepiota-procera"
+    },
+    {
+      "path": "conf-morchella.pmtiles",
+      "bytes": 13727,
+      "sha256": "c6daecb9bcc1256b90bb8a8b6f9dfe28fd30e563a2e0b6f81288af6a155d6102",
+      "kind": "confidence",
+      "species": "morchella"
+    },
+    {
+      "path": "conf-tuber-aestivum.pmtiles",
+      "bytes": 5568,
+      "sha256": "59529a5a8620d1764263204cb7f3ee508fba31559a7bb0c1dc7c86ef1264d870",
+      "kind": "confidence",
+      "species": "tuber-aestivum"
+    },
+    {
+      "path": "conf-tuber-melanosporum.pmtiles",
+      "bytes": 5612,
+      "sha256": "8787cf072febda6563b031e8647f1acb6775c75ba268efb29d825deb3186cde4",
+      "kind": "confidence",
+      "species": "tuber-melanosporum"
+    },
+    {
+      "path": "protected.pmtiles",
+      "bytes": 1300203,
+      "sha256": "8d1d5fc3505671899b9683d9e75723fa176c896512984211e40b6365fd1ee433",
+      "kind": "protected"
+    }
+  ],
+  "components": {
+    "basemap": 42784533,
+    "style": 173972,
+    "glyphs": 819200,
+    "sprites": 61440,
+    "point_info": 231850,
+    "hab": 2882660,
+    "confidence": 89867,
+    "protected": 1300203
+  },
+  "budget": {
+    "limit_bytes": 50000000,
+    "ok": true
+  },
+  "basemap": {
+    "source": "protomaps_basemap",
+    "url": "https://build.protomaps.com/20261118.pmtiles",
+    "build_date": "20261118",
+    "schema_version": "4.15.2",
+    "maxzoom_requested": 15,
+    "maxzoom_used": 15,
+    "attempts": [
+      {
+        "maxzoom": 15,
+        "basemap_bytes": 42784533,
+        "pack_bytes": 45857437
+      }
+    ],
+    "header": {
+      "min_zoom": 0,
+      "max_zoom": 15,
+      "tile_type": "mvt",
+      "bounds": [
+        -1.85,
+        42.65,
+        -0.85,
+        43.25
+      ],
+      "tile_count": 9506
+    },
+    "tool": "go-pmtiles 1.31.2",
+    "extract": {
+      "command": [
+        "pmtiles",
+        "extract",
+        "https://build.protomaps.com/20261118.pmtiles",
+        "--bbox=-1.85,42.65,-0.85,43.25",
+        "--maxzoom=15"
+      ],
+      "transferred": null,
+      "region_tiles": null
+    },
+    "license": "ODbL 1.0 Produced Work (OpenStreetMap contributors)"
+  },
+  "style": {
+    "file": "style.json",
+    "placeholders": {
+      "sources.protomaps.url": "pmtiles://basemap.pmtiles (clave = ruta relativa del basemap en el pack)",
+      "glyphs": "mycomap://glyphs/{fontstack}/{range}.pbf (raíz = glyphs.tar desempaquetado)",
+      "sprite": "mycomap://sprites/v4/light (raíz = sprites.tar desempaquetado)"
+    },
+    "basemaps_version": "5.7.2",
+    "insert_rasters_before": "la primera capa de tipo symbol"
+  },
+  "assets": {
+    "source": "protomaps_basemaps_assets",
+    "commit": "028c18f713baecad011301ff7a69acc39bcc2ae7",
+    "tar_index": {
+      "glyphs.tar": [
+        {
+          "name": "LICENSE-OFL-1.1-NotoSans.txt",
+          "offset": 512,
+          "length": 4374
+        },
+        {
+          "name": "Noto Sans Italic/0-255.pbf",
+          "offset": 5632,
+          "length": 79344
+        },
+        {
+          "name": "Noto Sans Italic/256-511.pbf",
+          "offset": 85504,
+          "length": 132976
+        },
+        {
+          "name": "Noto Sans Italic/8192-8447.pbf",
+          "offset": 219136,
+          "length": 52891
+        },
+        {
+          "name": "Noto Sans Medium/0-255.pbf",
+          "offset": 272896,
+          "length": 77628
+        },
+        {
+          "name": "Noto Sans Medium/256-511.pbf",
+          "offset": 351232,
+          "length": 129635
+        },
+        {
+          "name": "Noto Sans Medium/8192-8447.pbf",
+          "offset": 481792,
+          "length": 65101
+        },
+        {
+          "name": "Noto Sans Regular/0-255.pbf",
+          "offset": 547840,
+          "length": 76044
+        },
+        {
+          "name": "Noto Sans Regular/256-511.pbf",
+          "offset": 624640,
+          "length": 127726
+        },
+        {
+          "name": "Noto Sans Regular/8192-8447.pbf",
+          "offset": 753152,
+          "length": 64220
+        }
+      ],
+      "sprites.tar": [
+        {
+          "name": "LICENSE-MIT-tangrams-icons.txt",
+          "offset": 512,
+          "length": 1074
+        },
+        {
+          "name": "v4/light.json",
+          "offset": 2560,
+          "length": 3549
+        },
+        {
+          "name": "v4/light.png",
+          "offset": 6656,
+          "length": 16174
+        },
+        {
+          "name": "v4/light@2x.json",
+          "offset": 23552,
+          "length": 3579
+        },
+        {
+          "name": "v4/light@2x.png",
+          "offset": 27648,
+          "length": 28852
+        }
+      ]
+    }
+  },
+  "rasters": {
+    "tile_size": 256,
+    "format": "webp",
+    "zoom": [
+      0,
+      10
+    ],
+    "legend": {
+      "hab": {
+        "title": "Idoneidad de hábitat (índice relativo)",
+        "type": "continuous",
+        "colormap": "viridis",
+        "domain": [
+          0.0,
+          1.0
+        ],
+        "stops": [
+          {
+            "value": 0.0,
+            "color": "#440154"
+          },
+          {
+            "value": 0.0625,
+            "color": "#48186A"
+          },
+          {
+            "value": 0.125,
+            "color": "#472D7B"
+          },
+          {
+            "value": 0.1875,
+            "color": "#424086"
+          },
+          {
+            "value": 0.25,
+            "color": "#3B528B"
+          },
+          {
+            "value": 0.3125,
+            "color": "#33638D"
+          },
+          {
+            "value": 0.375,
+            "color": "#2C728E"
+          },
+          {
+            "value": 0.4375,
+            "color": "#26828E"
+          },
+          {
+            "value": 0.5,
+            "color": "#21918C"
+          },
+          {
+            "value": 0.5625,
+            "color": "#1FA088"
+          },
+          {
+            "value": 0.625,
+            "color": "#28AE80"
+          },
+          {
+            "value": 0.6875,
+            "color": "#3FBC73"
+          },
+          {
+            "value": 0.75,
+            "color": "#5EC962"
+          },
+          {
+            "value": 0.8125,
+            "color": "#84D44B"
+          },
+          {
+            "value": 0.875,
+            "color": "#ADDC30"
+          },
+          {
+            "value": 0.9375,
+            "color": "#D8E219"
+          },
+          {
+            "value": 1.0,
+            "color": "#FDE725"
+          }
+        ],
+        "labels": [
+          {
+            "value": 0.0,
+            "es": "muy baja"
+          },
+          {
+            "value": 0.25,
+            "es": "baja"
+          },
+          {
+            "value": 0.5,
+            "es": "media"
+          },
+          {
+            "value": 0.75,
+            "es": "alta"
+          },
+          {
+            "value": 1.0,
+            "es": "muy alta"
+          }
+        ],
+        "alpha": {
+          "nodata": 0.0,
+          "below": 0.05,
+          "below_alpha": 0.251,
+          "default": 1.0
+        },
+        "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+      },
+      "confidence": {
+        "title": "Confianza del mapa en la zona",
+        "type": "categorical",
+        "palette": "Okabe-Ito",
+        "alpha": 0.702,
+        "classes": [
+          {
+            "value": 0,
+            "key": "muy_limitada",
+            "label": "Muy limitada",
+            "color": "#D55E00"
+          },
+          {
+            "value": 1,
+            "key": "limitada",
+            "label": "Limitada",
+            "color": "#F0E442"
+          },
+          {
+            "value": 2,
+            "key": "buena",
+            "label": "Buena",
+            "color": "#0072B2"
+          }
+        ],
+        "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+      }
+    },
+    "files": {
+      "lactarius-deliciosus": {
+        "hab": "hab-lactarius-deliciosus.pmtiles",
+        "confidence": "conf-lactarius-deliciosus.pmtiles"
+      },
+      "boletus-edulis": {
+        "hab": "hab-boletus-edulis.pmtiles",
+        "confidence": "conf-boletus-edulis.pmtiles"
+      },
+      "cantharellus-cibarius": {
+        "hab": "hab-cantharellus-cibarius.pmtiles",
+        "confidence": "conf-cantharellus-cibarius.pmtiles"
+      },
+      "morchella": {
+        "hab": "hab-morchella.pmtiles",
+        "confidence": "conf-morchella.pmtiles"
+      },
+      "craterellus-cornucopioides": {
+        "hab": "hab-craterellus-cornucopioides.pmtiles",
+        "confidence": "conf-craterellus-cornucopioides.pmtiles"
+      },
+      "amanita-caesarea": {
+        "hab": "hab-amanita-caesarea.pmtiles",
+        "confidence": "conf-amanita-caesarea.pmtiles"
+      },
+      "hydnum-repandum": {
+        "hab": "hab-hydnum-repandum.pmtiles",
+        "confidence": "conf-hydnum-repandum.pmtiles"
+      },
+      "craterellus-tubaeformis": {
+        "hab": "hab-craterellus-tubaeformis.pmtiles",
+        "confidence": "conf-craterellus-tubaeformis.pmtiles"
+      },
+      "macrolepiota-procera": {
+        "hab": "hab-macrolepiota-procera.pmtiles",
+        "confidence": "conf-macrolepiota-procera.pmtiles"
+      },
+      "tuber-melanosporum": {
+        "hab": "hab-tuber-melanosporum.pmtiles",
+        "confidence": "conf-tuber-melanosporum.pmtiles"
+      },
+      "tuber-aestivum": {
+        "hab": "hab-tuber-aestivum.pmtiles",
+        "confidence": "conf-tuber-aestivum.pmtiles"
+      }
+    }
+  },
+  "point_info": {
+    "file": "point_info.tif",
+    "clip": {
+      "window": {
+        "col": 930,
+        "row": 78,
+        "width": 120,
+        "height": 72
+      },
+      "bounds": [
+        -1.8499999999999996,
+        42.65,
+        -0.8499999999999996,
+        43.25
+      ]
+    },
+    "sample_type": "uint16",
+    "decode": "valor = almacenado * scale + offset, salvo almacenado == nodata de esa banda (entonces: sin dato). Todas las bandas se almacenan como uint16 (un GeoTIFF solo admite un tipo de muestra); `dtype` es el tipo lógico de la codificación.",
+    "bands": [
+      {
+        "index": 1,
+        "name": "hab_lactarius-deliciosus",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de lactarius-deliciosus (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/lactarius-deliciosus/hab.tif",
+        "species": "lactarius-deliciosus"
+      },
+      {
+        "index": 2,
+        "name": "conf_lactarius-deliciosus",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de lactarius-deliciosus en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/lactarius-deliciosus/confidence.tif",
+        "species": "lactarius-deliciosus"
+      },
+      {
+        "index": 3,
+        "name": "hab_boletus-edulis",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de boletus-edulis (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/boletus-edulis/hab.tif",
+        "species": "boletus-edulis"
+      },
+      {
+        "index": 4,
+        "name": "conf_boletus-edulis",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de boletus-edulis en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/boletus-edulis/confidence.tif",
+        "species": "boletus-edulis"
+      },
+      {
+        "index": 5,
+        "name": "hab_cantharellus-cibarius",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de cantharellus-cibarius (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/cantharellus-cibarius/hab.tif",
+        "species": "cantharellus-cibarius"
+      },
+      {
+        "index": 6,
+        "name": "conf_cantharellus-cibarius",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de cantharellus-cibarius en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/cantharellus-cibarius/confidence.tif",
+        "species": "cantharellus-cibarius"
+      },
+      {
+        "index": 7,
+        "name": "hab_morchella",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de morchella (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/morchella/hab.tif",
+        "species": "morchella"
+      },
+      {
+        "index": 8,
+        "name": "conf_morchella",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de morchella en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/morchella/confidence.tif",
+        "species": "morchella"
+      },
+      {
+        "index": 9,
+        "name": "hab_craterellus-cornucopioides",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de craterellus-cornucopioides (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/craterellus-cornucopioides/hab.tif",
+        "species": "craterellus-cornucopioides"
+      },
+      {
+        "index": 10,
+        "name": "conf_craterellus-cornucopioides",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de craterellus-cornucopioides en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/craterellus-cornucopioides/confidence.tif",
+        "species": "craterellus-cornucopioides"
+      },
+      {
+        "index": 11,
+        "name": "hab_amanita-caesarea",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de amanita-caesarea (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/amanita-caesarea/hab.tif",
+        "species": "amanita-caesarea"
+      },
+      {
+        "index": 12,
+        "name": "conf_amanita-caesarea",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de amanita-caesarea en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/amanita-caesarea/confidence.tif",
+        "species": "amanita-caesarea"
+      },
+      {
+        "index": 13,
+        "name": "elevation",
+        "dtype": "int16",
+        "scale": 1.0,
+        "offset": -500.0,
+        "nodata": 65535,
+        "unit": "m",
+        "description": "Altitud media de la celda (Copernicus DEM GLO-30 promediado). Almacenado = m + 500.",
+        "group": "terrain",
+        "source": "data/features/<rejilla>/elevation.tif"
+      },
+      {
+        "index": 14,
+        "name": "slope",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "grados",
+        "description": "Pendiente media de la celda, grados enteros (0-90), calculada a ~90 m y promediada.",
+        "group": "terrain",
+        "source": "data/features/<rejilla>/slope.tif"
+      },
+      {
+        "index": 15,
+        "name": "aspect_deg",
+        "dtype": "uint16",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 65535,
+        "unit": "grados (0 = N, 90 = E)",
+        "description": "Orientación de la ladera (hacia dónde mira), 0-359 desde el norte en sentido horario, derivada de northness/eastness. 65535 = llano (pendiente < 1 grado) o sin dato.",
+        "group": "terrain",
+        "source": "data/features/<rejilla>/{northness,eastness}.tif"
+      },
+      {
+        "index": 16,
+        "name": "fp_pinus",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con Pinus (pinos), ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_pinus.tif"
+      },
+      {
+        "index": 17,
+        "name": "fp_quercus",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con Quercus (robles, encinas, alcornoques...), ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_quercus.tif"
+      },
+      {
+        "index": 18,
+        "name": "fp_fagus",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con Fagus (haya), ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_fagus.tif"
+      },
+      {
+        "index": 19,
+        "name": "fp_conifer",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con coníferas (todas), ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_conifer.tif"
+      },
+      {
+        "index": 20,
+        "name": "fp_broadleaf",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con frondosas (todas), ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_broadleaf.tif"
+      },
+      {
+        "index": 21,
+        "name": "fp_tree_cover",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda con cubierta arbórea total, ForestPaths 2020 (acceso anticipado, sin validar), en %. 255 = sin mapa (mar o fuera de las teselas).",
+        "group": "forest",
+        "source": "data/features/<rejilla>/fp_tree_cover.tif"
+      },
+      {
+        "index": 22,
+        "name": "castanea",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "0/1",
+        "description": "POTENCIAL de castaño (Castanea sativa): distribución modelada binaria de van Tiel et al. 2024. NO es presencia observada ni cubierta.",
+        "group": "trees_potential",
+        "source": "data/features/<rejilla>/host_castanea_sativa.tif",
+        "kind": "potential"
+      },
+      {
+        "index": 23,
+        "name": "betula",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "0/1",
+        "description": "POTENCIAL de abedul (Betula pendula o B. pubescens): distribución modelada binaria de van Tiel et al. 2024. NO es presencia observada ni cubierta.",
+        "group": "trees_potential",
+        "source": "data/features/<rejilla>/host_betula_{pendula,pubescens}.tif",
+        "kind": "potential"
+      },
+      {
+        "index": 24,
+        "name": "protected_fraction",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "% de la celda",
+        "description": "Fracción de la celda en algún espacio protegido (ENP y Red Natura 2000 de MITECO en España; Natura 2000 de la EEA en Portugal y Francia), en %. Límites orientativos. Sin datos para Andorra ni Gibraltar.",
+        "group": "protection",
+        "source": "data/features/<rejilla>/protected_fraction.tif"
+      },
+      {
+        "index": 25,
+        "name": "region_mask",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "0/1",
+        "description": "1 = tierra de España, Portugal, Andorra, Francia o Gibraltar dentro de la rejilla; 0 = mar, norte de África y resto.",
+        "group": "mask",
+        "source": "data/features/<rejilla>/region_mask.tif"
+      },
+      {
+        "index": 26,
+        "name": "hab_hydnum-repandum",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de hydnum-repandum (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/hydnum-repandum/hab.tif",
+        "species": "hydnum-repandum"
+      },
+      {
+        "index": 27,
+        "name": "conf_hydnum-repandum",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de hydnum-repandum en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/hydnum-repandum/confidence.tif",
+        "species": "hydnum-repandum"
+      },
+      {
+        "index": 28,
+        "name": "hab_craterellus-tubaeformis",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de craterellus-tubaeformis (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/craterellus-tubaeformis/hab.tif",
+        "species": "craterellus-tubaeformis"
+      },
+      {
+        "index": 29,
+        "name": "conf_craterellus-tubaeformis",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de craterellus-tubaeformis en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/craterellus-tubaeformis/confidence.tif",
+        "species": "craterellus-tubaeformis"
+      },
+      {
+        "index": 30,
+        "name": "hab_macrolepiota-procera",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de macrolepiota-procera (0-250 = 0-1). No es una probabilidad de encontrar setas.",
+        "group": "species",
+        "source": "out/models/macrolepiota-procera/hab.tif",
+        "species": "macrolepiota-procera"
+      },
+      {
+        "index": 31,
+        "name": "conf_macrolepiota-procera",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de macrolepiota-procera en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones).",
+        "group": "species",
+        "source": "out/models/macrolepiota-procera/confidence.tif",
+        "species": "macrolepiota-procera"
+      },
+      {
+        "index": 32,
+        "name": "hab_tuber-melanosporum",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de tuber-melanosporum (0-250 = 0-1). No es una probabilidad de encontrar setas. DEGRADADA: media por bloques de 8 x 8 celdas de 1 km (no es un valor de 1 km; recurso privado).",
+        "group": "species",
+        "source": "out/models/tuber-melanosporum/hab.tif",
+        "species": "tuber-melanosporum",
+        "kind": "degraded",
+        "degraded": true,
+        "block_cells": 8
+      },
+      {
+        "index": 33,
+        "name": "conf_tuber-melanosporum",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de tuber-melanosporum en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones). DEGRADADA: media por bloques de 8 x 8 celdas de 1 km (no es un valor de 1 km; recurso privado).",
+        "group": "species",
+        "source": "out/models/tuber-melanosporum/confidence.tif",
+        "species": "tuber-melanosporum",
+        "kind": "degraded",
+        "degraded": true,
+        "block_cells": 8
+      },
+      {
+        "index": 34,
+        "name": "hab_tuber-aestivum",
+        "dtype": "uint8",
+        "scale": 0.004,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "índice relativo 0-1",
+        "description": "Índice RELATIVO de idoneidad de hábitat de tuber-aestivum (0-250 = 0-1). No es una probabilidad de encontrar setas. DEGRADADA: media por bloques de 8 x 8 celdas de 1 km (no es un valor de 1 km; recurso privado).",
+        "group": "species",
+        "source": "out/models/tuber-aestivum/hab.tif",
+        "species": "tuber-aestivum",
+        "kind": "degraded",
+        "degraded": true,
+        "block_cells": 8
+      },
+      {
+        "index": 35,
+        "name": "conf_tuber-aestivum",
+        "dtype": "uint8",
+        "scale": 1.0,
+        "offset": 0.0,
+        "nodata": 255,
+        "unit": "clase 0/1/2",
+        "description": "Confianza del mapa de tuber-aestivum en la zona: 0 muy limitada, 1 limitada, 2 buena (extrapolación y densidad de observaciones). DEGRADADA: media por bloques de 8 x 8 celdas de 1 km (no es un valor de 1 km; recurso privado).",
+        "group": "species",
+        "source": "out/models/tuber-aestivum/confidence.tif",
+        "species": "tuber-aestivum",
+        "kind": "degraded",
+        "degraded": true,
+        "block_cells": 8
+      }
+    ],
+    "species": [
+      {
+        "id": "lactarius-deliciosus",
+        "scientific_name": "Lactarius deliciosus (L.) Gray",
+        "common_name_es": "níscalo",
+        "common_names": {
+          "es": [
+            "níscalo",
+            "mízcalo",
+            "guíscano",
+            "rebollón"
+          ],
+          "en": [
+            "saffron milk cap",
+            "red pine mushroom",
+            "bloody milk cap"
+          ],
+          "ca": [
+            "esclata-sang",
+            "rovelló",
+            "pinetell"
+          ],
+          "eu": [
+            "nikalo"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "baja",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.91,
+          "limitada": 54.69,
+          "buena": 30.4
+        },
+        "hab_band": 1,
+        "conf_band": 2
+      },
+      {
+        "id": "boletus-edulis",
+        "scientific_name": "Boletus edulis Bull.",
+        "common_name_es": "boleto",
+        "common_names": {
+          "es": [
+            "boleto",
+            "boletus",
+            "boleto comestible"
+          ],
+          "en": [
+            "porcini",
+            "cep",
+            "penny bun",
+            "king bolete"
+          ],
+          "ca": [
+            "cep"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "media",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 60.52,
+          "buena": 24.61
+        },
+        "hab_band": 3,
+        "conf_band": 4
+      },
+      {
+        "id": "cantharellus-cibarius",
+        "scientific_name": "Cantharellus cibarius Fr.",
+        "common_name_es": "rebozuelo",
+        "common_names": {
+          "es": [
+            "rebozuelo",
+            "cantarela"
+          ],
+          "en": [
+            "chanterelle",
+            "golden chanterelle",
+            "girolle"
+          ],
+          "ca": [
+            "rossinyol"
+          ],
+          "gl": [
+            "cantarela"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 64.5,
+          "buena": 20.62
+        },
+        "hab_band": 5,
+        "conf_band": 6
+      },
+      {
+        "id": "morchella",
+        "scientific_name": "Morchella Dill. ex Pers.",
+        "common_name_es": "colmenilla",
+        "common_names": {
+          "es": [
+            "colmenilla",
+            "cagarria",
+            "colmenica"
+          ],
+          "en": [
+            "morel",
+            "true morel"
+          ],
+          "ca": [
+            "múrgola"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 51.57,
+          "limitada": 33.61,
+          "buena": 14.82
+        },
+        "hab_band": 7,
+        "conf_band": 8
+      },
+      {
+        "id": "craterellus-cornucopioides",
+        "scientific_name": "Craterellus cornucopioides (L.) Pers.",
+        "common_name_es": "trompeta de los muertos",
+        "common_names": {
+          "es": [
+            "trompeta de los muertos",
+            "trompeta negra",
+            "cuerno de la abundancia"
+          ],
+          "en": [
+            "black trumpet",
+            "horn of plenty",
+            "trumpet of the dead"
+          ],
+          "ca": [
+            "trompeta de la mort"
+          ],
+          "gl": [
+            "trompeta da morte"
+          ]
+        },
+        "model_type": "rules",
+        "model_variant": "rules",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "hab_band": 9,
+        "conf_band": 10
+      },
+      {
+        "id": "amanita-caesarea",
+        "scientific_name": "Amanita caesarea (Scop.) Pers.",
+        "common_name_es": "oronja",
+        "common_names": {
+          "es": [
+            "oronja",
+            "amanita de los césares",
+            "huevo de rey",
+            "tana"
+          ],
+          "en": [
+            "Caesar's mushroom",
+            "royal agaric"
+          ],
+          "ca": [
+            "reig",
+            "ou de reig"
+          ],
+          "eu": [
+            "kuleto"
+          ],
+          "gl": [
+            "amanita dos césares"
+          ]
+        },
+        "model_type": "rules",
+        "model_variant": "rules",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "hab_band": 11,
+        "conf_band": 12
+      },
+      {
+        "id": "hydnum-repandum",
+        "scientific_name": "Hydnum repandum L.",
+        "common_name_es": "lengua de vaca",
+        "common_names": {
+          "es": [
+            "lengua de vaca",
+            "gamuza",
+            "lengua de gato"
+          ],
+          "en": [
+            "hedgehog mushroom"
+          ],
+          "fr": [
+            "pied de mouton"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "media",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 68.2,
+          "buena": 16.92
+        },
+        "hab_band": 26,
+        "conf_band": 27,
+        "band_schema": 2
+      },
+      {
+        "id": "craterellus-tubaeformis",
+        "scientific_name": "Craterellus tubaeformis (Fr.) Quél.",
+        "common_name_es": "trompeta amarilla",
+        "common_names": {
+          "es": [
+            "trompeta amarilla",
+            "angula de monte",
+            "gula de monte"
+          ],
+          "en": [
+            "funnel chanterelle",
+            "yellowfoot"
+          ],
+          "fr": [
+            "chanterelle d'automne"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "media",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 74.47,
+          "buena": 10.65
+        },
+        "hab_band": 28,
+        "conf_band": 29,
+        "band_schema": 2
+      },
+      {
+        "id": "macrolepiota-procera",
+        "scientific_name": "Macrolepiota procera (Scop.) Singer",
+        "common_name_es": "apagador",
+        "common_names": {
+          "es": [
+            "apagador",
+            "parasol",
+            "galamperna",
+            "matacandelas"
+          ],
+          "en": [
+            "parasol mushroom",
+            "parasol"
+          ]
+        },
+        "model_type": "sdm",
+        "model_variant": "v1",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.89,
+          "limitada": 53.73,
+          "buena": 31.37
+        },
+        "hab_band": 30,
+        "conf_band": 31,
+        "band_schema": 2
+      },
+      {
+        "id": "tuber-melanosporum",
+        "scientific_name": "Tuber melanosporum Vittad.",
+        "common_name_es": "trufa negra",
+        "common_names": {
+          "es": [
+            "trufa negra",
+            "trufa negra de invierno"
+          ],
+          "en": [
+            "black truffle",
+            "Périgord black truffle"
+          ]
+        },
+        "model_type": "rules",
+        "model_variant": "rules",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "hab_band": 32,
+        "conf_band": 33,
+        "band_schema": 2,
+        "degraded": {
+          "block_cells": 8,
+          "note": "mapa publicado a bloques de 8 x 8 celdas de 1 km (~7.4 km de norte a sur y 5.3-6.0 km de este a oeste): no es un mapa de 1 km"
+        },
+        "legal_notices": [
+          {
+            "id": "propiedad-privada-y-plantaciones",
+            "text": "Las trufas se buscan sobre todo en fincas y plantaciones truferas privadas. Este mapa es una estimación DEGRADADA del hábitat (bloques de más de 5 km): no indica dónde hay trufas ni dónde se puede buscar. Entrar en una finca o recolectar sin permiso del titular es una intrusión: el titular del monte es dueño de los frutos espontáneos (Ley 43/2003 de Montes, art. 36).",
+            "text_i18n": {
+              "en": "Truffles are found mostly on private estates and truffle plantations. This map is a DEGRADED habitat estimate (blocks of more than 5 km): it does not show where truffles are or where you may search. Entering an estate or harvesting without the owner's permission is trespassing: the forest owner owns the spontaneous fruits (Spanish Forest Law 43/2003, art. 36)."
+            },
+            "i18n_pending_review": true,
+            "source": "boe-ley-43-2003"
+          },
+          {
+            "id": "normativa-autonomica",
+            "text": "La recolección de trufas está regulada por cada comunidad autónoma (autorización administrativa, épocas, perros adiestrados, herramientas). Por ejemplo, en Castilla y León el aprovechamiento episódico no puede ejercerse sobre trufas (Decreto 31/2017, art. 13.5) y en Aragón la trufa negra se recolecta del 15 de noviembre al 15 de marzo en los montes públicos, con perro adiestrado (Orden de 10-nov-1998). Consulte la norma vigente de su comunidad antes de recolectar.",
+            "text_i18n": {
+              "en": "Truffle harvesting is regulated by each autonomous community (administrative authorisation, seasons, trained dogs, tools). For example, in Castilla y León casual harvesting may not be carried out on truffles (Decree 31/2017, art. 13.5) and in Aragón the black truffle is harvested from 15 November to 15 March in public forests, with a trained dog (Order of 10 Nov 1998). Check the rules in force in your community before harvesting."
+            },
+            "i18n_pending_review": true,
+            "source": "cyl-decreto-31-2017"
+          }
+        ]
+      },
+      {
+        "id": "tuber-aestivum",
+        "scientific_name": "Tuber aestivum (Wulfen) Spreng.",
+        "common_name_es": "trufa de verano",
+        "common_names": {
+          "es": [
+            "trufa de verano",
+            "trufa de Borgoña",
+            "trufa de pino",
+            "trufa borde"
+          ],
+          "en": [
+            "summer truffle",
+            "Burgundy truffle"
+          ]
+        },
+        "model_type": "rules",
+        "model_variant": "rules",
+        "global_confidence": "muy limitada",
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "hab_band": 34,
+        "conf_band": 35,
+        "band_schema": 2,
+        "degraded": {
+          "block_cells": 8,
+          "note": "mapa publicado a bloques de 8 x 8 celdas de 1 km (~7.4 km de norte a sur y 5.3-6.0 km de este a oeste): no es un mapa de 1 km"
+        },
+        "legal_notices": [
+          {
+            "id": "propiedad-privada-y-plantaciones",
+            "text": "Las trufas se buscan sobre todo en fincas y plantaciones truferas privadas. Este mapa es una estimación DEGRADADA del hábitat (bloques de más de 5 km): no indica dónde hay trufas ni dónde se puede buscar. Entrar en una finca o recolectar sin permiso del titular es una intrusión: el titular del monte es dueño de los frutos espontáneos (Ley 43/2003 de Montes, art. 36).",
+            "text_i18n": {
+              "en": "Truffles are found mostly on private estates and truffle plantations. This map is a DEGRADED habitat estimate (blocks of more than 5 km): it does not show where truffles are or where you may search. Entering an estate or harvesting without the owner's permission is trespassing: the forest owner owns the spontaneous fruits (Spanish Forest Law 43/2003, art. 36)."
+            },
+            "i18n_pending_review": true,
+            "source": "boe-ley-43-2003"
+          },
+          {
+            "id": "normativa-autonomica",
+            "text": "La recolección de trufas está regulada por cada comunidad autónoma (autorización administrativa, épocas, perros adiestrados, herramientas). Por ejemplo, en Castilla y León el aprovechamiento episódico no puede ejercerse sobre trufas (Decreto 31/2017, art. 13.5). Las épocas y condiciones de la trufa de verano NO se han verificado y varían por comunidad: consulte la norma vigente de la suya antes de recolectar.",
+            "text_i18n": {
+              "en": "Truffle harvesting is regulated by each autonomous community (administrative authorisation, seasons, trained dogs, tools). For example, in Castilla y León casual harvesting may not be carried out on truffles (Decree 31/2017, art. 13.5). The seasons and conditions for the summer truffle have NOT been verified and vary by community: check the rules in force in yours before harvesting."
+            },
+            "i18n_pending_review": true,
+            "source": "cyl-decreto-31-2017"
+          }
+        ]
+      }
+    ],
+    "index_labels": {
+      "title": "Idoneidad de hábitat (índice relativo)",
+      "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas.",
+      "rule": "etiqueta de la marca de leyenda más cercana: from <= valor < to (el último intervalo incluye 1)",
+      "legend_ticks": [
+        {
+          "value": 0.0,
+          "es": "muy baja"
+        },
+        {
+          "value": 0.25,
+          "es": "baja"
+        },
+        {
+          "value": 0.5,
+          "es": "media"
+        },
+        {
+          "value": 0.75,
+          "es": "alta"
+        },
+        {
+          "value": 1.0,
+          "es": "muy alta"
+        }
+      ],
+      "classes": [
+        {
+          "tick": 0.0,
+          "es": "muy baja",
+          "en": "very low",
+          "from": 0.0,
+          "to": 0.125,
+          "from_stored": 0,
+          "to_stored": 31
+        },
+        {
+          "tick": 0.25,
+          "es": "baja",
+          "en": "low",
+          "from": 0.125,
+          "to": 0.375,
+          "from_stored": 31,
+          "to_stored": 94
+        },
+        {
+          "tick": 0.5,
+          "es": "media",
+          "en": "medium",
+          "from": 0.375,
+          "to": 0.625,
+          "from_stored": 94,
+          "to_stored": 156
+        },
+        {
+          "tick": 0.75,
+          "es": "alta",
+          "en": "high",
+          "from": 0.625,
+          "to": 0.875,
+          "from_stored": 156,
+          "to_stored": 219
+        },
+        {
+          "tick": 1.0,
+          "es": "muy alta",
+          "en": "very high",
+          "from": 0.875,
+          "to": 1.0,
+          "from_stored": 219,
+          "to_stored": 250
+        }
+      ],
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "stored_scale": "almacenado 0-250 = valor 0-1 (scale 0,004); 255 = sin dato"
+    },
+    "confidence_labels": [
+      {
+        "value": 0,
+        "key": "muy_limitada",
+        "es": "Muy limitada",
+        "en": "Very limited",
+        "color": "#D55E00"
+      },
+      {
+        "value": 1,
+        "key": "limitada",
+        "es": "Limitada",
+        "en": "Limited",
+        "color": "#F0E442"
+      },
+      {
+        "value": 2,
+        "key": "buena",
+        "es": "Buena",
+        "en": "Good",
+        "color": "#0072B2"
+      }
+    ]
+  },
+  "attribution": [
+    {
+      "id": "protomaps_basemap",
+      "text": "© OpenStreetMap contributors (ODbL) · Protomaps basemap",
+      "license": "ODbL-1.0 Produced Work (OpenStreetMap)",
+      "status": "green",
+      "url": "https://docs.protomaps.com/basemaps/downloads",
+      "doi": null,
+      "notice": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Visible en una esquina del mapa. Si el estilo usa la capa landcover, atribuir también ESA WorldCover."
+    },
+    {
+      "id": "protomaps_basemaps_assets",
+      "text": "Glifos Noto Sans (SIL OFL 1.1) y sprites (MIT) de protomaps/basemaps-assets",
+      "license": "SIL OFL 1.1 (fuentes Noto Sans) / MIT (sprites, derivados de tangrams/icons) / BSD-3-Clause (@protomaps/basemaps)",
+      "status": "green",
+      "url": "https://github.com/protomaps/basemaps-assets",
+      "doi": null,
+      "notice": "Fuentes Noto Sans (SIL Open Font License 1.1) y sprites (MIT, derivados de tangrams/icons) de protomaps/basemaps-assets; estilo generado con @protomaps/basemaps (BSD-3-Clause, diseño CC0)."
+    },
+    {
+      "id": "worldcover",
+      "text": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "doi": "10.5281/zenodo.7254221",
+      "notice": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium"
+    },
+    {
+      "id": "copernicus_dem",
+      "text": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "license": "Licence for the use of the Copernicus WorldDEM-30",
+      "status": "amber",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "doi": null,
+      "notice": "Art. 6: \"produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\". Exención: \"The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30\". No sugerir respaldo oficial y trasladar estas obligaciones a los usuarios posteriores."
+    },
+    {
+      "id": "chelsa",
+      "text": "CHELSA v2.1 (Karger et al. 2017, Sci. Data 4:170122)",
+      "license": "CC0-1.0",
+      "status": "green",
+      "url": "https://www.chelsa-climate.org/datasets/chelsa_bioclim",
+      "doi": "10.16904/envidat.228",
+      "notice": "No la exige la licencia (CC0). Se cita Karger et al. 2017, Sci. Data 4:170122, y Brun et al. 2022, ESSD 14:5573."
+    },
+    {
+      "id": "soilgrids",
+      "text": "SoilGrids 2.0 (Poggio et al. 2021, SOIL 7:217-240, ISRIC)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.isric.org/explore/soilgrids",
+      "doi": "10.5194/soil-7-217-2021",
+      "notice": "Citar Poggio et al. 2021, SOIL 7:217-240, doi:10.5194/soil-7-217-2021."
+    },
+    {
+      "id": "vantiel2024",
+      "text": "van Tiel et al. 2024, Nat. Commun. 15:4375, doi:10.1038/s41467-024-48276-3 (datos Zenodo doi:10.5281/zenodo.13301210; modificados por MycoMap)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://doi.org/10.5281/zenodo.13301210",
+      "doi": "10.5281/zenodo.13301210",
+      "notice": "Citar el artículo (van Tiel N. et al., Nat. Commun. 15:4375, 2024, doi:10.1038/s41467-024-48276-3) y el DOI de Zenodo 10.5281/zenodo.13301210, enlazar la licencia e indicar los cambios."
+    },
+    {
+      "id": "forestpaths",
+      "text": "De Keersmaecker et al. 2025, European Tree Genus Map 2020 (Early Access Release), Zenodo doi:10.5281/zenodo.13341104, CC BY 4.0 (agregado a 1 km por MycoMap)",
+      "license": "CC-BY-4.0",
+      "status": "amber",
+      "url": "https://doi.org/10.5281/zenodo.13341104",
+      "doi": "10.5281/zenodo.13341104",
+      "notice": "De Keersmaecker, W., Zanaga, D., Senf, C., Viana-Soto, A., Klapper, J., Blickensdörfer, L., Govaere, L., Lerink, B., Leyman, A., Schelhaas, M.-J., Teeuwen, S., Verkerk, P. J. y Van De Kerchove, R. (2025) European Tree Genus Map 2020 (Early Access Release). Zenodo, doi:10.5281/zenodo.13341104. CC BY 4.0; indicar los cambios (agregado a fracciones de 1 km y 100 m)."
+    },
+    {
+      "id": "gbif",
+      "text": "GBIF.org (registros CC0 y CC BY)",
+      "license": "CC0-1.0 / CC-BY-4.0 (por registro; se filtra y NUNCA se usa CC-BY-NC)",
+      "status": "amber",
+      "url": "https://api.gbif.org/v1/occurrence/search",
+      "doi": null,
+      "notice": "Citar GBIF.org y cada conjunto de datos usado (título, DOI y nº de registros, en la lista de esta pantalla; origen: pipeline/models/gbif_datasets_used.json)."
+    },
+    {
+      "id": "miteco_enp",
+      "text": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (Espacios Naturales Protegidos, 2025). Límites orientativos.",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.miteco.gob.es/es/biodiversidad/servicios/banco-datos-naturaleza/informacion-disponible/enp_descargas.html",
+      "doi": null,
+      "notice": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico. Los límites son orientativos (a título informativo y estadístico): el límite oficial lo fija la norma de declaración de cada espacio."
+    },
+    {
+      "id": "miteco_rn2000",
+      "text": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (Red Natura 2000, 2025). Límites orientativos.",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.miteco.gob.es/en/biodiversidad/servicios/banco-datos-naturaleza/informacion-disponible/rednatura_2000_desc.html",
+      "doi": null,
+      "notice": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico. Los límites son orientativos (a título informativo y estadístico); la delimitación oficial a escala 1:50.000 es la de la Decisión 2011/484/UE y la normativa de declaración."
+    },
+    {
+      "id": "eea_natura2000",
+      "text": "European Environment Agency (EEA), Natura 2000 (vector) - version end 2024, DG ENV, doi:10.2909/91357f39-7866-41ce-b447-43905c364ec8, CC BY 4.0 (solo Portugal y Francia)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://sdi.eea.europa.eu/catalogue/srv/api/records/91357f39-7866-41ce-b447-43905c364ec8",
+      "doi": "10.2909/91357f39-7866-41ce-b447-43905c364ec8",
+      "notice": "European Environment Agency (EEA), Natura 2000 (vector) - version end 2024; titular de los derechos: Directorate-General for Environment (DG ENV), Comisión Europea. doi:10.2909/91357f39-7866-41ce-b447-43905c364ec8. Solo se usa para Portugal y Francia (España usa MITECO). Los límites son los remitidos por los Estados miembros y no son vinculantes (\"no rights or legal claims can be derived from the data\")."
+    }
+  ],
+  "notices": {
+    "safety": "Prototipo de revisión. MycoMap NO identifica setas ni confirma comestibilidad: este mapa es una estimación relativa de idoneidad de hábitat y no garantiza que haya setas en ningún punto.",
+    "habitat_index": "Índice relativo de idoneidad de hábitat; no es una probabilidad de encontrar setas ni identifica o confirma la comestibilidad de ninguna seta.",
+    "protected_areas": "Los límites de espacios protegidos son orientativos (a título informativo y estadístico); la delimitación oficial es la de la norma de declaración (ENP) o la Decisión 2011/484/UE (Red Natura 2000). En ellos la recolección puede estar prohibida o regulada: consulta la normativa local. Sin datos para Andorra ni Gibraltar, ni para los parques de Francia y Portugal que no sean Natura 2000.",
+    "potential_layers": "castanea y betula son distribuciones POTENCIALES modeladas (van Tiel et al. 2024, binarias 0/1), no presencia observada.",
+    "forest_layers": "fp_* proceden de ForestPaths (acceso anticipado, sin validar del todo): ver sus advertencias de calidad.",
+    "degraded_species": "Las especies con `degraded` (trufas) se publican degradadas: el valor de `hab_<id>` es la media por bloques de `block_cells` x `block_cells` celdas de 1 km (~7 km N-S y 5-6 km E-O), no un valor de 1 km. Muestra siempre sus `legal_notices` (propiedad privada, plantaciones, autorización y normativa de cada comunidad autónoma) junto a cualquier lectura.",
+    "basemap": "© OpenStreetMap contributors (ODbL). Atribución visible en una esquina del mapa. Los datos de uso del suelo del mapa base incluyen ESA WorldCover (ver atribución)."
+  }
+}

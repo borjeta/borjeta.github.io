@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "mycomap-protected-areas",
+  "region": "iberia",
+  "created": "2026-11-20",
+  "fingerprint": "bbc1c8c83bbc9dbcfe1494e5adecde118f3a3b7c55a9a8f6e7f89658d12adc1d",
+  "file": {
+    "path": "protected.pmtiles",
+    "bytes": 20124976,
+    "sha256": "16819f2e8847e77334fb07ffca077073f2b1275b43437ac933a0dfd45e17ea88"
+  },
+  "format": "PMTiles v3, MVT (gzip), z5-z12",
+  "layers": {
+    "enp": "Espacios Naturales Protegidos de España (MITECO); sin las entradas que ya son Natura 2000",
+    "n2000": "Red Natura 2000 (MITECO en España; EEA en Portugal y Francia)"
+  },
+  "properties": {
+    "name": "nombre",
+    "cat": "figura de protección o tipo Natura 2000",
+    "code": "código",
+    "origin": "fuente"
+  },
+  "features": {
+    "enp": 1337,
+    "n2000": 1903
+  },
+  "attribution": [
+    {
+      "id": "miteco_enp",
+      "text": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (Espacios Naturales Protegidos, 2025). Límites orientativos.",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.miteco.gob.es/es/biodiversidad/servicios/banco-datos-naturaleza/informacion-disponible/enp_descargas.html",
+      "doi": null,
+      "notice": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico. Los límites son orientativos (a título informativo y estadístico): el límite oficial lo fija la norma de declaración de cada espacio."
+    },
+    {
+      "id": "miteco_rn2000",
+      "text": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (Red Natura 2000, 2025). Límites orientativos.",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.miteco.gob.es/en/biodiversidad/servicios/banco-datos-naturaleza/informacion-disponible/rednatura_2000_desc.html",
+      "doi": null,
+      "notice": "Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico. Los límites son orientativos (a título informativo y estadístico); la delimitación oficial a escala 1:50.000 es la de la Decisión 2011/484/UE y la normativa de declaración."
+    },
+    {
+      "id": "eea_natura2000",
+      "text": "European Environment Agency (EEA), Natura 2000 (vector) - version end 2024, DG ENV, doi:10.2909/91357f39-7866-41ce-b447-43905c364ec8, CC BY 4.0 (solo Portugal y Francia)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://sdi.eea.europa.eu/catalogue/srv/api/records/91357f39-7866-41ce-b447-43905c364ec8",
+      "doi": "10.2909/91357f39-7866-41ce-b447-43905c364ec8",
+      "notice": "European Environment Agency (EEA), Natura 2000 (vector) - version end 2024; titular de los derechos: Directorate-General for Environment (DG ENV), Comisión Europea. doi:10.2909/91357f39-7866-41ce-b447-43905c364ec8. Solo se usa para Portugal y Francia (España usa MITECO). Los límites son los remitidos por los Estados miembros y no son vinculantes (\"no rights or legal claims can be derived from the data\")."
+    }
+  ],
+  "notice": "Límites orientativos (a título informativo y estadístico); en estos espacios la recolección puede estar prohibida o regulada. Sin datos para Andorra, Gibraltar ni los parques franceses/portugueses que no sean Natura 2000.",
+  "tool": {
+    "name": "tippecanoe",
+    "version": "2.53.0",
+    "command": [
+      "tippecanoe",
+      "-o",
+      "protected.part.pmtiles",
+      "-Z",
+      "5",
+      "-z",
+      "12",
+      "--force",
+      "--no-tile-size-limit",
+      "--coalesce-smallest-as-needed",
+      "--simplification=2",
+      "--name=MycoMap espacios protegidos",
+      "--description=Espacios protegidos (ENP y Red Natura 2000). Límites orientativos.",
+      "--attribution=Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (ENP y Red Natura 2000, España); European Environment Agency (Natura 2000, Portugal y Francia). CC BY 4.0. Límites orientativos.",
+      "-L",
+      "enp:/workspace/pipeline/out/app/iberia/protected-ox910ccq/enp.geojsonseq",
+      "-L",
+      "n2000:/workspace/pipeline/out/app/iberia/protected-ox910ccq/n2000.geojsonseq"
+    ]
+  }
+}

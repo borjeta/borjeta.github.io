@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "generated": "2026-11-22",
+  "selection": "Entre las entradas cuya caja contiene el punto (oeste <= lon < este, sur <= lat < norte), la de mayor `priority`; con empate, la de mayor `cells_per_degree`. Sin ninguna: mar abierto o sin cobertura.",
+  "entries": [
+    {
+      "id": "iberia",
+      "kind": "region",
+      "region": "iberia",
+      "path": "iberia/point_info.tif",
+      "bbox": [
+        -9.6,
+        35.9,
+        3.4,
+        43.9
+      ],
+      "cells_per_degree": 120,
+      "priority": 100,
+      "bands_group": "species",
+      "bytes": 15571488,
+      "sha256": "c5733176889ea2901af786ccd3b5cc44595fb9a99c02923dcb91fee725f418b9",
+      "data_version": "2026-11-20.beede83b"
+    }
+  ]
+}

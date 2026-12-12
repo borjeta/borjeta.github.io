@@ -1,0 +1,3331 @@
+{
+  "manifest_schema_version": 1,
+  "kind": "mycomap-tiles",
+  "tiles_version": "2",
+  "generated": "2026-11-23",
+  "pipeline_version": "0.1.0",
+  "region": "iberia",
+  "crs": "EPSG:3857",
+  "tile_size": 256,
+  "bounds": [
+    -9.6,
+    35.9,
+    3.4,
+    43.9
+  ],
+  "center": [
+    -3.1,
+    39.9,
+    5
+  ],
+  "attribution": "MycoMap (prototipo). Modelo de idoneidad derivado de datos abiertos: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium; Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved; CHELSA v2.1 (Karger et al. 2017, Sci. Data 4:170122); SoilGrids 2.0 (Poggio et al. 2021, SOIL 7:217-240, ISRIC); van Tiel et al. 2024, Nat. Commun. 15:4375, doi:10.1038/s41467-024-48276-3 (datos Zenodo doi:10.5281/zenodo.13301210; modificados por MycoMap); De Keersmaecker et al. 2025, European Tree Genus Map 2020 (Early Access Release), Zenodo doi:10.5281/zenodo.13341104, CC BY 4.0 (agregado a 1 km por MycoMap); GBIF.org (registros CC0 y CC BY).",
+  "attribution_sources": [
+    {
+      "id": "worldcover",
+      "text": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "doi": "10.5281/zenodo.7254221"
+    },
+    {
+      "id": "copernicus_dem",
+      "text": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "license": "Licence for the use of the Copernicus WorldDEM-30",
+      "status": "amber",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "doi": null
+    },
+    {
+      "id": "chelsa",
+      "text": "CHELSA v2.1 (Karger et al. 2017, Sci. Data 4:170122)",
+      "license": "CC0-1.0",
+      "status": "green",
+      "url": "https://www.chelsa-climate.org/datasets/chelsa_bioclim",
+      "doi": "10.16904/envidat.228"
+    },
+    {
+      "id": "soilgrids",
+      "text": "SoilGrids 2.0 (Poggio et al. 2021, SOIL 7:217-240, ISRIC)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://www.isric.org/explore/soilgrids",
+      "doi": "10.5194/soil-7-217-2021"
+    },
+    {
+      "id": "vantiel2024",
+      "text": "van Tiel et al. 2024, Nat. Commun. 15:4375, doi:10.1038/s41467-024-48276-3 (datos Zenodo doi:10.5281/zenodo.13301210; modificados por MycoMap)",
+      "license": "CC-BY-4.0",
+      "status": "green",
+      "url": "https://doi.org/10.5281/zenodo.13301210",
+      "doi": "10.5281/zenodo.13301210"
+    },
+    {
+      "id": "forestpaths",
+      "text": "De Keersmaecker et al. 2025, European Tree Genus Map 2020 (Early Access Release), Zenodo doi:10.5281/zenodo.13341104, CC BY 4.0 (agregado a 1 km por MycoMap)",
+      "license": "CC-BY-4.0",
+      "status": "amber",
+      "url": "https://doi.org/10.5281/zenodo.13341104",
+      "doi": "10.5281/zenodo.13341104"
+    },
+    {
+      "id": "gbif",
+      "text": "GBIF.org (registros CC0 y CC BY)",
+      "license": "CC0-1.0 / CC-BY-4.0 (por registro; se filtra y NUNCA se usa CC-BY-NC)",
+      "status": "amber",
+      "url": "https://api.gbif.org/v1/occurrence/search",
+      "doi": null
+    }
+  ],
+  "safety_notice": "Prototipo de revisión. MycoMap NO identifica setas ni confirma comestibilidad: este mapa es una estimación relativa de idoneidad de hábitat y no garantiza que haya setas en ningún punto.",
+  "legend": {
+    "hab": {
+      "title": "Idoneidad de hábitat (índice relativo)",
+      "type": "continuous",
+      "colormap": "viridis",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "stops": [
+        {
+          "value": 0.0,
+          "color": "#440154"
+        },
+        {
+          "value": 0.0625,
+          "color": "#48186A"
+        },
+        {
+          "value": 0.125,
+          "color": "#472D7B"
+        },
+        {
+          "value": 0.1875,
+          "color": "#424086"
+        },
+        {
+          "value": 0.25,
+          "color": "#3B528B"
+        },
+        {
+          "value": 0.3125,
+          "color": "#33638D"
+        },
+        {
+          "value": 0.375,
+          "color": "#2C728E"
+        },
+        {
+          "value": 0.4375,
+          "color": "#26828E"
+        },
+        {
+          "value": 0.5,
+          "color": "#21918C"
+        },
+        {
+          "value": 0.5625,
+          "color": "#1FA088"
+        },
+        {
+          "value": 0.625,
+          "color": "#28AE80"
+        },
+        {
+          "value": 0.6875,
+          "color": "#3FBC73"
+        },
+        {
+          "value": 0.75,
+          "color": "#5EC962"
+        },
+        {
+          "value": 0.8125,
+          "color": "#84D44B"
+        },
+        {
+          "value": 0.875,
+          "color": "#ADDC30"
+        },
+        {
+          "value": 0.9375,
+          "color": "#D8E219"
+        },
+        {
+          "value": 1.0,
+          "color": "#FDE725"
+        }
+      ],
+      "labels": [
+        {
+          "value": 0.0,
+          "es": "muy baja"
+        },
+        {
+          "value": 0.25,
+          "es": "baja"
+        },
+        {
+          "value": 0.5,
+          "es": "media"
+        },
+        {
+          "value": 0.75,
+          "es": "alta"
+        },
+        {
+          "value": 1.0,
+          "es": "muy alta"
+        }
+      ],
+      "alpha": {
+        "nodata": 0.0,
+        "below": 0.05,
+        "below_alpha": 0.251,
+        "default": 1.0
+      },
+      "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+    },
+    "confidence": {
+      "title": "Confianza del mapa en la zona",
+      "type": "categorical",
+      "palette": "Okabe-Ito",
+      "alpha": 0.702,
+      "classes": [
+        {
+          "value": 0,
+          "key": "muy_limitada",
+          "label": "Muy limitada",
+          "color": "#D55E00"
+        },
+        {
+          "value": 1,
+          "key": "limitada",
+          "label": "Limitada",
+          "color": "#F0E442"
+        },
+        {
+          "value": 2,
+          "key": "buena",
+          "label": "Buena",
+          "color": "#0072B2"
+        }
+      ],
+      "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+    }
+  },
+  "species": {
+    "amanita-caesarea": {
+      "display_name": {
+        "common_name_es": "oronja",
+        "scientific_name": "Amanita caesarea (Scop.) Pers."
+      },
+      "fingerprint": "01e4c09a748ee09b1097da9f9c1eddb4a4882398267d486587006bfaf83c2d41",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "rules",
+        "variant": "rules",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "c9a2b011dbd580f184cdba5ce7f480415d0de3ad0db6401dc3cfd2802c20beb3",
+          "bytes": 2622213
+        },
+        "confidence.tif": {
+          "sha256": "89acc45abb329c55f18221a623d4bb1b0eb0cecfef4f4ec0e4cd110e13e93292",
+          "bytes": 87812
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "amanita-caesarea/hab.pmtiles",
+          "bytes": 8521815,
+          "sha256": "10e5cd4f6b42b3de7c538e2b9d783a3f2899984554029f265367b6f7730bfac5",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "amanita-caesarea/confidence.pmtiles",
+          "bytes": 88351,
+          "sha256": "5c2849cf56f915ce4692745392005764c7f1f3d24e04cd5708719cb46dbd443a",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "boletus-edulis": {
+      "display_name": {
+        "common_name_es": "boleto",
+        "scientific_name": "Boletus edulis Bull."
+      },
+      "fingerprint": "ec24c14d77d3e06377f2fa9ff0c0a59ed9ff3ff67f95bfe4d7dd401e454f3fa2",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "media",
+        "host_restriction": "ForestPaths, fracción de hospedador >= 0.02",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 60.52,
+          "buena": 24.61
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "9b54c9729f04f8b2637415ce109c34ddd9adda8d247dd49bb6194e4c07785477",
+          "bytes": 4107289
+        },
+        "confidence.tif": {
+          "sha256": "220bf265b0ce53a4668a50ee7e17afed620b0744f446764ac2f39fac8d5744a5",
+          "bytes": 167927
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "boletus-edulis/hab.pmtiles",
+          "bytes": 9419446,
+          "sha256": "de330b91db66d39ce02b1e32c25c8c6de3f4f3c1f2c432a2f82d8b42637bb38c",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "boletus-edulis/confidence.pmtiles",
+          "bytes": 169338,
+          "sha256": "6ef701dd3bf6d997d1258092d41b0e43797833f5c1d8891425459d505fe26e75",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "cantharellus-cibarius": {
+      "display_name": {
+        "common_name_es": "rebozuelo",
+        "scientific_name": "Cantharellus cibarius Fr."
+      },
+      "fingerprint": "468ee59a5ff1bd63d7124a21d20bbef1e0caf9c5d1b8415a86d73913bf1af0ff",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "muy limitada",
+        "host_restriction": "ForestPaths, fracción de hospedador >= 0.02",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 64.5,
+          "buena": 20.62
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "f2a1db5f7268362480b685bbf8eb3d77715973516d2cdd01b74d6de6fefcbc28",
+          "bytes": 4108391
+        },
+        "confidence.tif": {
+          "sha256": "4b87a363a912d8c610dba343be57db634833de4972c3b3cb402d68c17e7a02bf",
+          "bytes": 166517
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "cantharellus-cibarius/hab.pmtiles",
+          "bytes": 9894999,
+          "sha256": "adb6acdf60bbce78ae79c7a6a7055a984640d51e7a016291b5d77188f6f9bae7",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "cantharellus-cibarius/confidence.pmtiles",
+          "bytes": 167369,
+          "sha256": "78d444ea8c23384da7a1868ce2069d360dadd2d0ca35fe491ba86b1a50266427",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "craterellus-cornucopioides": {
+      "display_name": {
+        "common_name_es": "trompeta de los muertos",
+        "scientific_name": "Craterellus cornucopioides (L.) Pers."
+      },
+      "fingerprint": "d3d330238ddbb706a2cd67486a0d09c8151d4b2fe5e47a734da041f8363657ed",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "rules",
+        "variant": "rules",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "b77d12d9085bbffbddc1982eb719ecab297bf080d1f9d52af9ddb2c50c7055c1",
+          "bytes": 2262572
+        },
+        "confidence.tif": {
+          "sha256": "81945c0e5eb8f6d825ac744b25e95b06f3eabbed8841abeeff656320259343a5",
+          "bytes": 87822
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "craterellus-cornucopioides/hab.pmtiles",
+          "bytes": 6879258,
+          "sha256": "2b8c474db8c93746e70b00cecba05496adb32789a308990fd2a5e6fd5570f49a",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "craterellus-cornucopioides/confidence.pmtiles",
+          "bytes": 88365,
+          "sha256": "8cbf00ff3c43b7f806ade1cfcc9171b3afd477a332b2175807b4309bb1aa1843",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "craterellus-tubaeformis": {
+      "display_name": {
+        "common_name_es": "trompeta amarilla",
+        "scientific_name": "Craterellus tubaeformis (Fr.) Quél."
+      },
+      "fingerprint": "ab3301a185bce2b61b4cc676c0845b8c02b66bc04cf3e74a9fb6279bf0dbd8b7",
+      "generated": "2026-11-23",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-23",
+        "predicted": "2026-11-23",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "media",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 74.47,
+          "buena": 10.65
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "266cf2d0b763fbf76e36e03d2518c612a1fb460f02defc0fe157909b8378ae8a",
+          "bytes": 4334342
+        },
+        "confidence.tif": {
+          "sha256": "c6de0ea944359c7bbf42a7fb21e5fc5a2a2b73a83551198fc5a9c0df300dde8f",
+          "bytes": 159118
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "craterellus-tubaeformis/hab.pmtiles",
+          "bytes": 9098715,
+          "sha256": "c21e858d35f535d35fcc3bd55b8e934281cf9a299ae2f8268c6cd97ceb1debc5",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "craterellus-tubaeformis/confidence.pmtiles",
+          "bytes": 158172,
+          "sha256": "b2c758292c92774bf101ef31f055ab363a30e32d7cfb3cc902e0ff0dbe54c698",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "hydnum-repandum": {
+      "display_name": {
+        "common_name_es": "lengua de vaca",
+        "scientific_name": "Hydnum repandum L."
+      },
+      "fingerprint": "6cd29ae42030864b63f5ba033a314b246e65b04c7e8542985c599e3aaeb7b73f",
+      "generated": "2026-11-23",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-23",
+        "predicted": "2026-11-23",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "media",
+        "host_restriction": "ForestPaths, fracción de hospedador >= 0.02",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.88,
+          "limitada": 68.2,
+          "buena": 16.92
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "0c8f8bb6e26e8e541cfa701b36e5e58a6cbe6db6e9e1f90dd3ff142a97aaa028",
+          "bytes": 3885231
+        },
+        "confidence.tif": {
+          "sha256": "afaedd84ef52ed5272a71860c8f582813c5792f486bcd1c1b3144649b439457c",
+          "bytes": 160538
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "hydnum-repandum/hab.pmtiles",
+          "bytes": 10287454,
+          "sha256": "a323d4a89cadae65a3154aed123f28f33d91d8635cec3769a5aa71b815ea97b2",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "hydnum-repandum/confidence.pmtiles",
+          "bytes": 160232,
+          "sha256": "fa216e9bcb8f77f4b7fc94b407230e807ba917bb0332bda366cb26ee258eb0ff",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "lactarius-deliciosus": {
+      "display_name": {
+        "common_name_es": "níscalo",
+        "scientific_name": "Lactarius deliciosus (L.) Gray"
+      },
+      "fingerprint": "6f03a515858585166812a1c8e1076ad9c9d011680ef6116b46fa78a37ea709ad",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "baja",
+        "host_restriction": "ForestPaths, fracción de hospedador >= 0.02",
+        "map_confidence_pct_area": {
+          "muy limitada": 14.91,
+          "limitada": 54.69,
+          "buena": 30.4
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "8001c5c6115281809bbe6cc5cdffe2ffb4692b9d32ef071dd37b40ca9749f4e6",
+          "bytes": 2865268
+        },
+        "confidence.tif": {
+          "sha256": "e7f9e4f57bf5a5a1d7c747e923e3e28e8c3ce23614355d86910ecc5e37bc032b",
+          "bytes": 174466
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "lactarius-deliciosus/hab.pmtiles",
+          "bytes": 10720977,
+          "sha256": "c829dbf0a54d45ac9329252934643151f76b10a4946322fbd8aa5fd45ffe3c23",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "lactarius-deliciosus/confidence.pmtiles",
+          "bytes": 177550,
+          "sha256": "58ee0200dfc35d5cca3bb45e10b1b1231d411c1e8d2fe9beac90d34bdc566f53",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "macrolepiota-procera": {
+      "display_name": {
+        "common_name_es": "apagador",
+        "scientific_name": "Macrolepiota procera (Scop.) Singer"
+      },
+      "fingerprint": "cc001a7755db216e03255a6de4d1b3f29392ddea5d3581521a4c8bb520f554b6",
+      "generated": "2026-11-23",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-23",
+        "predicted": "2026-11-23",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 14.89,
+          "limitada": 53.73,
+          "buena": 31.37
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "f348129fcaed7264a8a91c03313e1117b52dc8aa9f04e0bc3094df0940b79faf",
+          "bytes": 4355940
+        },
+        "confidence.tif": {
+          "sha256": "6cb3c23279e3be74682e52541ad6095ca9c25327c9c14b8f685f4550c02bac97",
+          "bytes": 173204
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "macrolepiota-procera/hab.pmtiles",
+          "bytes": 10522067,
+          "sha256": "370e35fd247b92de43af92504b16af209ebe3d30d3b21963b0801ecd1dfb9630",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "macrolepiota-procera/confidence.pmtiles",
+          "bytes": 175613,
+          "sha256": "e5e3e01c7b26f338be0ca8b1066a56fb113baf88f2c92b7b5d77f72d41cfe6c9",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "morchella": {
+      "display_name": {
+        "common_name_es": "colmenilla",
+        "scientific_name": "Morchella Dill. ex Pers."
+      },
+      "fingerprint": "5e6ec3e8367478603442d14eabb233e38c907b11bceb2e75bb870d067e8ae0d3",
+      "generated": "2026-11-20",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-20",
+        "predicted": "2026-11-20",
+        "species_review_status": "draft",
+        "model_type": "sdm",
+        "variant": "v1",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 51.57,
+          "limitada": 33.61,
+          "buena": 14.82
+        }
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "c544d2dfa14fd2f8c7f564ddbde295fb57dd99bc90d65d9229d23d391cf66149",
+          "bytes": 4235051
+        },
+        "confidence.tif": {
+          "sha256": "1f4404ac63d48d001f1912baeb670ca589156c19a305bf5baad40460ddc77fb4",
+          "bytes": 184727
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "morchella/hab.pmtiles",
+          "bytes": 9127869,
+          "sha256": "9771312d176797746a7332612087da853fa8485b93d1b457086bede5da28fe80",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "morchella/confidence.pmtiles",
+          "bytes": 201490,
+          "sha256": "eb59598653f9161bc3add21318034af171afe8f77bb2a016f26df7a6e2ec9164",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "tuber-aestivum": {
+      "display_name": {
+        "common_name_es": "trufa de verano",
+        "scientific_name": "Tuber aestivum (Wulfen) Spreng."
+      },
+      "fingerprint": "0e946943cca74ee52664cd841e2a449a1f81e1c08f5dacf2ab6df511ee486113",
+      "generated": "2026-11-23",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-23",
+        "predicted": "2026-11-23",
+        "species_review_status": "draft",
+        "model_type": "rules",
+        "variant": "rules",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "publication": {
+          "degraded": true,
+          "block_cells": 8,
+          "statistic": "media de los valores de 1 km con dato de cada bloque (alineado con la rejilla)",
+          "block_km_north_south": 7.4,
+          "block_km_east_west_range": [
+            5.3,
+            6.0
+          ],
+          "resolution_note": "mapa publicado a bloques de 8 x 8 celdas de 1 km (~7.4 km de norte a sur y 5.3-6.0 km de este a oeste): no es un mapa de 1 km",
+          "reason": "Recurso privado y de alto valor (plantaciones truferas en fincas): un mapa de 1 km señalaría fincas concretas (docs/SPECIES_FEASIBILITY.md §6.1, condición 3)."
+        },
+        "legal_notices": [
+          {
+            "id": "propiedad-privada-y-plantaciones",
+            "text": "Las trufas se buscan sobre todo en fincas y plantaciones truferas privadas. Este mapa es una estimación DEGRADADA del hábitat (bloques de más de 5 km): no indica dónde hay trufas ni dónde se puede buscar. Entrar en una finca o recolectar sin permiso del titular es una intrusión: el titular del monte es dueño de los frutos espontáneos (Ley 43/2003 de Montes, art. 36).",
+            "text_i18n": {
+              "en": "Truffles are found mostly on private estates and truffle plantations. This map is a DEGRADED habitat estimate (blocks of more than 5 km): it does not show where truffles are or where you may search. Entering an estate or harvesting without the owner's permission is trespassing: the forest owner owns the spontaneous fruits (Spanish Forest Law 43/2003, art. 36)."
+            },
+            "i18n_pending_review": true,
+            "source": "boe-ley-43-2003"
+          },
+          {
+            "id": "normativa-autonomica",
+            "text": "La recolección de trufas está regulada por cada comunidad autónoma (autorización administrativa, épocas, perros adiestrados, herramientas). Por ejemplo, en Castilla y León el aprovechamiento episódico no puede ejercerse sobre trufas (Decreto 31/2017, art. 13.5). Las épocas y condiciones de la trufa de verano NO se han verificado y varían por comunidad: consulte la norma vigente de la suya antes de recolectar.",
+            "text_i18n": {
+              "en": "Truffle harvesting is regulated by each autonomous community (administrative authorisation, seasons, trained dogs, tools). For example, in Castilla y León casual harvesting may not be carried out on truffles (Decree 31/2017, art. 13.5). The seasons and conditions for the summer truffle have NOT been verified and vary by community: check the rules in force in yours before harvesting."
+            },
+            "i18n_pending_review": true,
+            "source": "cyl-decreto-31-2017"
+          }
+        ]
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "db729509991375979845fe30e64df53c7ad579e74c19008b8203ce5efbafe3f4",
+          "bytes": 364303
+        },
+        "confidence.tif": {
+          "sha256": "54a065b57842c89b7d8e70a779a3b945c2f8bdf35eb9fcaff752916c27a3b361",
+          "bytes": 87810
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "tuber-aestivum/hab.pmtiles",
+          "bytes": 1580070,
+          "sha256": "d66396aa24f1201d315937fe75ff80a80ffd44069388e39a3e4e01b2bb099b26",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "tuber-aestivum/confidence.pmtiles",
+          "bytes": 89506,
+          "sha256": "fefd0d54b8d6defada50e1310f8f35c342cf8bc15259f97151d2c2e3a9aed4b9",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    },
+    "tuber-melanosporum": {
+      "display_name": {
+        "common_name_es": "trufa negra",
+        "scientific_name": "Tuber melanosporum Vittad."
+      },
+      "fingerprint": "4b0c68eb19d00a9a8d71265a5eaf71195759aa30d34f80e1f7a1f6117df5ee8a",
+      "generated": "2026-11-23",
+      "model": {
+        "version": "1",
+        "code_version": "mycomap-pipeline 0.1.0, modelos v1, sin commit git",
+        "trained": "2026-11-23",
+        "predicted": "2026-11-23",
+        "species_review_status": "draft",
+        "model_type": "rules",
+        "variant": "rules",
+        "global_confidence": "muy limitada",
+        "host_restriction": null,
+        "map_confidence_pct_area": {
+          "muy limitada": 100.0,
+          "limitada": 0.0,
+          "buena": 0.0
+        },
+        "publication": {
+          "degraded": true,
+          "block_cells": 8,
+          "statistic": "media de los valores de 1 km con dato de cada bloque (alineado con la rejilla)",
+          "block_km_north_south": 7.4,
+          "block_km_east_west_range": [
+            5.3,
+            6.0
+          ],
+          "resolution_note": "mapa publicado a bloques de 8 x 8 celdas de 1 km (~7.4 km de norte a sur y 5.3-6.0 km de este a oeste): no es un mapa de 1 km",
+          "reason": "Recurso privado y de alto valor (plantaciones truferas en fincas): un mapa de 1 km señalaría fincas concretas (docs/SPECIES_FEASIBILITY.md §6.1, condición 3)."
+        },
+        "legal_notices": [
+          {
+            "id": "propiedad-privada-y-plantaciones",
+            "text": "Las trufas se buscan sobre todo en fincas y plantaciones truferas privadas. Este mapa es una estimación DEGRADADA del hábitat (bloques de más de 5 km): no indica dónde hay trufas ni dónde se puede buscar. Entrar en una finca o recolectar sin permiso del titular es una intrusión: el titular del monte es dueño de los frutos espontáneos (Ley 43/2003 de Montes, art. 36).",
+            "text_i18n": {
+              "en": "Truffles are found mostly on private estates and truffle plantations. This map is a DEGRADED habitat estimate (blocks of more than 5 km): it does not show where truffles are or where you may search. Entering an estate or harvesting without the owner's permission is trespassing: the forest owner owns the spontaneous fruits (Spanish Forest Law 43/2003, art. 36)."
+            },
+            "i18n_pending_review": true,
+            "source": "boe-ley-43-2003"
+          },
+          {
+            "id": "normativa-autonomica",
+            "text": "La recolección de trufas está regulada por cada comunidad autónoma (autorización administrativa, épocas, perros adiestrados, herramientas). Por ejemplo, en Castilla y León el aprovechamiento episódico no puede ejercerse sobre trufas (Decreto 31/2017, art. 13.5) y en Aragón la trufa negra se recolecta del 15 de noviembre al 15 de marzo en los montes públicos, con perro adiestrado (Orden de 10-nov-1998). Consulte la norma vigente de su comunidad antes de recolectar.",
+            "text_i18n": {
+              "en": "Truffle harvesting is regulated by each autonomous community (administrative authorisation, seasons, trained dogs, tools). For example, in Castilla y León casual harvesting may not be carried out on truffles (Decree 31/2017, art. 13.5) and in Aragón the black truffle is harvested from 15 November to 15 March in public forests, with a trained dog (Order of 10 Nov 1998). Check the rules in force in your community before harvesting."
+            },
+            "i18n_pending_review": true,
+            "source": "cyl-decreto-31-2017"
+          }
+        ]
+      },
+      "inputs": {
+        "hab.tif": {
+          "sha256": "bc9a3993846806d70706a3419f9aff4ccb84692b1208d93bad02b55784af5dda",
+          "bytes": 279496
+        },
+        "confidence.tif": {
+          "sha256": "4290c2c9d32efcb09bd0fa7b0f55cbdd4d084c7ef7fda4eb4c1490e0dd68f781",
+          "bytes": 87814
+        }
+      },
+      "params": {
+        "image_format": "webp",
+        "tile_size": 256,
+        "minzoom": 0,
+        "maxzoom": 10,
+        "bounds": [
+          -9.6,
+          35.9,
+          3.4,
+          43.9
+        ],
+        "encode": {
+          "hab": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "confidence": {
+            "format": "webp",
+            "lossless": true
+          }
+        },
+        "resampling": {
+          "hab": "bilinear",
+          "confidence": "nearest"
+        }
+      },
+      "layers": {
+        "hab": {
+          "path": "tuber-melanosporum/hab.pmtiles",
+          "bytes": 1068533,
+          "sha256": "fa4fb8fa5c6b5f9b26322bdbb557121ec1942004f6ec715618e38582e19c1e3e",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": false,
+            "quality": 90
+          },
+          "resampling": "bilinear",
+          "legend": {
+            "title": "Idoneidad de hábitat (índice relativo)",
+            "type": "continuous",
+            "colormap": "viridis",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "stops": [
+              {
+                "value": 0.0,
+                "color": "#440154"
+              },
+              {
+                "value": 0.0625,
+                "color": "#48186A"
+              },
+              {
+                "value": 0.125,
+                "color": "#472D7B"
+              },
+              {
+                "value": 0.1875,
+                "color": "#424086"
+              },
+              {
+                "value": 0.25,
+                "color": "#3B528B"
+              },
+              {
+                "value": 0.3125,
+                "color": "#33638D"
+              },
+              {
+                "value": 0.375,
+                "color": "#2C728E"
+              },
+              {
+                "value": 0.4375,
+                "color": "#26828E"
+              },
+              {
+                "value": 0.5,
+                "color": "#21918C"
+              },
+              {
+                "value": 0.5625,
+                "color": "#1FA088"
+              },
+              {
+                "value": 0.625,
+                "color": "#28AE80"
+              },
+              {
+                "value": 0.6875,
+                "color": "#3FBC73"
+              },
+              {
+                "value": 0.75,
+                "color": "#5EC962"
+              },
+              {
+                "value": 0.8125,
+                "color": "#84D44B"
+              },
+              {
+                "value": 0.875,
+                "color": "#ADDC30"
+              },
+              {
+                "value": 0.9375,
+                "color": "#D8E219"
+              },
+              {
+                "value": 1.0,
+                "color": "#FDE725"
+              }
+            ],
+            "labels": [
+              {
+                "value": 0.0,
+                "es": "muy baja"
+              },
+              {
+                "value": 0.25,
+                "es": "baja"
+              },
+              {
+                "value": 0.5,
+                "es": "media"
+              },
+              {
+                "value": 0.75,
+                "es": "alta"
+              },
+              {
+                "value": 1.0,
+                "es": "muy alta"
+              }
+            ],
+            "alpha": {
+              "nodata": 0.0,
+              "below": 0.05,
+              "below_alpha": 0.251,
+              "default": 1.0
+            },
+            "note": "Índice relativo de idoneidad, no una probabilidad de encontrar setas. Casi transparente: idoneidad prácticamente nula."
+          }
+        },
+        "confidence": {
+          "path": "tuber-melanosporum/confidence.pmtiles",
+          "bytes": 89550,
+          "sha256": "27ea0c788a038c12af7bbc6c7625e8cf25decc4d23298bb39fb75ca2fe0bbebf",
+          "tile_count": 1618,
+          "tiles_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 9,
+            "7": 30,
+            "8": 80,
+            "9": 304,
+            "10": 1178
+          },
+          "tiles_with_data": 1163,
+          "tiles_with_data_by_zoom": {
+            "0": 1,
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 8,
+            "7": 25,
+            "8": 67,
+            "9": 225,
+            "10": 821
+          },
+          "empty_transparent_tiles": 455,
+          "encode": {
+            "format": "webp",
+            "lossless": true
+          },
+          "resampling": "nearest",
+          "legend": {
+            "title": "Confianza del mapa en la zona",
+            "type": "categorical",
+            "palette": "Okabe-Ito",
+            "alpha": 0.702,
+            "classes": [
+              {
+                "value": 0,
+                "key": "muy_limitada",
+                "label": "Muy limitada",
+                "color": "#D55E00"
+              },
+              {
+                "value": 1,
+                "key": "limitada",
+                "label": "Limitada",
+                "color": "#F0E442"
+              },
+              {
+                "value": 2,
+                "key": "buena",
+                "label": "Buena",
+                "color": "#0072B2"
+              }
+            ],
+            "note": "Confianza en los datos del modelo en esa zona (extrapolación y densidad de observaciones)."
+          }
+        }
+      }
+    }
+  }
+}

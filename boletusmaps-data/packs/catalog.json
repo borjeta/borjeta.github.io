@@ -1,0 +1,837 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "soria-urbion",
+      "name": {
+        "es": "Soria - Urbión",
+        "en": "Soria - Urbión"
+      },
+      "bbox": [
+        -3.2,
+        41.6,
+        -2.2,
+        42.3
+      ],
+      "size_bytes": 29131604,
+      "data_version": "2026-11-23.d820acf5",
+      "created": "2026-11-23T20:43:43Z",
+      "files": [
+        {
+          "path": "basemap.pmtiles",
+          "bytes": 23368225,
+          "sha256": "0f557f753bb832f904d42518a97ede12d371d9246a2d0941d30dedf60e042540",
+          "kind": "basemap"
+        },
+        {
+          "path": "style.json",
+          "bytes": 173969,
+          "sha256": "9f66632e828be979765b835b9d38efa5c7335d8be1bb1acb0a3a54cc06f05fa9",
+          "kind": "style"
+        },
+        {
+          "path": "glyphs.tar",
+          "bytes": 819200,
+          "sha256": "5403084349cb2ba85c02ea7e25c78b1fd911047caeb39e52c2522ca0b84a12ce",
+          "kind": "glyphs"
+        },
+        {
+          "path": "sprites.tar",
+          "bytes": 61440,
+          "sha256": "90c7a66e55aa3e64d243518957d260a815595a659ea7802f12997492a8f83c69",
+          "kind": "sprites"
+        },
+        {
+          "path": "point_info.tif",
+          "bytes": 264630,
+          "sha256": "4b79f610af1b046180a44513998d245ac5c0a7af9f5f685318cd9c2cffc78835",
+          "kind": "point_info"
+        },
+        {
+          "path": "hab-amanita-caesarea.pmtiles",
+          "bytes": 365783,
+          "sha256": "add02e47bc0f94f70d12d04a6e740b6ca8ae91d6cd6b4adc14e1d62a05c1ea74",
+          "kind": "hab",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "hab-boletus-edulis.pmtiles",
+          "bytes": 414320,
+          "sha256": "6bb46ea3936839026168860d57cb40db3643ff761b3467554c2a7855e4d882dd",
+          "kind": "hab",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "hab-cantharellus-cibarius.pmtiles",
+          "bytes": 393514,
+          "sha256": "d06660e538fc0925ec87f34eb01311840a3f1df665ff9e23f8f123e1e9f6ac41",
+          "kind": "hab",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "hab-craterellus-cornucopioides.pmtiles",
+          "bytes": 333351,
+          "sha256": "0ceaead8b650773f7452048a39076a5439d4768cd90e6de9a0fbaed84bc25ac5",
+          "kind": "hab",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "hab-craterellus-tubaeformis.pmtiles",
+          "bytes": 356462,
+          "sha256": "286331a3cbaf4665cad58499cff3eb5bfb3cadd7d5f6a7553e08894e44457478",
+          "kind": "hab",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "hab-hydnum-repandum.pmtiles",
+          "bytes": 414756,
+          "sha256": "c2943db78c151fcdba099657050b814fe9378877c3c1b593499ea2aaf3e6c977",
+          "kind": "hab",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "hab-lactarius-deliciosus.pmtiles",
+          "bytes": 513180,
+          "sha256": "254604bcfeca52921c0d229425e4be8bb07ebbab1d403c72b625da225a2a65d2",
+          "kind": "hab",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "hab-macrolepiota-procera.pmtiles",
+          "bytes": 420206,
+          "sha256": "2023328ff5eb4fb97f36e3cef625e4298d5788a58e27dc5e2aa1d45de523cd81",
+          "kind": "hab",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "hab-morchella.pmtiles",
+          "bytes": 353182,
+          "sha256": "bc9e488284146aef27953f3b7eb0784cf1bf93581849fff17626af19fa6dd4eb",
+          "kind": "hab",
+          "species": "morchella"
+        },
+        {
+          "path": "hab-tuber-aestivum.pmtiles",
+          "bytes": 97472,
+          "sha256": "4b17cbfbbb3216ebc9884e00abaa031b46f53084196140e400de81525ff397e4",
+          "kind": "hab",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "hab-tuber-melanosporum.pmtiles",
+          "bytes": 67166,
+          "sha256": "45ee4a02332a5fac65249ad8cb81468a7f95f8af8f0c4bdf50609e8add7fe415",
+          "kind": "hab",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "conf-amanita-caesarea.pmtiles",
+          "bytes": 4099,
+          "sha256": "4a7cd81adbe1cfd2ec3906dda8700f63259933b2a7d461b237b05e312eab3e8c",
+          "kind": "confidence",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "conf-boletus-edulis.pmtiles",
+          "bytes": 10889,
+          "sha256": "1d2bcdd7c8b5728ced69bcb6a885c2b8f65b5d1268141f0da1d53f09e44633ef",
+          "kind": "confidence",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "conf-cantharellus-cibarius.pmtiles",
+          "bytes": 8882,
+          "sha256": "d9a2aaeac5e33a2c1fbdc8244b88e6b9f4f62050a90768acb0c3e77159354b53",
+          "kind": "confidence",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "conf-craterellus-cornucopioides.pmtiles",
+          "bytes": 4113,
+          "sha256": "f6a48051b0b08ce9210dc5ec9c78fe36e7381127bf2d0190a4d2345c9c8c3505",
+          "kind": "confidence",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "conf-craterellus-tubaeformis.pmtiles",
+          "bytes": 7985,
+          "sha256": "1b096f0ca735b6d1733f2dbf4ebac571cc464ce8cd5b4fcbc75a1516669ba065",
+          "kind": "confidence",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "conf-hydnum-repandum.pmtiles",
+          "bytes": 8811,
+          "sha256": "2a575e9ca7c4352e597cefb8fe4c152196d1a6b61c6d09191d7a3d2a1f55d3cc",
+          "kind": "confidence",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "conf-lactarius-deliciosus.pmtiles",
+          "bytes": 10802,
+          "sha256": "da1a5cf90e8b181ac3faea44c51a2f70da6ea0a2ba8a6964564ee931c3e0f0a4",
+          "kind": "confidence",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "conf-macrolepiota-procera.pmtiles",
+          "bytes": 10954,
+          "sha256": "f395f1e39f59a5264c5a1c81300700988350c9d052a3403074120bb56f24437c",
+          "kind": "confidence",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "conf-morchella.pmtiles",
+          "bytes": 16121,
+          "sha256": "d84286936c4b49e2cd3f4a933a49a40baee139c1b44574f8a11c36c1aa81a26d",
+          "kind": "confidence",
+          "species": "morchella"
+        },
+        {
+          "path": "conf-tuber-aestivum.pmtiles",
+          "bytes": 5254,
+          "sha256": "72ea8f9e0d1d564439b2a72820327c7e0f549e8a2ea5b7c3ff18895ccaf72d46",
+          "kind": "confidence",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "conf-tuber-melanosporum.pmtiles",
+          "bytes": 5298,
+          "sha256": "f61c87884164f4f9ac314b0dd695e0785a0b7b17e51e5cbe224ed1af2fd710e2",
+          "kind": "confidence",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "protected.pmtiles",
+          "bytes": 621540,
+          "sha256": "b1f39a056cec03d47500d664c052253e6beeb834f63f0341b4d88fd2295d182f",
+          "kind": "protected"
+        }
+      ]
+    },
+    {
+      "id": "serrania-cuenca",
+      "name": {
+        "es": "Serranía de Cuenca",
+        "en": "Serranía de Cuenca"
+      },
+      "bbox": [
+        -2.5,
+        39.85,
+        -1.55,
+        40.55
+      ],
+      "size_bytes": 23774439,
+      "data_version": "2026-11-23.fc691244",
+      "created": "2026-11-23T20:43:48Z",
+      "files": [
+        {
+          "path": "basemap.pmtiles",
+          "bytes": 18787103,
+          "sha256": "ec5379ded747aceb299b521b763171f37d4e1457d712faa238946aa3d20859bc",
+          "kind": "basemap"
+        },
+        {
+          "path": "style.json",
+          "bytes": 173972,
+          "sha256": "9cca73da470ff69f3bc7ab303c55848b55d40ddc2acb458fa1b9b4419dc2f84a",
+          "kind": "style"
+        },
+        {
+          "path": "glyphs.tar",
+          "bytes": 819200,
+          "sha256": "5403084349cb2ba85c02ea7e25c78b1fd911047caeb39e52c2522ca0b84a12ce",
+          "kind": "glyphs"
+        },
+        {
+          "path": "sprites.tar",
+          "bytes": 61440,
+          "sha256": "90c7a66e55aa3e64d243518957d260a815595a659ea7802f12997492a8f83c69",
+          "kind": "sprites"
+        },
+        {
+          "path": "point_info.tif",
+          "bytes": 247311,
+          "sha256": "adafee084c5913d5911e1b638ab79ad0b9709217c6621f14c467eee0f6722452",
+          "kind": "point_info"
+        },
+        {
+          "path": "hab-amanita-caesarea.pmtiles",
+          "bytes": 244683,
+          "sha256": "4ea5819d6cbebb654a441a5d507018c9343207601c70286417730da858668a05",
+          "kind": "hab",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "hab-boletus-edulis.pmtiles",
+          "bytes": 326707,
+          "sha256": "3d707bba77660db55b257706902e274a19460016f846cd36325b4e5a967062c1",
+          "kind": "hab",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "hab-cantharellus-cibarius.pmtiles",
+          "bytes": 348113,
+          "sha256": "37f17b298378a746786447e4e2754f35b7668d612e3b3f2433223981ed3b09eb",
+          "kind": "hab",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "hab-craterellus-cornucopioides.pmtiles",
+          "bytes": 187605,
+          "sha256": "93866002b7adefbe575713dd6e2e7b36a5122df9da0aab46973e415875ed19ad",
+          "kind": "hab",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "hab-craterellus-tubaeformis.pmtiles",
+          "bytes": 316969,
+          "sha256": "f5a911fc8d019de4f628e23d73ed17c16f7a4150e8e67df0caa54ab41d582c2a",
+          "kind": "hab",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "hab-hydnum-repandum.pmtiles",
+          "bytes": 354795,
+          "sha256": "97fb87b66badb59ae0a5677c46dbda5d1ddc4137ea65302cc3e8c7efa7f46998",
+          "kind": "hab",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "hab-lactarius-deliciosus.pmtiles",
+          "bytes": 461647,
+          "sha256": "60ed6cc3b98be7d6359ac03d179bdda73003949b3670694f9754ee4523d89de7",
+          "kind": "hab",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "hab-macrolepiota-procera.pmtiles",
+          "bytes": 342704,
+          "sha256": "8906111ec9110568b184f5c1e178fb69d7bd8165ffd171445b333517b7f88b95",
+          "kind": "hab",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "hab-morchella.pmtiles",
+          "bytes": 337115,
+          "sha256": "d129e334b34e13bae674f5a96435fb73cdf09fbd16e25faca4200ed724f2bbb4",
+          "kind": "hab",
+          "species": "morchella"
+        },
+        {
+          "path": "hab-tuber-aestivum.pmtiles",
+          "bytes": 101358,
+          "sha256": "10a3e588b31376b0871532466070701a0f0e68a3c22acce59cfff4758f79a2e9",
+          "kind": "hab",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "hab-tuber-melanosporum.pmtiles",
+          "bytes": 72359,
+          "sha256": "cf47ad2c3029fca91da2d89defd1eebc442804905400c084d0c50c0d748d3784",
+          "kind": "hab",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "conf-amanita-caesarea.pmtiles",
+          "bytes": 4867,
+          "sha256": "8b6736aa436fd661dcb6d258d886029be95f2729e1bb2b5682d22a66930ae4e7",
+          "kind": "confidence",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "conf-boletus-edulis.pmtiles",
+          "bytes": 9690,
+          "sha256": "67842afd2df137ca7d835988ec487b352e36d10acdf21d7d42fdcf2b92ec46ea",
+          "kind": "confidence",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "conf-cantharellus-cibarius.pmtiles",
+          "bytes": 9558,
+          "sha256": "ead4d11e4a91b9e8f530f3eb1eab54b7a3fae6274103ef9cb10819a15081481b",
+          "kind": "confidence",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "conf-craterellus-cornucopioides.pmtiles",
+          "bytes": 4881,
+          "sha256": "8f71a7c6e5001bc0155fa61c1f6ed21ee5ff4c7cba3865f33ad068a54079827a",
+          "kind": "confidence",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "conf-craterellus-tubaeformis.pmtiles",
+          "bytes": 9450,
+          "sha256": "57ebf278abaa024d4618fec107584e21798e5536e7078c71769a6081ec0dd8ed",
+          "kind": "confidence",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "conf-hydnum-repandum.pmtiles",
+          "bytes": 9436,
+          "sha256": "cabea016e1b5454cb1259c221cd9c8cb95e897a2e634abd537aa0c2447626b37",
+          "kind": "confidence",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "conf-lactarius-deliciosus.pmtiles",
+          "bytes": 11891,
+          "sha256": "44a11ebb52852515872194a08b67fca52c295e8f8b081a849fce93360b0f707a",
+          "kind": "confidence",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "conf-macrolepiota-procera.pmtiles",
+          "bytes": 10080,
+          "sha256": "efd698c92eb6b3f039ac88fa0608dfd9c931266327c25ed8bbc839ddbea32b5e",
+          "kind": "confidence",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "conf-morchella.pmtiles",
+          "bytes": 8156,
+          "sha256": "3c3f53ec0ae9e1d45ac38c2b276ba0b50cf75cfb3f67eaece6e76ea4eca21d51",
+          "kind": "confidence",
+          "species": "morchella"
+        },
+        {
+          "path": "conf-tuber-aestivum.pmtiles",
+          "bytes": 6022,
+          "sha256": "9cf6c92ea9abc812ae46593f7add5173ea5c3f2f5e04d7f5d59b23857e8b6246",
+          "kind": "confidence",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "conf-tuber-melanosporum.pmtiles",
+          "bytes": 6066,
+          "sha256": "d2cdecde2c8c4ba3e5ff858d80d7829c6892ea6b1ec9499b932cf15cc9e02475",
+          "kind": "confidence",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "protected.pmtiles",
+          "bytes": 501261,
+          "sha256": "cff1be0eaae6f4541a26c4890b7a731915faddd16b02ac2e9241432bd2013bbd",
+          "kind": "protected"
+        }
+      ]
+    },
+    {
+      "id": "pirineo-navarro",
+      "name": {
+        "es": "Pirineo navarro",
+        "en": "Navarre Pyrenees"
+      },
+      "bbox": [
+        -1.85,
+        42.65,
+        -0.85,
+        43.25
+      ],
+      "size_bytes": 48343725,
+      "data_version": "2026-11-23.6728d11d",
+      "created": "2026-11-23T20:43:54Z",
+      "files": [
+        {
+          "path": "basemap.pmtiles",
+          "bytes": 42784533,
+          "sha256": "55de7e292a7cfe8793981bc4110bbdfe517d12463203ac2ab0cad7fd8e650922",
+          "kind": "basemap"
+        },
+        {
+          "path": "style.json",
+          "bytes": 173972,
+          "sha256": "ccd1684c340b35c3b934b1694896698fbb651fa9dc920de4260b436fe3869fc3",
+          "kind": "style"
+        },
+        {
+          "path": "glyphs.tar",
+          "bytes": 819200,
+          "sha256": "5403084349cb2ba85c02ea7e25c78b1fd911047caeb39e52c2522ca0b84a12ce",
+          "kind": "glyphs"
+        },
+        {
+          "path": "sprites.tar",
+          "bytes": 61440,
+          "sha256": "90c7a66e55aa3e64d243518957d260a815595a659ea7802f12997492a8f83c69",
+          "kind": "sprites"
+        },
+        {
+          "path": "point_info.tif",
+          "bytes": 231850,
+          "sha256": "ea7af9a4a3d899432890f3610622609d9d9c3bd9fb21ac979f115b5e9a5e3b75",
+          "kind": "point_info"
+        },
+        {
+          "path": "hab-amanita-caesarea.pmtiles",
+          "bytes": 253568,
+          "sha256": "3bc4e0c98a9aa226cf3f04954ffb7183a720f41548afa094ef6d686be48ec8d4",
+          "kind": "hab",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "hab-boletus-edulis.pmtiles",
+          "bytes": 306779,
+          "sha256": "0de344b9f9484176c41ed7017de4048b805bf60beab8fc9c8605cba6bf2e9c06",
+          "kind": "hab",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "hab-cantharellus-cibarius.pmtiles",
+          "bytes": 356390,
+          "sha256": "4c655b314cff84125962eb4cd2fc0f1aff6f50f67d4466e79adfc9f082d134c5",
+          "kind": "hab",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "hab-craterellus-cornucopioides.pmtiles",
+          "bytes": 286445,
+          "sha256": "2d634c0266eecdcd744bbb5de05c708f002d89e0d9d8ed51a5f41c2321c92fb4",
+          "kind": "hab",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "hab-craterellus-tubaeformis.pmtiles",
+          "bytes": 309578,
+          "sha256": "d697d20ed289eda0b9094f0c7fffe80827858dafadbe89f5252e4d820f1b8aef",
+          "kind": "hab",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "hab-hydnum-repandum.pmtiles",
+          "bytes": 343914,
+          "sha256": "2baf63f2f7853b6dac1d489a19c33f3418692fa42b9f86b0b68ef39a7483640e",
+          "kind": "hab",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "hab-lactarius-deliciosus.pmtiles",
+          "bytes": 301990,
+          "sha256": "599610699d809891fd9f113a870617929190330e28ec89bc1213905493350a86",
+          "kind": "hab",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "hab-macrolepiota-procera.pmtiles",
+          "bytes": 345411,
+          "sha256": "51ed7f4d8f6ad447d1bfafc2d29b97d8c6e85c8368468f8aafbd5f63a43b5ff0",
+          "kind": "hab",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "hab-morchella.pmtiles",
+          "bytes": 277668,
+          "sha256": "72d5d3a5c6101e6230ba8ffbb0132ac39cbe866b6248f0d1d561995dc2007570",
+          "kind": "hab",
+          "species": "morchella"
+        },
+        {
+          "path": "hab-tuber-aestivum.pmtiles",
+          "bytes": 57467,
+          "sha256": "76630cc9ef55e1179de316bff809a13bc0ac29710161dd1e4ac787bd54ba2c3f",
+          "kind": "hab",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "hab-tuber-melanosporum.pmtiles",
+          "bytes": 43450,
+          "sha256": "542f01f0f0baaab9cde70c72fd9f5cf538403524eb919f444f87781118444f81",
+          "kind": "hab",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "conf-amanita-caesarea.pmtiles",
+          "bytes": 4413,
+          "sha256": "0f688acdd8bb034ce3a33c9b252e479746ee6043f906fde8ceaf20efa397cf55",
+          "kind": "confidence",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "conf-boletus-edulis.pmtiles",
+          "bytes": 9188,
+          "sha256": "4adf4285d03d4d978ff358f757a196a0a0d6ff05a7a33a53987a360a2ba20c5c",
+          "kind": "confidence",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "conf-cantharellus-cibarius.pmtiles",
+          "bytes": 9502,
+          "sha256": "eb14678291a8d3e5537d492d3cc07a35ad4d71925b53dec4c193e9193c97b140",
+          "kind": "confidence",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "conf-craterellus-cornucopioides.pmtiles",
+          "bytes": 4427,
+          "sha256": "a41c7e5bda5da5134e8504251ae6400f72e227049c86ce3619bfff9d39f17be5",
+          "kind": "confidence",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "conf-craterellus-tubaeformis.pmtiles",
+          "bytes": 8892,
+          "sha256": "29de6f861e904a34a627ce1010b2385a966251a75a16461306141082d87906d7",
+          "kind": "confidence",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "conf-hydnum-repandum.pmtiles",
+          "bytes": 8801,
+          "sha256": "187edb928d0dea1d30857b5a1a0718cc703e3a5dc8894e9863f26d2991c49ef4",
+          "kind": "confidence",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "conf-lactarius-deliciosus.pmtiles",
+          "bytes": 9829,
+          "sha256": "a9d8ff0aa21657b0230ae336e6835a097a3ffb414d53f076b84b9bae5516f87e",
+          "kind": "confidence",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "conf-macrolepiota-procera.pmtiles",
+          "bytes": 9908,
+          "sha256": "9892ad8bc5793a167e93d284512726063cec5e21e5089d68bdd65b820e366a5b",
+          "kind": "confidence",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "conf-morchella.pmtiles",
+          "bytes": 13727,
+          "sha256": "c6daecb9bcc1256b90bb8a8b6f9dfe28fd30e563a2e0b6f81288af6a155d6102",
+          "kind": "confidence",
+          "species": "morchella"
+        },
+        {
+          "path": "conf-tuber-aestivum.pmtiles",
+          "bytes": 5568,
+          "sha256": "59529a5a8620d1764263204cb7f3ee508fba31559a7bb0c1dc7c86ef1264d870",
+          "kind": "confidence",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "conf-tuber-melanosporum.pmtiles",
+          "bytes": 5612,
+          "sha256": "8787cf072febda6563b031e8647f1acb6775c75ba268efb29d825deb3186cde4",
+          "kind": "confidence",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "protected.pmtiles",
+          "bytes": 1300203,
+          "sha256": "8d1d5fc3505671899b9683d9e75723fa176c896512984211e40b6365fd1ee433",
+          "kind": "protected"
+        }
+      ]
+    },
+    {
+      "id": "montes-de-leon",
+      "name": {
+        "es": "Montes de León",
+        "en": "Montes de León"
+      },
+      "bbox": [
+        -6.9,
+        42.0,
+        -5.9,
+        42.7
+      ],
+      "size_bytes": 27315187,
+      "data_version": "2026-11-23.7de9b3de",
+      "created": "2026-11-23T20:44:00Z",
+      "files": [
+        {
+          "path": "basemap.pmtiles",
+          "bytes": 22272468,
+          "sha256": "ff6c47018acb5f486737c69eeeb80034e515b4fec2bb162fafffbdec3c63d7c0",
+          "kind": "basemap"
+        },
+        {
+          "path": "style.json",
+          "bytes": 173971,
+          "sha256": "981298af8a24fdb771de2a448bd0bd4750b7fd0de929cf6ab16d1c5b7e863fd2",
+          "kind": "style"
+        },
+        {
+          "path": "glyphs.tar",
+          "bytes": 819200,
+          "sha256": "5403084349cb2ba85c02ea7e25c78b1fd911047caeb39e52c2522ca0b84a12ce",
+          "kind": "glyphs"
+        },
+        {
+          "path": "sprites.tar",
+          "bytes": 61440,
+          "sha256": "90c7a66e55aa3e64d243518957d260a815595a659ea7802f12997492a8f83c69",
+          "kind": "sprites"
+        },
+        {
+          "path": "point_info.tif",
+          "bytes": 276345,
+          "sha256": "0d2b1e83a7ca584948c1ef5346b163452d9e30b00b360f87dddabf0440628ad7",
+          "kind": "point_info"
+        },
+        {
+          "path": "hab-amanita-caesarea.pmtiles",
+          "bytes": 384575,
+          "sha256": "bd01910c608a2756e20f8317a3dcadaeb179ef992bd175d388962a3dab931ff7",
+          "kind": "hab",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "hab-boletus-edulis.pmtiles",
+          "bytes": 346846,
+          "sha256": "fbabf8b30813b188a1e028c0908363db96d16de847de5f03a207e6ebcc853dd2",
+          "kind": "hab",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "hab-cantharellus-cibarius.pmtiles",
+          "bytes": 329294,
+          "sha256": "70fb3833b3ba1e90d049a866c3fff7199452b5fc63aa5ed28dc1ea0c07b6e5c9",
+          "kind": "hab",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "hab-craterellus-cornucopioides.pmtiles",
+          "bytes": 426570,
+          "sha256": "c9c5e212367ab6745cd9091b4ccd2be7b975e9f5017aa48bae2c2c75c1e849dd",
+          "kind": "hab",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "hab-craterellus-tubaeformis.pmtiles",
+          "bytes": 298972,
+          "sha256": "ab31af60376f17322f6cfcc75d088cd83149e0adb2ba4f324bf955798e4b24ab",
+          "kind": "hab",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "hab-hydnum-repandum.pmtiles",
+          "bytes": 338184,
+          "sha256": "a0628d5e2e7b7a88bf6ffa93393efa889e21485865c8cf12e878dd73ab6e85f4",
+          "kind": "hab",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "hab-lactarius-deliciosus.pmtiles",
+          "bytes": 381206,
+          "sha256": "9b8eebca955ae74215af42e9ef3e4f7b5cff6362d352a33c53df26bc86db5f51",
+          "kind": "hab",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "hab-macrolepiota-procera.pmtiles",
+          "bytes": 389338,
+          "sha256": "3c6c693c6648630fc1e08e0902adb309de143e04069c1259dd3ea032bc87d5d3",
+          "kind": "hab",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "hab-morchella.pmtiles",
+          "bytes": 274906,
+          "sha256": "b24189c499ef06715d3cdbc11ade97a46fa978af8fc2f3d99d26a3c8111a80ac",
+          "kind": "hab",
+          "species": "morchella"
+        },
+        {
+          "path": "hab-tuber-aestivum.pmtiles",
+          "bytes": 31672,
+          "sha256": "1693c305f4ce4b1148fb47699434cfa6ca4b5602581242d5cca8d42fa7cf4608",
+          "kind": "hab",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "hab-tuber-melanosporum.pmtiles",
+          "bytes": 18468,
+          "sha256": "9971a2f8217d6ef2191a4fc2c4b96c94fbf06ac22d72e396b19953b159401730",
+          "kind": "hab",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "conf-amanita-caesarea.pmtiles",
+          "bytes": 4444,
+          "sha256": "cefeb4466eaefb55079f91abf20447d7de88c3b3f9ef7ad9f194a53573df2fd5",
+          "kind": "confidence",
+          "species": "amanita-caesarea"
+        },
+        {
+          "path": "conf-boletus-edulis.pmtiles",
+          "bytes": 9082,
+          "sha256": "c3ce49ac7a34e9ec68e49297f9d6ee1feb13eaa2ff34b15d1a7eb2c7f294d1b0",
+          "kind": "confidence",
+          "species": "boletus-edulis"
+        },
+        {
+          "path": "conf-cantharellus-cibarius.pmtiles",
+          "bytes": 8887,
+          "sha256": "0a8998f6edc1c36bf0826752919e30f4916ac3b2bc6618f593c8083853ee059d",
+          "kind": "confidence",
+          "species": "cantharellus-cibarius"
+        },
+        {
+          "path": "conf-craterellus-cornucopioides.pmtiles",
+          "bytes": 4458,
+          "sha256": "f0b78bbf27c988d990a4f8a8b1788631885b90b71bad4d2ffc8a3c783a6c926e",
+          "kind": "confidence",
+          "species": "craterellus-cornucopioides"
+        },
+        {
+          "path": "conf-craterellus-tubaeformis.pmtiles",
+          "bytes": 6208,
+          "sha256": "7628d3853cd1d9d6cdbbec43c2debaeae4c4292e9db589888d326ebf3a2d02e0",
+          "kind": "confidence",
+          "species": "craterellus-tubaeformis"
+        },
+        {
+          "path": "conf-hydnum-repandum.pmtiles",
+          "bytes": 7483,
+          "sha256": "6b296e044a514374d75f0e717336a88415a0bf8b9d357d160f5f263914dcf8a5",
+          "kind": "confidence",
+          "species": "hydnum-repandum"
+        },
+        {
+          "path": "conf-lactarius-deliciosus.pmtiles",
+          "bytes": 7432,
+          "sha256": "a122831bc49781c99ba22aa4db6b7f4cc9a7bd169d45854328f0678f71a12cc1",
+          "kind": "confidence",
+          "species": "lactarius-deliciosus"
+        },
+        {
+          "path": "conf-macrolepiota-procera.pmtiles",
+          "bytes": 9874,
+          "sha256": "fc7898d35311e59393a78d6ac486fef80be8797dbbeea3f3f09f73d9cea7319b",
+          "kind": "confidence",
+          "species": "macrolepiota-procera"
+        },
+        {
+          "path": "conf-morchella.pmtiles",
+          "bytes": 12648,
+          "sha256": "78cdf317c974269cb5210d3952194dcf79f7faa54b990f9a51ab2fd7629033ad",
+          "kind": "confidence",
+          "species": "morchella"
+        },
+        {
+          "path": "conf-tuber-aestivum.pmtiles",
+          "bytes": 5599,
+          "sha256": "58d4687f563d2d40aa70829d201622f3e460c6e1c9ce12f90f970cb961890ac0",
+          "kind": "confidence",
+          "species": "tuber-aestivum"
+        },
+        {
+          "path": "conf-tuber-melanosporum.pmtiles",
+          "bytes": 5643,
+          "sha256": "d79e56e20823a2bef700222047d0dff6c555b5132b627b9a2f7039081f4eafca",
+          "kind": "confidence",
+          "species": "tuber-melanosporum"
+        },
+        {
+          "path": "protected.pmtiles",
+          "bytes": 409974,
+          "sha256": "9242661e74a04c0d111a37c53c2c66c58b4e3b19c8b1058fda7c9a7f6f8f4efd",
+          "kind": "protected"
+        }
+      ]
+    }
+  ]
+}
