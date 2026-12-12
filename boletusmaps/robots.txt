@@ -1,0 +1,9 @@
+# Nota: en una project page de GitHub Pages, Google lee /robots.txt de la raiz del host, no este. Para SEO real referenciar el sitemap desde la raiz o usar dominio propio.
+User-agent: *
+Allow: /
+
+# Rastreadores de IA: permitidos por defecto (el objetivo es que puedan citar la web). Para bloquear alguno, descomentar:
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://borjeta.github.io/boletusmaps/sitemap.xml

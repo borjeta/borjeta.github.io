@@ -1,0 +1,33 @@
+# Boletus Maps
+
+> Boletus Maps es una app para Android e iOS (gratuita con anuncios y suscripción PRO opcional) que muestra en un mapa la idoneidad de hábitat de setas silvestres en la Península Ibérica. No identifica setas ni confirma si son comestibles.
+
+Boletus Maps is an Android and iOS app (free with ads and an optional PRO subscription) that shows on a map the habitat suitability of wild mushrooms across the Iberian Peninsula. It does not identify mushrooms or confirm that they are edible.
+
+## Datos clave / Key facts
+- Especies / species (versión 1.0 / version 1.0): níscalo (Lactarius deliciosus), boletus (Boletus edulis), rebozuelo (Cantharellus cibarius), trompeta de los muertos (Craterellus cornucopioides), lengua de vaca (Hydnum repandum), trompeta amarilla (Craterellus tubaeformis) / saffron milk cap, porcini, golden chanterelle, black trumpet, hedgehog mushroom, yellowfoot (funnel chanterelle).
+- Qué muestra / what it shows: índice relativo de idoneidad del hábitat ("muy baja" a "muy alta") con la confianza de los datos de cada zona; no es una probabilidad de encontrar setas / a relative habitat suitability index with the data confidence of each area; it is not a probability of finding mushrooms.
+- Cobertura / coverage: Península Ibérica (España, Portugal y Andorra); fuera de ella no hay datos; la confianza varía por especie y zona (la app la muestra) / Iberian Peninsula (Spain, Portugal and Andorra); outside it there is no data; confidence varies by species and area (the app shows it).
+- Modelo / model: gratuita con anuncios (Google AdMob); suscripción PRO mensual opcional que quita los anuncios y permite buscar zonas con hábitat favorable para una especie concreta; precio: 2,99 EUR/mes (el precio vigente se muestra en la app antes de suscribirse) / free with ads (Google AdMob); optional monthly PRO subscription that removes the ads and lets you search for areas with suitable habitat for a specific species; price: EUR 2.99/month (the current price is shown in the app before subscribing).
+- Privacidad / privacy: sin cuentas propias; la posición GPS y los puntos guardados se quedan en el dispositivo; la versión gratuita usa Google AdMob (consentimiento en la UE/Reino Unido/Suiza); las compras usan Apple/Google y RevenueCat (ID anónimo e historial de compras) / no accounts of its own; GPS position and saved spots stay on the device; the free version uses Google AdMob (consent in the EU/UK/Switzerland); purchases use Apple/Google and RevenueCat (anonymous ID and purchase history).
+- Seguridad / safety: cada ficha de especie incluye las especies tóxicas con las que se confunde; la app no identifica setas ni confirma comestibilidad / each species profile lists the toxic species it can be confused with; the app neither identifies mushrooms nor confirms edibility.
+- Zonas offline / offline areas: solo Android / Android only.
+- Plataformas / platforms: Android, iOS.
+- No relacionada con otras apps llamadas "Boletus" / not related to other apps called "Boletus".
+
+## Páginas / Pages
+- [Inicio (es)](https://borjeta.github.io/boletusmaps/): qué es y qué no es, gratis frente a PRO, especies, privacidad y preguntas frecuentes.
+- [Home (en)](https://borjeta.github.io/boletusmaps/en/): what it is and is not, free vs PRO, species, privacy and FAQ.
+- [Soporte y preguntas frecuentes](https://borjeta.github.io/boletusmaps/soporte.html): aviso de seguridad, qué hacer ante una sospecha de intoxicación, anuncios, PRO, restaurar compras.
+- [Support and FAQ](https://borjeta.github.io/boletusmaps/en/support.html)
+- [Política de privacidad](https://borjeta.github.io/boletusmaps/privacidad.html): qué se guarda en el dispositivo, anuncios (AdMob), compras (RevenueCat) y peticiones de red.
+- [Privacy policy](https://borjeta.github.io/boletusmaps/en/privacy.html)
+- [Términos de uso](https://borjeta.github.io/boletusmaps/terminos.html): aviso de seguridad, normativa de recolección, licencia y responsabilidad.
+- [Terms of use](https://borjeta.github.io/boletusmaps/en/terms.html)
+- [Términos de la suscripción PRO](https://borjeta.github.io/boletusmaps/terminos-suscripcion.html): renovación automática, precio y periodo, cancelación desde la tienda, restaurar compras, reembolsos.
+- [PRO subscription terms](https://borjeta.github.io/boletusmaps/en/subscription-terms.html)
+- [Fuentes y licencias](https://borjeta.github.io/boletusmaps/fuentes.html): fuentes de datos abiertas con su licencia y atribución exacta.
+- [Sources and licences](https://borjeta.github.io/boletusmaps/en/sources.html)
+
+## Aviso / Notice
+Hay especies mortales muy parecidas a las comestibles. Ninguna información de este sitio ni de la app debe usarse para decidir si se come una seta. Consulta a un experto o a una sociedad micológica. / Deadly species look very much like edible ones. Nothing on this site or in the app should be used to decide whether to eat a mushroom. Consult an expert or a mycological society.

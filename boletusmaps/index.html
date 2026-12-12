@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boletus Maps: mapa de hábitat de setas silvestres</title>
+<meta name="description" content="App para Android e iOS con mapas de hábitat de níscalos, boletus, rebozuelos y más en la Península Ibérica. No identifica setas. Gratis, con PRO opcional.">
+<!-- BORRADOR: QUITAR esta etiqueta robots al publicar (ver apps/web/README.md). -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://borjeta.github.io/boletusmaps/">
+<link rel="alternate" hreflang="es" href="https://borjeta.github.io/boletusmaps/">
+<link rel="alternate" hreflang="en" href="https://borjeta.github.io/boletusmaps/en/">
+<link rel="alternate" hreflang="x-default" href="https://borjeta.github.io/boletusmaps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boletus Maps">
+<meta property="og:title" content="Boletus Maps: mapa de hábitat de setas silvestres">
+<meta property="og:description" content="App para Android e iOS con mapas de hábitat de níscalos, boletus, rebozuelos y más en la Península Ibérica. No identifica setas. Gratis, con PRO opcional.">
+<meta property="og:url" content="https://borjeta.github.io/boletusmaps/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://borjeta.github.io/boletusmaps/assets/og-image.png">
+<meta property="og:image:alt" content="Boletus Maps">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boletus Maps: mapa de hábitat de setas silvestres">
+<meta name="twitter:description" content="App para Android e iOS con mapas de hábitat de níscalos, boletus, rebozuelos y más en la Península Ibérica. No identifica setas. Gratis, con PRO opcional.">
+<meta name="twitter:image" content="https://borjeta.github.io/boletusmaps/assets/og-image.png">
+<meta name="theme-color" content="#2f6b3f">
+<!-- TODO: Smart App Banner cuando exista el id de la app en App Store Connect (solo en la portada):
+<meta name="apple-itunes-app" content="app-id=6846275945">
+-->
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://borjeta.github.io/boletusmaps/#website",
+      "name": "Boletus Maps",
+      "url": "https://borjeta.github.io/boletusmaps/",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://borjeta.github.io/boletusmaps/#app",
+      "name": "Boletus Maps",
+      "description": "Boletus Maps es una app para Android e iOS (gratuita con anuncios y suscripción PRO opcional) que muestra en un mapa la idoneidad de hábitat de setas silvestres en la Península Ibérica. No identifica setas ni confirma si son comestibles.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Android, iOS",
+      "inLanguage": [
+        "es",
+        "en"
+      ],
+      "url": "https://borjeta.github.io/boletusmaps/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "description": "Descarga gratuita con anuncios. Suscripción PRO mensual opcional dentro de la app (sin anuncios y con búsqueda de zonas por especie)."
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Borja Alventosa Julià"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6846275945"
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es Boletus Maps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boletus Maps es una app para Android e iOS (gratuita con anuncios y suscripción PRO opcional) que muestra en un mapa la idoneidad de hábitat de setas silvestres en la Península Ibérica. No identifica setas ni confirma si son comestibles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Identifica setas o dice si son comestibles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Boletus Maps no identifica setas y no confirma si una seta es comestible. Hay especies mortales muy parecidas a las comestibles. Antes de consumir cualquier seta, consulta a un experto o a una sociedad micológica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significan los colores del mapa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son un índice relativo de idoneidad del hábitat, de «muy baja» a «muy alta». No son una probabilidad de encontrar setas ni una garantía. Cada zona indica además la confianza de los datos: buena, limitada o muy limitada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué zona cubre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los datos completos cubren la Península Ibérica. Fuera de esa zona la app puede no tener datos o tenerlos con baja calidad, y lo indica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Guarda mi ubicación o mis puntos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No tiene cuentas. Tu posición GPS solo se lee cuando pulsas «Mi posición» y tus puntos guardados se quedan en tu dispositivo; no se envían a Google AdMob. Lee la política de privacidad para el resto de datos (anuncios y compras)."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+<a class="brand" href="index.html">Boletus Maps</a>
+<nav aria-label="Principal"><ul><li><a href="index.html" aria-current="page">Inicio</a></li><li><a href="soporte.html">Soporte y preguntas frecuentes</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="terminos.html">Términos de uso</a></li><li><a href="terminos-suscripcion.html">Suscripción PRO</a></li><li><a href="fuentes.html">Fuentes y licencias</a></li><li><a href="en/index.html" hreflang="en" lang="en">English</a></li></ul></nav>
+</header>
+<main id="contenido">
+
+<h1>Boletus Maps: el mapa de hábitat de las setas silvestres de la Península Ibérica</h1>
+<p class="lead"><strong>Boletus Maps es una app para Android e iOS (gratuita con anuncios y suscripción PRO opcional) que muestra en un mapa la idoneidad de hábitat de setas silvestres en la Península Ibérica. No identifica setas ni confirma si son comestibles.</strong></p>
+
+<div class="safety" role="note">
+<strong>Aviso importante</strong>
+Hay especies mortales muy parecidas a las comestibles. Nunca comas una seta basándote en esta app: consulta a un experto o a una sociedad micológica. Comer una seta mal identificada puede causar una intoxicación grave o mortal.
+</div>
+
+<h2>Qué puedes hacer</h2>
+<ul class="clean">
+<li>Elegir una especie y ver su mapa de idoneidad de hábitat.</li>
+<li>Tocar un punto del mapa y leer su ficha: altitud, pendiente y orientación, cubierta arbórea, árboles hospedadores probables y posibles espacios protegidos.</li>
+<li>Abrir la ficha de cada especie, con sus árboles asociados y, muy destacadas, las especies tóxicas con las que se confunde.</li>
+<li>Activar la capa de espacios protegidos (espacios naturales y Red Natura 2000), con límites orientativos.</li>
+<li>Guardar tus propios puntos en «Mis puntos», solo en tu móvil.</li>
+<li>Descargar zonas del mapa para usarlas sin cobertura (solo en Android).</li>
+<li>Con PRO: buscar zonas con hábitat favorable para una especie concreta, sin anuncios y sin límite. En la versión gratuita, cada búsqueda por especie se desbloquea viendo un anuncio con recompensa (o con una de las 3 búsquedas de cortesía al día si no hay anuncio disponible).</li>
+<li>Consultar las <a href="fuentes.html">fuentes y licencias</a> de todos los datos.</li>
+</ul>
+
+<h2>Versión gratuita y PRO</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col"></th><th scope="col">Gratuita</th><th scope="col">PRO (suscripción mensual)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mapas de hábitat, fichas de punto y de especie, Mis puntos, fuentes</th><td>Sí</td><td>Sí</td></tr>
+<tr><th scope="row">Anuncios</th><td>Banner de Google AdMob</td><td>Sin anuncios</td></tr>
+<tr><th scope="row">Búsqueda de zonas para una especie concreta</th><td>Cada búsqueda se desbloquea viendo un anuncio con recompensa</td><td>Incluida, sin ver anuncios</td></tr>
+<tr><th scope="row">Precio</th><td>Descarga gratuita</td><td>El precio y el periodo se muestran en la app antes de suscribirte. El precio base es 2,99 €/mes; prevalece el que figure en la tienda.</td></tr>
+</tbody></table></div>
+<p>Un hábitat favorable <strong>no garantiza</strong> que haya setas. Lee los <a href="terminos-suscripcion.html">términos de la suscripción</a>.</p>
+
+<h2>Cómo leer el mapa</h2>
+<p>Los colores son un <strong>índice relativo de idoneidad del hábitat</strong>, de «muy baja» a «muy alta». No son una probabilidad de encontrar setas. Cada zona y cada especie muestran también la <strong>confianza de los datos</strong> (buena, limitada o muy limitada), y que el hábitat sea favorable no significa que haya setas ahora: depende además de la lluvia, la temperatura y la temporada.</p>
+
+<h2>Las especies</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Nombre común</th><th scope="col">Nombre científico</th></tr></thead>
+<tbody>
+<tr><td>Níscalo</td><td><em>Lactarius deliciosus</em> (grupo)</td></tr>
+<tr><td>Boletus</td><td><em>Boletus edulis</em> (grupo)</td></tr>
+<tr><td>Rebozuelo</td><td><em>Cantharellus cibarius</em> (grupo)</td></tr>
+<tr><td>Trompeta de los muertos</td><td><em>Craterellus cornucopioides</em></td></tr>
+<tr><td>Lengua de vaca</td><td><em>Hydnum repandum</em> (grupo)</td></tr>
+<tr><td>Trompeta amarilla</td><td><em>Craterellus tubaeformis</em> (grupo)</td></tr>
+</tbody></table></div>
+<p>Son las especies de la versión 1.0. En algunas zonas los datos son limitados y algunos mapas tienen una confianza baja o muy limitada; los de la lengua de vaca y la trompeta amarilla se apoyan sobre todo en datos del Pirineo y el norte, y fuera de esas zonas son una extrapolación menos fiable.</p>
+
+<h2>Cobertura</h2>
+<p>Los datos completos cubren la <strong>Península Ibérica</strong>. Fuera de ella la app puede no tener datos o tenerlos con baja calidad, y te lo indica.</p>
+
+<h2>Privacidad y anuncios</h2>
+<p>No hay cuentas. Tu posición GPS (solo cuando pulsas «Mi posición») y tus puntos guardados se quedan en tu móvil. La versión gratuita muestra anuncios de Google AdMob, que pueden usar identificadores del dispositivo; en la UE, el Reino Unido y Suiza se te pide consentimiento. Las compras de PRO las procesa Apple o Google y las gestiona RevenueCat. Lee la <a href="privacidad.html">política de privacidad</a>.</p>
+
+<h2>Descarga</h2>
+<p>Próximamente en la App Store. Google Play, más adelante.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es Boletus Maps?</h3>
+<p>Boletus Maps es una app para Android e iOS (gratuita con anuncios y suscripción PRO opcional) que muestra en un mapa la idoneidad de hábitat de setas silvestres en la Península Ibérica. No identifica setas ni confirma si son comestibles.</p>
+<h3>¿Identifica setas o dice si son comestibles?</h3>
+<p>No. Boletus Maps no identifica setas y no confirma si una seta es comestible. Hay especies mortales muy parecidas a las comestibles. Antes de consumir cualquier seta, consulta a un experto o a una sociedad micológica.</p>
+<h3>¿Qué significan los colores del mapa?</h3>
+<p>Son un índice relativo de idoneidad del hábitat, de «muy baja» a «muy alta». No son una probabilidad de encontrar setas ni una garantía. Cada zona indica además la confianza de los datos: buena, limitada o muy limitada.</p>
+<h3>¿Qué zona cubre?</h3>
+<p>Los datos completos cubren la Península Ibérica. Fuera de esa zona la app puede no tener datos o tenerlos con baja calidad, y lo indica.</p>
+<h3>¿Guarda mi ubicación o mis puntos?</h3>
+<p>No tiene cuentas. Tu posición GPS solo se lee cuando pulsas «Mi posición» y tus puntos guardados se quedan en tu dispositivo; no se envían a Google AdMob. Lee la política de privacidad para el resto de datos (anuncios y compras).</p>
+<h3>¿Cuánto cuesta y qué incluye PRO?</h3>
+<p>La app se descarga gratis y muestra anuncios. Boletus Maps PRO es una suscripción mensual opcional que quita los anuncios y permite buscar zonas con hábitat favorable para una especie concreta. El precio y el periodo se muestran en la app antes de suscribirte.</p>
+<p>Más respuestas en <a href="soporte.html">soporte y preguntas frecuentes</a>.</p>
+
+</main>
+<footer>
+<p>Boletus Maps no identifica setas ni confirma si son comestibles. Hay especies mortales muy parecidas a las comestibles: consulta siempre a un experto o a una sociedad micológica.</p>
+<p>© 2026 Borja Alventosa Julià. Boletus Maps no está relacionada con otras apps llamadas «Boletus».</p>
+</footer>
+</body>
+</html>
