@@ -1,0 +1,13 @@
+# Pipeline Lab
+
+> App en español (iPhone) para aprender ingeniería de IA con un simulador de sistemas con LLM. Nueve proyectos con requisitos de coste, latencia y calidad. Gratis con anuncios bonificados; Pro sin anuncios a 2,99 €/mes. Autor: Borja Alventosa Julià. Actualizado: 2026-12-12.
+
+## Qué es
+- Simulador didáctico: modela colas, funciones serverless, cuotas de tokens por minuto, errores 429, reintentos (backoff y jitter), cola de mensajes fallidos (DLQ), tabla de estado, deduplicación, cascada de modelos, caché de prompt, inferencia por lotes y agentes con varios pasos.
+- 9 lecciones de fundamentos: la cuenta de tokens por segundo, arquitectura, tabla de estado, palancas de coste, piloto, reintentos, latencia p95 y SLA, cachés y agentes.
+- 9 proyectos-reto: 10 millones de documentos, chatbot de soporte con RAG, resúmenes de call center, moderación en directo, extracción de facturas, agente de reservas, fichas de 20.000 productos, traducción de manuales y Black Friday.
+- Los precios y cuotas del simulador son supuestos de ejemplo, no tarifas de ningún proveedor. No está afiliada a ningún proveedor de nube ni de modelos.
+
+## Páginas
+- [Web y preguntas frecuentes](https://borjeta.github.io/pipelinelab/)
+- [Política de privacidad](https://borjeta.github.io/pipelinelab/privacidad.html)

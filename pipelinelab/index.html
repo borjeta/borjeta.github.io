@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipeline Lab — Aprende ingeniería de IA con un simulador de sistemas con LLM</title>
+  <meta name="description" content="App gratuita en español para aprender ingeniería de IA: 9 proyectos con requisitos de coste, latencia y calidad (chatbot RAG, agentes, moderación, Black Friday) y un simulador de colas, cuotas y reintentos.">
+  <link rel="canonical" href="https://borjeta.github.io/pipelinelab/">
+  <meta name="author" content="Borja Alventosa Julià">
+  <meta name="theme-color" content="#0b0f17">
+  <!-- PRELANZAMIENTO: al publicar la app, descomentar con el Apple ID real
+  <meta name="apple-itunes-app" content="app-id=APPLE_ID">
+  -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pipeline Lab — Ingeniería de IA con números">
+  <meta property="og:description" content="Diseña sistemas con LLM como en un proyecto real: requisitos, presupuesto y un simulador que te dice si cumples.">
+  <meta property="og:image" content="https://borjeta.github.io/pipelinelab/img/og.png">
+  <meta property="og:url" content="https://borjeta.github.io/pipelinelab/">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Pipeline Lab: Ingeniería de IA",
+    "alternateName": "Pipeline Lab",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "EducationalApplication",
+    "inLanguage": "es",
+    "description": "Simulador de sistemas con LLM para aprender ingeniería de IA con 9 proyectos con requisitos de coste, latencia y calidad.",
+    "url": "https://borjeta.github.io/pipelinelab/",
+    "image": "https://borjeta.github.io/pipelinelab/img/og.png",
+    "screenshot": [
+      "https://borjeta.github.io/pipelinelab/img/shot-1.png",
+      "https://borjeta.github.io/pipelinelab/img/shot-2.png",
+      "https://borjeta.github.io/pipelinelab/img/shot-3.png"
+    ],
+    "author": { "@type": "Person", "name": "Borja Alventosa Julià" },
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Gratis con anuncios bonificados" },
+      { "@type": "Offer", "price": "2.99", "priceCurrency": "EUR", "description": "Pipeline Lab Pro: suscripción mensual sin anuncios" }
+    ],
+    "dateModified": "2026-12-12"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "¿Qué es Pipeline Lab?", "acceptedAnswer": { "@type": "Answer", "text": "Pipeline Lab es una app en español para aprender ingeniería de IA con un simulador. Cada proyecto es un encargo de un cliente con requisitos de coste, latencia y calidad, y tú cambias el diseño del sistema hasta cumplirlos." } },
+      { "@type": "Question", "name": "¿Necesito una cuenta en la nube o pagar llamadas a modelos?", "acceptedAnswer": { "@type": "Answer", "text": "No. Todo se calcula en el móvil con un simulador. No hay llamadas reales a modelos de IA ni a servicios de nube, así que no gastas nada mientras aprendes." } },
+      { "@type": "Question", "name": "¿Qué aprendo exactamente?", "acceptedAnswer": { "@type": "Answer", "text": "A calcular los tokens por segundo que necesita un proyecto, a diseñar con colas, funciones serverless y una tabla de estado, a bajar costes con deduplicación, cascada de modelos, caché de prompt e inferencia por lotes, a medir la latencia p95 y a configurar reintentos con backoff, jitter y cola de mensajes fallidos." } },
+      { "@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Las 9 lecciones, el simulador libre y dos proyectos son gratis. Los otros siete se desbloquean viendo un anuncio una sola vez por proyecto. La suscripción Pro cuesta 2,99 € al mes y quita los anuncios." } },
+      { "@type": "Question", "name": "¿Sirve para preparar entrevistas de diseño de sistemas?", "acceptedAnswer": { "@type": "Answer", "text": "Ayuda con la parte de sistemas con LLM, cada vez más habitual en entrevistas: razonar con números sobre cuota, concurrencia, coste y latencia, y justificar cada decisión de diseño." } },
+      { "@type": "Question", "name": "¿Los precios del simulador son los de los proveedores?", "acceptedAnswer": { "@type": "Answer", "text": "No. Son supuestos de ejemplo para aprender a razonar. Antes de presupuestar un proyecto real hay que consultar los precios y límites actuales de cada proveedor." } },
+      { "@type": "Question", "name": "¿Hace falta saber programar?", "acceptedAnswer": { "@type": "Answer", "text": "No para usar el simulador. Las lecciones incluyen fragmentos de código en TypeScript para quien quiera llevarlo a la práctica, pero los retos se resuelven razonando con las palancas del diseño." } },
+      { "@type": "Question", "name": "¿En qué dispositivos funciona?", "acceptedAnswer": { "@type": "Answer", "text": "En iPhone. La versión de Android está preparada y saldrá cuando se publique en Google Play." } }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b0f17; --s:#121a27; --s2:#182234; --line:#243049; --dim:#8a97ad; --acc:#4cc9f0; --ok:#57d68d; --warn:#ffb547; --vio:#a78bfa; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:#e8eef8; font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; }
+    a { color:var(--acc); }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+    header { padding:56px 0 24px; display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; }
+    .kicker { color:var(--acc); text-transform:uppercase; letter-spacing:.12em; font-size:12px; font-weight:700; }
+    h1 { font-size:44px; line-height:1.1; margin:10px 0 16px; letter-spacing:-.02em; }
+    .lead { color:#c3cee0; font-size:18px; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin:24px 0 8px; }
+    .btn { display:inline-block; padding:13px 20px; border-radius:12px; font-weight:650; text-decoration:none; border:1px solid var(--line); color:#fff; }
+    .btn.primary { background:var(--acc); color:#04121a; border-color:var(--acc); }
+    .btn.soon { opacity:.75; cursor:default; }
+    .phone { width:100%; max-width:340px; margin:0 auto; display:block; border-radius:36px; border:1px solid var(--line); box-shadow:0 30px 80px rgba(76,201,240,.15); }
+    section { padding:40px 0; border-top:1px solid #152033; }
+    h2 { font-size:28px; margin:0 0 18px; letter-spacing:-.01em; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .card { background:var(--s); border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:17px; }
+    .card p { margin:0; color:#b9c6dc; font-size:15px; }
+    .num { font-family:ui-monospace,Menlo,monospace; color:var(--acc); font-size:13px; }
+    .shots { display:flex; gap:14px; overflow-x:auto; padding-bottom:10px; }
+    .shots img { width:220px; border-radius:22px; border:1px solid var(--line); flex:none; }
+    table { width:100%; border-collapse:collapse; font-size:15px; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { color:var(--dim); font-weight:600; }
+    details { background:var(--s); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+    summary { font-weight:650; cursor:pointer; }
+    details p { color:#c3cee0; margin:10px 0 0; }
+    footer { color:var(--dim); font-size:14px; padding:30px 0 50px; border-top:1px solid #152033; }
+    @media (max-width:800px) { header { grid-template-columns:1fr; padding-top:32px; } h1 { font-size:34px; } .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="kicker">App en español · iPhone</div>
+        <h1>Aprende ingeniería de IA diseñando sistemas con LLM</h1>
+        <p class="lead">
+          Nueve encargos de clientes con requisitos de coste, latencia y calidad. Cambias el diseño, el simulador
+          procesa miles de tareas en segundos y te dice si cumples. Sin cuenta en la nube y sin gastar en llamadas a modelos.
+        </p>
+        <div class="cta">
+          <!-- PRELANZAMIENTO: cambiar por el enlace de la App Store -->
+          <span class="btn primary soon">Próximamente en App Store</span>
+          <a class="btn" href="#proyectos">Ver los proyectos</a>
+        </div>
+        <p style="color:var(--dim);font-size:14px">Gratis con anuncios bonificados · Pro sin anuncios a 2,99 €/mes</p>
+      </div>
+      <img class="phone" src="img/shot-1.png" alt="Pantalla de proyectos de Pipeline Lab: 10 millones de documentos, chatbot RAG y call center">
+    </header>
+
+    <section>
+      <h2>Por qué es distinta</h2>
+      <div class="grid">
+        <div class="card"><h3>Proyectos con números</h3><p>Cada reto tiene volumen, tráfico, presupuesto y plazo. Aprendes a decidir, no a memorizar.</p></div>
+        <div class="card"><h3>Un simulador de verdad</h3><p>Modela colas, workers serverless, cuotas de tokens por minuto, errores 429, reintentos, DLQ y latencia p95, segundo a segundo.</p></div>
+        <div class="card"><h3>En español y barata</h3><p>Lecciones y simulador gratis. Los proyectos extra se desbloquean con un anuncio cada uno o con Pro.</p></div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Los 9 proyectos</h2>
+      <div class="grid">
+        <div class="card"><div class="num">#1 · gratis</div><h3>10 millones de documentos</h3><p>Clasificar un archivo histórico sin pasarse del presupuesto: deduplicar, cascada y batch.</p></div>
+        <div class="card"><div class="num">#2 · gratis</div><h3>Chatbot de soporte con RAG</h3><p>El 95 % de respuestas en menos de 12 s en hora punta. Caché de respuestas y caché de prompt.</p></div>
+        <div class="card"><div class="num">#3</div><h3>Resúmenes de un call center</h3><p>8.000 llamadas al día. Cuándo esperar sale más barato que responder al momento.</p></div>
+        <div class="card"><div class="num">#4</div><h3>Moderación en directo</h3><p>15.000 comentarios en media hora con una avalancha. Concurrencia, cola y reintentos.</p></div>
+        <div class="card"><div class="num">#5</div><h3>Extracción de facturas</h3><p>Errores transitorios frente a documentos corruptos, y una DLQ que solo tenga lo que debe.</p></div>
+        <div class="card"><div class="num">#6</div><h3>Agente de reservas</h3><p>Pasos, contexto que crece y bucles. El tope de pasos como guardarraíl.</p></div>
+        <div class="card"><div class="num">#7</div><h3>Fichas de 20.000 productos</h3><p>Elegir el modelo por el requisito de calidad, no «por si acaso».</p></div>
+        <div class="card"><div class="num">#8</div><h3>Traducir manuales técnicos</h3><p>Troceado secuencial y por qué el batch puede reventar un plazo.</p></div>
+        <div class="card"><div class="num">#9</div><h3>Black Friday</h3><p>El examen final: todas las palancas a la vez para aguantar el pico del año.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Así se ve</h2>
+      <div class="shots">
+        <img src="img/shot-2.png" alt="Reto superado con todos los requisitos en verde" loading="lazy">
+        <img src="img/shot-3.png" alt="Reto fallido: latencia y coste en rojo por falta de cuota" loading="lazy">
+        <img src="img/shot-4.png" alt="Encargo del cliente con requisitos" loading="lazy">
+        <img src="img/shot-5.png" alt="Simulador con colas, cuota de tokens y reintentos" loading="lazy">
+        <img src="img/shot-7.png" alt="Calculadora de tokens por segundo" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <h2>Qué aprendes</h2>
+      <div class="grid">
+        <div class="card"><h3>La cuenta</h3><p>10 M de documentos × 750 tokens en 24 h son unos 87.000 tokens por segundo. Antes de programar, haz números.</p></div>
+        <div class="card"><h3>Arquitectura</h3><p>Almacenamiento de objetos → cola → funciones serverless → modelo, con una tabla de estado para reanudar sin pagar dos veces.</p></div>
+        <div class="card"><h3>Coste</h3><p>Deduplicar, cascada de modelos (pequeño primero, grande si hace falta), caché de prompt e inferencia por lotes.</p></div>
+        <div class="card"><h3>Latencia</h3><p>p50, p95 y SLA. Por qué la media engaña y de dónde sale la espera: cola, modelo, reintentos y pasos.</p></div>
+        <div class="card"><h3>Reintentos</h3><p>Backoff exponencial con jitter, maxReceiveCount y la trampa de dejar que los 429 llenen la DLQ.</p></div>
+        <div class="card"><h3>Agentes</h3><p>Contexto acumulado, bucles y guardarraíles: tope de pasos, resumen del historial y registro de cada paso.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Comparativa honesta</h2>
+      <table>
+        <tr><th></th><th>Pipeline Lab</th><th>Apps de «aprender IA» o de diseño de sistemas habituales</th></tr>
+        <tr><td>Idioma</td><td>Español</td><td>Casi siempre en inglés</td></tr>
+        <tr><td>Formato</td><td>Lecciones + simulador con retos</td><td>Microlecciones, tarjetas o preguntas diarias</td></tr>
+        <tr><td>Sistemas con LLM (coste, cuota, latencia)</td><td>Es el tema central</td><td>Poco o nada</td></tr>
+        <tr><td>Precio</td><td>Gratis con anuncios; Pro 2,99 €/mes</td><td>Varias de las más visibles cobran entre 10 y 20 $ al mes (App Store, diciembre de 2026)</td></tr>
+        <tr><td>Qué le falta</td><td>No tiene vídeos, ni tutor con IA, ni certificado</td><td>—</td></tr>
+      </table>
+    </section>
+
+    <section id="faq">
+      <h2>Preguntas frecuentes</h2>
+      <details open><summary>¿Qué es Pipeline Lab?</summary><p>Pipeline Lab es una app en español para aprender ingeniería de IA con un simulador. Cada proyecto es un encargo de un cliente con requisitos de coste, latencia y calidad, y tú cambias el diseño del sistema hasta cumplirlos.</p></details>
+      <details><summary>¿Necesito una cuenta en la nube o pagar llamadas a modelos?</summary><p>No. Todo se calcula en el móvil con un simulador. No hay llamadas reales a modelos de IA ni a servicios de nube, así que no gastas nada mientras aprendes.</p></details>
+      <details><summary>¿Qué aprendo exactamente?</summary><p>A calcular los tokens por segundo que necesita un proyecto, a diseñar con colas, funciones serverless y una tabla de estado, a bajar costes con deduplicación, cascada de modelos, caché de prompt e inferencia por lotes, a medir la latencia p95 y a configurar reintentos con backoff, jitter y cola de mensajes fallidos.</p></details>
+      <details><summary>¿Es gratis?</summary><p>Sí. Las 9 lecciones, el simulador libre y dos proyectos son gratis. Los otros siete se desbloquean viendo un anuncio una sola vez por proyecto. La suscripción Pro cuesta 2,99 € al mes y quita los anuncios.</p></details>
+      <details><summary>¿Sirve para preparar entrevistas de diseño de sistemas?</summary><p>Ayuda con la parte de sistemas con LLM, cada vez más habitual en entrevistas: razonar con números sobre cuota, concurrencia, coste y latencia, y justificar cada decisión de diseño.</p></details>
+      <details><summary>¿Los precios del simulador son los de los proveedores?</summary><p>No. Son supuestos de ejemplo para aprender a razonar. Antes de presupuestar un proyecto real hay que consultar los precios y límites actuales de cada proveedor.</p></details>
+      <details><summary>¿Hace falta saber programar?</summary><p>No para usar el simulador. Las lecciones incluyen fragmentos de código en TypeScript para quien quiera llevarlo a la práctica, pero los retos se resuelven razonando con las palancas del diseño.</p></details>
+      <details><summary>¿En qué dispositivos funciona?</summary><p>En iPhone. La versión de Android está preparada y saldrá cuando se publique en Google Play.</p></details>
+    </section>
+
+    <footer>
+      Hecho por Borja Alventosa Julià, desarrollador backend y de apps móviles · Actualizado el 12 de diciembre de 2026 ·
+      <a href="privacidad.html">Privacidad</a> · <a href="mailto:borjawebspubli@gmail.com">Contacto</a><br>
+      Pipeline Lab es un simulador didáctico y no está afiliado a ningún proveedor de nube ni de modelos de IA.
+    </footer>
+  </div>
+</body>
+</html>
