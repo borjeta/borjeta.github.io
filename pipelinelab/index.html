@@ -57,7 +57,8 @@
       { "@type": "Question", "name": "¿Sirve para preparar entrevistas de diseño de sistemas?", "acceptedAnswer": { "@type": "Answer", "text": "Ayuda con la parte de sistemas con LLM, cada vez más habitual en entrevistas: razonar con números sobre cuota, concurrencia, coste y latencia, y justificar cada decisión de diseño." } },
       { "@type": "Question", "name": "¿Los precios del simulador son los de los proveedores?", "acceptedAnswer": { "@type": "Answer", "text": "No. Son supuestos de ejemplo para aprender a razonar. Antes de presupuestar un proyecto real hay que consultar los precios y límites actuales de cada proveedor." } },
       { "@type": "Question", "name": "¿Hace falta saber programar?", "acceptedAnswer": { "@type": "Answer", "text": "No para usar el simulador. Las lecciones incluyen fragmentos de código en TypeScript para quien quiera llevarlo a la práctica, pero los retos se resuelven razonando con las palancas del diseño." } },
-      { "@type": "Question", "name": "¿En qué dispositivos funciona?", "acceptedAnswer": { "@type": "Answer", "text": "En iPhone. La versión de Android está preparada y saldrá cuando se publique en Google Play." } }
+      { "@type": "Question", "name": "¿En qué dispositivos funciona?", "acceptedAnswer": { "@type": "Answer", "text": "En iPhone. La versión de Android está preparada y saldrá cuando se publique en Google Play." } },
+      { "@type": "Question", "name": "¿Cómo denuncio un anuncio inapropiado?", "acceptedAnswer": { "@type": "Answer", "text": "Los anuncios los sirve Google AdMob con filtros para todos los públicos. Si ves uno ofensivo, engañoso o inadecuado, escríbenos al correo de soporte con una captura o una descripción del anuncio y lo bloqueamos en AdMob. También puedes quitar todos los anuncios con Pipeline Lab Pro." } }
     ]
   }
   </script>
@@ -183,6 +184,7 @@
       <details><summary>¿Sirve para preparar entrevistas de diseño de sistemas?</summary><p>Ayuda con la parte de sistemas con LLM, cada vez más habitual en entrevistas: razonar con números sobre cuota, concurrencia, coste y latencia, y justificar cada decisión de diseño.</p></details>
       <details><summary>¿Los precios del simulador son los de los proveedores?</summary><p>No. Son supuestos de ejemplo para aprender a razonar. Antes de presupuestar un proyecto real hay que consultar los precios y límites actuales de cada proveedor.</p></details>
       <details><summary>¿Hace falta saber programar?</summary><p>No para usar el simulador. Las lecciones incluyen fragmentos de código en TypeScript para quien quiera llevarlo a la práctica, pero los retos se resuelven razonando con las palancas del diseño.</p></details>
+      <details id="denunciar-anuncio"><summary>¿Cómo denuncio un anuncio inapropiado?</summary><p>Los anuncios los sirve Google AdMob con filtros para todos los públicos. Si ves uno ofensivo, engañoso o inadecuado, escríbenos a <a href="mailto:borjawebspubli@gmail.com?subject=Denunciar%20anuncio%20en%20Pipeline%20Lab">borjawebspubli@gmail.com</a> con una captura o una descripción del anuncio (anunciante, texto y hora aproximada). Lo bloqueamos en AdMob para que no vuelva a aparecer. También puedes quitar todos los anuncios con Pipeline Lab Pro.</p></details>
       <details><summary>¿En qué dispositivos funciona?</summary><p>En iPhone. La versión de Android está preparada y saldrá cuando se publique en Google Play.</p></details>
     </section>
 
@@ -192,5 +194,12 @@
       Pipeline Lab es un simulador didáctico y no está afiliado a ningún proveedor de nube ni de modelos de IA.
     </footer>
   </div>
+  <script>
+    // Abre la pregunta enlazada desde la app (p. ej. #denunciar-anuncio)
+    (function () {
+      function abrir() { var d = location.hash && document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } }
+      abrir(); window.addEventListener('hashchange', abrir);
+    })();
+  </script>
 </body>
 </html>

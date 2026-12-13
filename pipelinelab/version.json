@@ -1,0 +1,10 @@
+{
+  "minVersion": "1.0.0",
+  "latestVersion": "1.0.0",
+  "autoForce": true,
+  "autoForceDelayHours": 4,
+  "storeUrl": {
+    "android": "https://play.google.com/store/apps/details?id=com.borjeta.pipelinelab",
+    "ios": "https://apps.apple.com/app/id6846397774"
+  }
+}
