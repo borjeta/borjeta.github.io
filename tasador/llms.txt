@@ -1,0 +1,35 @@
+# Tasador
+
+> Snap a photo of any item and get its realistic secondhand resale price, the best place to sell it, and a ready-to-post listing. Free with rewarded ads; Pro removes ads and unlocks unlimited valuations.
+
+## What it does
+- Photo to realistic resale price range (not the new price)
+- Recommends where to sell (the right marketplace depends on your country)
+- Writes an editable listing: title, honest description, search tags
+- Tips to sell faster and more safely
+
+## Where to sell, by country
+- US: eBay, Facebook Marketplace, Mercari, Poshmark, OfferUp, Depop
+- UK: eBay, Vinted, Facebook Marketplace, Depop, Gumtree
+- Spain: Wallapop, Vinted, Milanuncios
+- Germany: Kleinanzeigen, Vinted, eBay
+- France: Leboncoin, Vinted, eBay
+- Italy: Subito, Vinted, eBay
+- Brazil: OLX, Enjoei, Mercado Livre
+- Japan: Mercari, Rakuma, PayPay Flea Market
+- Netherlands: Marktplaats, Vinted
+
+## Pages
+- en: https://borjeta.github.io/tasador/
+- es: https://borjeta.github.io/tasador/es/
+- de: https://borjeta.github.io/tasador/de/
+- fr: https://borjeta.github.io/tasador/fr/
+- it: https://borjeta.github.io/tasador/it/
+- pt-BR: https://borjeta.github.io/tasador/pt/
+- ja: https://borjeta.github.io/tasador/ja/
+- nl: https://borjeta.github.io/tasador/nl/
+
+## Notes
+- Prices are AI estimates from a photo: guidance, not an official appraisal.
+- Pricing: free tier with daily valuations + rewarded ads; Pro subscription (no ads, unlimited); one-off credit packs.
+- Author: Borja Alventosa.
