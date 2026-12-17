@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Que YouTube reciba el origen https de esta página: es justo lo que falta dentro de la app. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Reproductor · Pipeline Lab</title>
+  <!--
+    Página puente para ver un vídeo de YouTube dentro de la app.
+
+    Por qué existe: desde julio de 2025 el reproductor incrustado de YouTube devuelve «Error 153» cuando la petición no lleva
+    un Referer HTTP válido. La app de iPhone, iPad y Mac se sirve desde `capacitor://localhost`, que no es http(s), así que
+    YouTube lo trata como si no hubiera Referer y se niega a reproducir. Ni el parámetro `origin=` ni el dominio
+    `youtube-nocookie.com` lo evitan. La app carga esta página (https) en su iframe, y es esta página la que incrusta el vídeo,
+    de modo que YouTube ve un Referer normal de nuestro dominio.
+
+    Ventaja añadida: si YouTube vuelve a cambiar las reglas, se arregla aquí y no hace falta publicar una versión nueva de la app.
+
+    Reglas que cumple a propósito (políticas del reproductor incrustado de YouTube):
+      - No pone NADA encima del reproductor: ni anuncios, ni marcos, ni avisos.
+      - No mide nada, no guarda cookies propias y no carga ningún script de terceros.
+      - El vídeo no se condiciona a ninguna acción que no sea pulsar play.
+    Uso: reproductor.html?v=<id de 11 caracteres>[&t=<segundo de inicio>]
+  -->
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #000; }
+    #marco { position: fixed; inset: 0; }
+    #marco iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .aviso {
+      color: #e8eaf0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex; align-items: center; justify-content: center; height: 100%; padding: 24px; text-align: center;
+    }
+    .aviso a { color: #7cc4ff; }
+  </style>
+</head>
+<body>
+  <div id="marco"></div>
+  <script>
+    (function () {
+      var id = new URLSearchParams(location.search).get('v') || '';
+      var inicio = parseInt(new URLSearchParams(location.search).get('t') || '0', 10);
+      var marco = document.getElementById('marco');
+      // Solo ids con la forma exacta de YouTube: nada de texto libre dentro del src.
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) {
+        marco.innerHTML = '<div class="aviso">No hay ningún vídeo que mostrar. Vuelve a la app e inténtalo desde la lista de vídeos.</div>';
+        return;
+      }
+      var src = 'https://www.youtube-nocookie.com/embed/' + id +
+        '?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
+        (inicio > 0 ? '&start=' + inicio : '');
+      var f = document.createElement('iframe');
+      f.setAttribute('src', src);
+      f.setAttribute('title', 'Reproductor de YouTube');
+      f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+      f.setAttribute('allowfullscreen', '');
+      marco.appendChild(f);
+      // La app espera esta señal: si no llega, enseña «Abrir en YouTube» en vez de un hueco negro.
+      try { if (window.parent !== window) window.parent.postMessage({ pl: 'listo', v: id }, '*'); } catch (e) {}
+
+      // La app pide pausar antes de abrir un anuncio a pantalla completa, para que no se solapen los audios.
+      window.addEventListener('message', function (e) {
+        var d = e.data;
+        if (!d || (d.pl !== 'pause' && d.pl !== 'play')) return;
+        var orden = d.pl === 'pause' ? 'pauseVideo' : 'playVideo';
+        f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: orden, args: [] }), 'https://www.youtube-nocookie.com');
+      });
+    })();
+  </script>
+</body>
+</html>
