@@ -1,13 +1,42 @@
 # Pipeline Lab
 
-> App en español (iPhone) para aprender ingeniería de IA con un simulador de sistemas con LLM. Nueve proyectos con requisitos de coste, latencia y calidad. Gratis con anuncios bonificados; Pro sin anuncios a 2,99 €/mes. Autor: Borja Alventosa Julià. Actualizado: 2026-12-12.
+> Pipeline Lab: Ingeniería de IA es una app en español (iPhone y iPad; la versión para Mac está en revisión en Apple) para aprender ingeniería de IA con un simulador de sistemas con LLM. Tiene 30 retos de cliente con requisitos de coste, latencia y calidad en cuatro niveles (básico, intermedio, avanzado y profesional), 28 lecciones, un glosario de 46 términos y 20 vídeos de YouTube de otros autores. El nivel básico es gratis; Pro, sin anuncios y con todo desbloqueado, cuesta 2,99 €/mes en España. Autor: Borja Alventosa Julià. Actualizado: 2026-12-19 (versión 1.2).
 
 ## Qué es
-- Simulador didáctico: modela colas, funciones serverless, cuotas de tokens por minuto, errores 429, reintentos (backoff y jitter), cola de mensajes fallidos (DLQ), tabla de estado, deduplicación, cascada de modelos, caché de prompt, inferencia por lotes y agentes con varios pasos.
-- 9 lecciones de fundamentos: la cuenta de tokens por segundo, arquitectura, tabla de estado, palancas de coste, piloto, reintentos, latencia p95 y SLA, cachés y agentes.
-- 9 proyectos-reto: 10 millones de documentos, chatbot de soporte con RAG, resúmenes de call center, moderación en directo, extracción de facturas, agente de reservas, fichas de 20.000 productos, traducción de manuales y Black Friday.
-- Los precios y cuotas del simulador son supuestos de ejemplo, no tarifas de ningún proveedor. No está afiliada a ningún proveedor de nube ni de modelos.
+- Simulador didáctico: modela colas, funciones serverless, cuotas de tokens por minuto, errores 429, reintentos (backoff y jitter), cola de mensajes fallidos (DLQ), tabla de estado, deduplicación, cascada de modelos (con su umbral), caché de prompt, inferencia por lotes, límite de salida (max_tokens), contexto recuperado en RAG (top-k) y agentes con varios pasos.
+- Cada reto es un encargo de un cliente con requisitos medibles (coste por millón, precisión, pérdidas, latencia o plazo). El usuario mueve las palancas del diseño hasta cumplirlos y el simulador marca cada requisito en verde o en rojo.
+- Los precios, cuotas y latencias del simulador son supuestos de ejemplo, no tarifas de ningún proveedor. No está afiliada a ningún proveedor de nube ni de modelos. Sin cuenta y sin llamadas reales a modelos: el simulador funciona en el dispositivo.
+
+## Niveles y retos (30)
+- Básico (8 retos): una palanca por reto y números redondos. Gratis: los 8 retos se abren sin anuncios ni Pro (las pistas y las soluciones, como en todos los retos, con un anuncio bonificado o con Pro). Ejemplos: clasificar mensajes de soporte (elegir el modelo), catálogo con muchos duplicados, pico de tráfico con límite de cuota.
+- Intermedio (6 retos): dos palancas a la vez. Ejemplos: chat de soporte en vivo, cobros fallidos de una pasarela, agente que reserva mesa.
+- Avanzado (12 retos): casos de cliente completos con presupuesto, precisión y plazo: 10 millones de documentos, chatbot de soporte con RAG, resúmenes de call center, moderación en directo, extracción de facturas, agente de reservas, fichas de 20.000 productos, traducción de manuales, Black Friday, asistente de voz, buscador legal con RAG y análisis de 50.000 reseñas por la noche.
+- Profesional (4 retos): tres o cuatro palancas y márgenes estrechos: la caída de un proveedor, precio cerrado por operación, subasta de anuncios en tiempo real y buscador con recuperación.
+- Modo experto en los 30 retos: requisitos más duros; se abre superando el reto normal, con Pro o con un anuncio bonificado, y da la insignia «Experto».
+
+## Lecciones, glosario y vídeos
+- 28 lecciones (6 básicas, 5 intermedias, 14 avanzadas y 3 profesionales): qué se paga en un modelo, tokens de entrada y de salida, modelo grande o pequeño, deduplicación, colas, percentiles y latencia p95, concurrencia, reintentos y DLQ, idempotencia, cascada, la cuenta de tokens por segundo, arquitectura, tabla de estado, cachés, agentes, batch frente a on-demand, evals, RAG (cuánto contexto recuperar), observabilidad y alarmas, dimensionar capacidad, SLO y presupuesto de error, coste por operación y margen.
+- Glosario de 46 términos con buscador (token, 429, DLQ, p95, RAG, embeddings, evals…) enlazado desde las lecciones.
+- Sección «Vídeos»: 20 vídeos de YouTube hechos por otros autores (14 en español y 6 en inglés), uno por lección cuando lo hay. Pipeline Lab no los aloja ni tiene relación con sus autores y no garantiza que un vídeo concreto siga disponible; las lecciones y los retos no dependen de ellos.
+
+## Gratis, anuncios y Pro
+- Gratis: las 28 lecciones, el glosario, los vídeos, el simulador libre y 10 de los 30 retos (los 8 del nivel básico y 2 del avanzado).
+- Los otros 20 retos, las pistas y las soluciones se desbloquean con un anuncio bonificado (iPhone y iPad) o con Pro.
+- iPhone y iPad: banner en las pantallas de lectura de «Aprender» (nunca en el simulador ni en la ficha de un reto), y anuncios bonificados opcionales (desbloquear, 30 minutos sin banner, abrir el modo experto antes de superar el reto).
+- Pipeline Lab Pro: suscripción mensual de 2,99 € en España (en otros países, el precio local de la App Store), sin anuncios y con todo desbloqueado; la misma suscripción vale en iPhone y iPad con la cuenta de Apple.
+
+## Dispositivos
+- iPhone y iPad (iOS y iPadOS 16 o posterior), en todas las orientaciones en iPad. En iPad el diseño se adapta: portada, lecciones y glosario a dos columnas y, en pantallas grandes, barra lateral y simulador con las palancas fijas a un lado.
+- Mac: versión en revisión en Apple (pedirá macOS 13 o posterior y un Mac con chip Apple M1 o posterior). Hasta que salga, la App Store del Mac ofrece la versión de iPad.
+- El progreso (lecciones, retos y desbloqueos) se guarda en cada dispositivo: no hay cuentas ni sincronización.
+- Android: no hay versión para Android (no está en Google Play).
+
+## Qué no es
+- No es un curso con certificado, no tiene tutor con IA y no tiene vídeos propios.
+- Está en español; no hay versión en otros idiomas.
 
 ## Páginas
 - [Web y preguntas frecuentes](https://borjeta.github.io/pipelinelab/)
+- [Descargar en la App Store](https://apps.apple.com/es/app/pipeline-lab-ingenier%C3%ADa-de-ia/id6846397774)
 - [Política de privacidad](https://borjeta.github.io/pipelinelab/privacidad.html)
+
