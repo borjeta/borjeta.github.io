@@ -3,6 +3,7 @@
   "autoForce": true,
   "autoForceDelayHours": 4,
   "storeUrl": {
+    "ios": "https://apps.apple.com/app/id6847839372",
     "android": "https://play.google.com/store/apps/details?id=com.borjeta.tasador"
   }
 }
