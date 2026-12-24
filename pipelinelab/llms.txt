@@ -36,6 +36,7 @@
 - Está en español; no hay versión en otros idiomas.
 
 ## Páginas
+- [Pipeline Lab Academy](https://pipelinelab.app/): la academia web de IA en español, con lecciones gratis y sin registro
 - [Web y preguntas frecuentes](https://borjeta.github.io/pipelinelab/)
 - [Descargar en la App Store](https://apps.apple.com/es/app/pipeline-lab-ingenier%C3%ADa-de-ia/id6846397774)
 - [Política de privacidad](https://borjeta.github.io/pipelinelab/privacidad.html)
